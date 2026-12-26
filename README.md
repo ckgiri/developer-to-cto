@@ -135,7 +135,7 @@ If this repo helps you, give it a star so that you can find it again and others 
 
 ## About the author
 
-I am C.K. Giri, a Solution Architect and the CTO of an IT company of about 20 people. I made this repo to put the whole path in one free place.
+I am C.K. Giri, a Solution Architect and a CTO. I made this repo to put the whole path in one free place.
 
 <!-- [CK STORY: two or three sentences on your own move from developer to CTO, and the step you found hardest] -->
 

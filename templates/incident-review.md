@@ -93,11 +93,15 @@ Do we need to tell them? If yes: what happened, what it meant for them, what we 
 <details>
 <summary><b>Open the example</b></summary>
 
-This example is made up. "Example Shop" is an online shop with 12 people in technology.
+This example is made up. It is the same online shop as in the other templates.
 
-# Incident: customers could not pay by card for 47 minutes
+**Incident: customers could not pay by card for 47 minutes**
 
-**Summary:** Card payments failed for 47 minutes on Tuesday morning. About 130 customers saw an error, and some paid later. We went back to the previous version, and payments worked again.
+**Status:** All actions done
+
+**Summary**
+
+On Tuesday morning, nobody could pay by card in our shop for 47 minutes. About 130 customers saw an error message. We went back to the previous version, and after that payments worked again.
 
 | | |
 |---|---|
@@ -105,33 +109,47 @@ This example is made up. "Example Shop" is an online shop with 12 people in tech
 | We noticed | 09:38 |
 | Fixed for users | 09:59 |
 | Who was affected, and how many | About 130 customers who tried to pay by card |
-| Money, data or promises affected | Some lost orders. No wrong charges, no data lost |
+| Money, data or promises affected | Some of them did not come back. Nobody was charged wrongly, and no data was lost |
 | How we found out | A customer called support |
 
 | Time | What happened, or what we did |
 |---|---|
-| 09:12 | New version goes live. It has a new setting for the payment provider, which is missing in production |
-| 09:38 | Support tells the developer on call that a customer cannot pay |
+| 09:12 | The new version goes live. It needs a new setting for the payment provider. That setting exists on the test system and not in production |
+| 09:30 | Support gets the first call and thinks that it is the customer's card |
+| 09:38 | Two more calls. Support tells the developer on call |
 | 09:45 | The developer finds "missing key" in the logs |
-| 09:52 | We decide to go back to the previous version |
-| 09:59 | A test payment works. Support is informed |
+| 09:52 | We talk about adding the setting by hand. Nobody is sure of the right value, so we decide to go back to the previous version |
+| 09:59 | A test payment works. Support calls the three customers back |
 
 **Why it happened**
 
-- **What started it:** The new setting was added on the test system only.
-- **Why our tests or reviews did not catch it:** Nothing compares the settings of the two systems.
-- **Why it took as long as it did to notice:** We have alerts for a slow site, and none for failed payments.
-- **Why it took as long as it did to fix:** Going back to the old version needed a manual step that only two people knew.
+The setting had been added to the test system two weeks earlier, and a note about production was in the ticket. The ticket was closed before the release, so nobody read the note again. Our tests could not catch this, because they only run on the test system, where everything was fine.
 
-**What went well:** Support had a direct line to the developer on call.
+It took us 26 minutes to notice. We get an alert when the shop is slow. We had none for failed payments, and in fact the shop was very fast that morning.
 
-**Where we were lucky:** It was a quiet Tuesday. The spring sale started on Thursday.
+The fix took another 21 minutes. The actual step back to the old version takes two minutes, but only two people knew how to do it, and one of them was on a train.
+
+**What went well**
+
+Support came straight to the developer on call and did not open a ticket. The decision to go back, instead of guessing the setting, was quick and it was right.
+
+**Where we were lucky**
+
+It was an ordinary Tuesday. The spring sale began on Thursday, with about ten times as many orders.
 
 | Action | Prevents it, finds it sooner or fixes it faster? | Owner | Date | Done? |
 |---|---|---|---|---|
-| The app refuses to start if a required setting is missing | Prevents it | Lead, shop team | 14 March | Yes |
-| Alert when more than 5 payments fail in 5 minutes | Finds it sooner | Developer on call | 10 March | Yes |
-| One command to go back to the previous version | Fixes it faster | Lead, platform | 28 March | No |
+| The app refuses to start when a required setting is missing | Prevents it | Lead, shop team | 14 March | Yes |
+| An alert when more than 5 payments fail within 5 minutes | Finds it sooner | Developer on call | 10 March | Yes |
+| One command to go back to the previous version, tried out by everyone who is on call | Fixes it faster | Lead, platform | 28 March | Yes, but late |
+
+**Message to customers**
+
+We wrote to the customers who had seen the error and were logged in: "On Tuesday morning you could not pay by card in our shop. That was our mistake, and it is fixed. You have not been charged. Your cart is still there if you would like to try again."
+
+**One month later**
+
+The third action was still open. The lead of the platform team had been waiting for a quiet week. We moved it to the top of the list, and it was finished four days later.
 
 </details>
 

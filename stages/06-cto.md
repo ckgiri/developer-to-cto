@@ -21,7 +21,7 @@ You make a small number of big decisions with incomplete information, and you li
 
 A person who does well in one row may be unhappy in another. Before you accept a CTO job, ask: "What must be different one year from now because you hired me?"
 
-<!-- [CK STORY: what a normal week looks like for you as CTO of a company of about 20 people] -->
+<!-- [CK STORY: what a normal week looks like for you as a CTO] -->
 
 ## What changes from Head of Engineering
 

@@ -101,35 +101,49 @@ Check your notes before you send them. Remove words such as "good fit" or "nice"
 <details>
 <summary><b>Open the example</b></summary>
 
-This example is made up. "Example Shop" is an online shop with 12 people in technology. The candidate is made up too.
+This example is made up, and so is the candidate. It is the same online shop as in the other templates.
 
 **Role:** Backend developer, orders team
 
+**Why we need this person now:** Sam looks after the supplier import alone, and four more suppliers are coming this year.
+
 **After six months, this person has:**
 
-1. Taken over the supplier import from Sam.
-2. Added two suppliers alone.
-3. Handled at least one production problem from alert to fix.
+1. Taken over the supplier import, so that Sam can go on holiday.
+2. Added two suppliers without help.
+3. Handled one production problem from the alert to the fix.
 
 | Skill | Must have, or can learn here? | How we check it | Who checks it |
 |---|---|---|---|
-| Finds the cause of a bug step by step | Must have | Question about a real bug | Interviewer 1 |
-| Writes code others can read | Must have | Work sample | Interviewer 2 |
-| Explains problems to non-technical people | Can learn here | Asks the candidate to explain the bug to purchasing | Interviewer 1 |
-| Knows our framework | Can learn here | Short talk about the work sample | Interviewer 2 |
+| Finds the cause of a bug step by step | Must have | Ask about a real bug, then keep asking | Interviewer 1 |
+| Writes code that others can read | Must have | Work sample: review and fix a small import | Interviewer 2 |
+| Explains problems to people outside technology | Can learn here | "Now explain that bug to someone in purchasing" | Interviewer 1 |
+| Knows our framework | Can learn here | Comes up in the talk about the work sample | Interviewer 2 |
 
-**One interview, by interviewer 1**
+**What a good answer sounds like, for the bug question:** a weak answer is a list of things they tried. A good one tells us what they thought was wrong, how they checked it, and what they changed so that it stays fixed.
+
+**Notes from interviewer 1**
 
 | Skill | Score | What they said or did |
 |---|---|---|
-| Finds the cause of a bug step by step | 3 | Orders were saved twice. Compared the logs of both requests, found a double click, added a unique index and a test |
-| Explains problems to non-technical people | 2 | Used "race condition" twice. Got clearer after I asked for an example |
+| Finds the cause of a bug step by step | 3 | Some orders were saved twice. First suspected the payment provider and was wrong. Then compared the logs of two requests, saw that they were 200 milliseconds apart, and understood that people were double-clicking. Added a unique index and a test |
+| Explains problems to people outside technology | 2 | Said "race condition" twice. When I asked for an example, compared it to two people grabbing the last item on a shelf, which was good. Needed the push |
 
-- **What would they need from us to do well?** Practice in talking to purchasing, with someone next to them at first.
-- **What did I not find out?** If they have been on call before.
-- **My answer:** Hire
+**What would they need from us to do well?** Someone at their side for the first few calls with purchasing.
 
-**The decision:** Hire. Both interviewers scored 3 on bugs and readable code. The candidate meets every "must have". Explaining scored 2, which the person can learn here: they improved during the interview, and the lead will join the first calls with purchasing.
+**What did I not find out?** If they have ever been on call. I ran out of time, and I should have asked earlier.
+
+**My answer:** Hire
+
+**The decision**
+
+Interviewer 2 gave a 3 for the work sample, so both "must have" skills are covered. We talked for a while about the 2. Interviewer 1 was worried about it, because purchasing can be impatient. In the end we agreed that the shelf comparison showed that the person can do it with some practice, and the lead offered to join the first calls.
+
+Decision: hire. The lead calls the candidate tomorrow and asks about on-call work in the same conversation.
+
+**Six months later**
+
+Sam went on holiday in week 20 and nobody had to call. Two suppliers were added, the second one without help. What we missed: the new colleague had never been on call and found the first night very stressful. That question is now part of interview 1.
 
 </details>
 

@@ -83,32 +83,44 @@ If you missed the goal, write down why before you make a new plan. "No time" oft
 <details>
 <summary><b>Open the example</b></summary>
 
-This example is made up. It continues the self-assessment example.
+This example is made up. It is the same developer as in the [self-assessment](self-assessment.md) example, three months later, so you can also see what went wrong.
 
-**My goal: in 90 days I will be able to** lead a small project without doing other people's parts.
+**In 90 days I will be able to:** lead a small project without doing other people's parts for them.
 
-**I will know it worked when:** the supplier import is live, and two teammates built at least two thirds of it.
+**I will know it worked when:** the supplier import is live, and Sam and Robin have written most of it. My lead can check that in the commit history.
+
+**Why this matters to my team:** right now, everything difficult waits for me. That was fine with two projects. We have four.
 
 | | |
 |---|---|
-| Project or task | Import product files from two new suppliers |
-| Who needs it | The purchasing team, who type the data by hand today |
-| What I will do that I have not done before | Hand over the hardest part, which is reading the files |
-| What could stop me | I get nervous before a date and take the work back |
-| What I will drop or hand over to make time | The weekly server updates go to Robin |
+| Project or task | Import the product files of two new suppliers |
+| Who needs it | The purchasing team. They type about 300 products a week by hand |
+| What I will do that I have not done before | Give away the hardest part, which is reading the files |
+| What could stop me | Me. I get nervous before a date and take the work back |
+| What I will drop or hand over to make time | Robin takes over the weekly server updates |
 
 | Days | Focus | My actions | Done? |
 |---|---|---|---|
-| 1 to 30 | Learn and start small | 1. Write the one-page plan.<br>2. Split the work with Sam and Robin.<br>3. Hand over the server updates. | Yes |
-| 31 to 60 | Do the real work with support | 1. Pair with Sam for the first two days on file reading.<br>2. Send a short update every Friday.<br>3. Ask my lead to tell me when I take work back. | Yes |
-| 61 to 90 | Do it with less help, then show it | 1. Put the first supplier live.<br>2. Let Sam present it to purchasing.<br>3. Ask the team what I should change. | Partly |
+| 1 to 30 | Learn and start small | 1. Write the one-page plan and let Sam and Robin pick it apart.<br>2. Split the work together, not alone at my desk.<br>3. Show Robin the server updates twice, then stop doing them. | Yes |
+| 31 to 60 | Do the real work with support | 1. Pair with Sam on the file reading for two days, with Sam typing.<br>2. Send purchasing a short update every Friday.<br>3. Ask my lead to say so when I take work back. | Yes |
+| 61 to 90 | Do it with less help, then show it | 1. Put the first supplier live.<br>2. Let Sam present it to purchasing.<br>3. Ask both of them what I should do differently. | Partly |
 
 **Weekly note, week 6**
 
-- **What I did for my goal:** Sam was stuck for a day. I asked questions and did not touch the code. Sam solved it.
-- **What I will do next week, or what help I need:** Purchasing has not sent the second file. I need my lead to call them.
+- **What I did for my goal:** Sam was stuck on the date formats for most of Tuesday. I sat on my hands and asked questions. It took until four o'clock, and it would have taken me an hour. But Sam found a second problem on the way that I would have missed.
+- **What I will do next week, or what help I need:** We still do not have the file from the second supplier. I have asked twice. I need my lead to call the head of purchasing.
 
-**At the end:** The first supplier is live. The second is two weeks late, because the file came late. I took work back once, in week 9. Next step: ask for the file before I plan the dates.
+**Weekly note, week 9**
+
+- **What I did for my goal:** The opposite of it. The demo was on Thursday, and on Wednesday night I rewrote Robin's error messages. Robin noticed in the morning and was polite about it.
+- **What I will do next week, or what help I need:** Apologise, and give Robin the part for the second supplier from start to end.
+
+**At the end**
+
+- **Did I reach the goal? What is the proof?** Mostly. The first supplier is live, and more than two thirds of the code came from Sam and Robin. The second supplier is two weeks late, because the file arrived late.
+- **What was harder than I expected?** Being quiet.
+- **What will I keep doing?** The Friday updates. Purchasing stopped calling me.
+- **Next step:** Another project of the same size. This time I will ask for the files before I tell anyone a date.
 
 </details>
 

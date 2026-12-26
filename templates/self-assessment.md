@@ -82,21 +82,25 @@ Nobody needs a 3 everywhere. The column "Matters most from" shows the stage wher
 <details>
 <summary><b>Open the example</b></summary>
 
-This example is made up. It shows five lines from a senior developer who wants to become a tech lead.
+This example is made up. It belongs to a senior developer in an online shop who is wondering about becoming a tech lead. Only five lines are shown.
 
 | Skill | Matters most from | Me | Other person | My example |
 |---|---|---|---|---|
-| I write a one-page design with more than one option | Stage 2 | 2 | 2 | Design for the returns page, with two options |
-| I split a project into parts that others can build | Stage 3 | 2 | 1 | Returns page: I split it, but Sam had to wait for me twice |
-| I hand over work and do not take it back | Stage 3 | 2 | 0 | Gave Sam the return form, then finished it myself |
-| I give estimates as a range and warn people early | Stage 3 | 1 | 1 | I warned support one day before the date |
-| I explain a technical risk without technical words | Stage 3 | 2 | 2 | Explained the payment change to the sales team |
+| I write a one-page design with more than one option | Stage 2 | 2 | 2 | The returns page. I compared doing it in the shop with doing it in the warehouse system |
+| I split a project into parts that others can build | Stage 3 | 2 | 1 | The returns page again. I did split it, but Sam had to wait for me twice |
+| I hand over work and do not take it back | Stage 3 | 2 | 0 | I gave Sam the return form. Then we got close to the date and I finished it myself |
+| I give estimates as a range and warn people early | Stage 3 | 1 | 1 | I told support about the delay one day before the date, which was too late for them |
+| I explain a technical risk without technical words | Stage 3 | 2 | 2 | I explained to sales why the payment change needed another week, and nobody was angry |
 
-- **The line where we disagreed most, and why:** Handing over work. I thought I was helping. My lead saw that Sam learned nothing from it.
-- **A strength I should use more:** Explaining technical things to other departments.
-- **The one line I will work on:** I hand over work and do not take it back.
-- **Why this one, and why now:** We start the supplier import next month, and three people will work on it.
-- **Do I want the next stage, or a better version of this one?** I want to try leading before I decide.
+**The line where we disagreed most, and why:** Handing over work. I gave myself a 2 because I had given Sam the form. My lead gave me a 0 and asked me who had finished it. I thought that I was helping. It had not occurred to me that Sam spent that evening watching someone else do the interesting part.
+
+**A strength I should use more:** Explaining things to people outside our team. My lead says that sales asks for me by name, which I did not know.
+
+**The one line I will work on:** Handing over work and leaving it there.
+
+**Why this one, and why now:** The supplier import starts next month with three people on it. If I do the same thing again, I will do it to two colleagues at once.
+
+**Do I want the next stage, or a better version of this one?** I am not sure yet. I would like to lead this one project first and see if I miss the coding.
 
 </details>
 
