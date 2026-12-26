@@ -1,9 +1,14 @@
-**What does this change, and why does it help the reader?**
+<!-- Thank you for this. If it is only a typo or a link, one sentence is enough and you can delete the rest. -->
 
-**Related issue, if there is one:**
+**What did you change, and how does it help the person reading it?**
 
-- [ ] I used plain words and short sentences
-- [ ] I opened every link I added
-- [ ] I did not invent stories, quotes or numbers, and example numbers are marked as made up
-- [ ] I checked that this advice is not already in another file
-- [ ] I agree to share this under CC BY 4.0
+**Is there an issue that belongs to it?** (If so, add the number.)
+
+**Before you send it, please check that:**
+
+- [ ] it sounds like something you would say to a colleague
+- [ ] you have opened every link you added
+- [ ] nothing is made up, or the text says that it is an example
+- [ ] no other page says the same thing already
+- [ ] nobody could recognise your company or a colleague in it, unless they agreed
+- [ ] you are happy to share it under CC BY 4.0

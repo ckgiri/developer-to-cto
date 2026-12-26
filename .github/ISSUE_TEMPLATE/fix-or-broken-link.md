@@ -1,11 +1,13 @@
 ---
-name: Fix or broken link
-about: Something is wrong, unclear or does not open
+name: Something is wrong or unclear
+about: A broken link, a mistake, or a sentence you had to read twice
 title: "Fix: "
 ---
 
-**File and section:**
+<!-- Thank you for taking the time. Short answers are fine. If you already know the fix, you can also send a pull request straight away. -->
 
-**What is wrong:**
+**Where did you find it?** (The page and the section, or a link to it.)
 
-**What it should say, or a link that works (if you know):**
+**What is wrong, or what confused you?**
+
+**Do you know what it should say, or a link that works?** (Leave this empty if you do not.)

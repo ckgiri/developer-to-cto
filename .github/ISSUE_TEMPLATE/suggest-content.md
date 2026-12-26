@@ -1,15 +1,17 @@
 ---
-name: Suggest content
-about: Suggest new advice, a template, a topic or a resource
-title: "Suggestion: "
+name: Suggest something new
+about: Advice, an example, a template, a topic or a link that is missing
+title: "Idea: "
 ---
 
-**Which stage or topic is it for?**
+<!-- A few lines are enough. We can work out the details together before anyone writes a whole page. -->
 
-**What is missing today?**
+**What were you looking for and did not find?**
 
-**What do you suggest? Give an action or an example.**
+**What would you add?** (An example says more than a general rule.)
 
-**Have you used this at work? What happened?** (Leave out private details.)
+**Have you tried it at work? What happened?** (It is also interesting if it went badly. Please leave out names and anything that is private.)
 
-**Link, if there is one, and one line on why it helps:**
+**Where would it fit?** (A stage, a topic, a template, or "no idea".)
+
+**Is there a link that belongs to it?** (If you wrote it yourself or earn money from it, please say so.)
