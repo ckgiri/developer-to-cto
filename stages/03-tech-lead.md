@@ -62,34 +62,39 @@ Finally, leave the technical words at your desk. "We need to refactor the auth m
 
 ## Three projects to do at your current job
 
-You can do all three before you have the title. Tell your manager first.
+You can do all three without having the title, provided that your manager knows about it. Doing the work first is also the most convincing way to ask for the role.
 
 ### 1. Hand over the thing only you can do
 
-1. List the tasks that would stop if you took two weeks off.
-2. Pick one. Write a one-page guide for it.
-3. Ask a teammate to do the task using only the guide. Watch, stay quiet and note where they get stuck.
-4. Fix the guide. Let them do it alone next time.
+Imagine that you are away for two weeks and nobody can reach you. What stops? Write those things down. If the list is long, you may feel a little flattered, and you should also be worried.
 
-**Done when:** a teammate has done the task twice without asking you.
+Take one of them, and not the easiest. Write a guide of about a page. Then ask a teammate to do the job with nothing but the guide, while you sit next to them and keep your mouth shut. This will be uncomfortable. They will stop at a point that is obvious to you, because you left out a step that you no longer notice yourself doing. Write down each of those places, and correct the guide the same day.
+
+The next time the task comes up, let them do it alone. They may do it more slowly than you, or in another order. Leave it.
+
+**Done when:** a teammate has done it twice without asking you anything.
 
 ### 2. Lead one small project from start to finish
 
-1. Pick work that needs two or three people and takes two to six weeks.
-2. Write one page: the goal, what you will not build, the tasks, the risks and the date range.
-3. Send a short update every week: what is done, what is next, what is at risk.
-4. After release, ask the team what to keep and what to change.
+Two or three people, two to six weeks. Anything shorter does not have enough trouble in it to learn from, and anything longer is too much for a first attempt.
 
-**Done when:** it is live, and someone outside the team can say what it was for.
+Before the start, write one page with the goal, the tasks, the risks, a range for the date, and a list of what you will not build. Show that last part to the person who asked for the project. If there is going to be an argument about it, you want to have it in the first week.
+
+While it is running, send a short update every week, always on the same day. What is finished, what comes next, what worries you. Send it in the quiet weeks as well, so that people do not get nervous when they see one.
+
+When it is live, get everyone together for an hour and ask what they would keep and what they would do differently. Ask about your own part too, and do not defend yourself.
+
+**Done when:** it is in use, and somebody outside the team can tell you what it was for.
 
 ### 3. Fix one thing that slows the whole team
 
-1. Ask each teammate: "What wastes your time every week?"
-2. Pick one answer that comes up more than once, such as slow tests, long waits for review or manual releases.
-3. Measure it for a week before you change anything.
-4. Make one change. Measure again after two weeks.
+Ask each person what wastes their time every week. Ask them one by one, because in a group the first answer becomes everyone's answer. You will hear about slow tests, about waiting for reviews, about the release that takes a whole afternoon. Something will come up twice, and that is the one to take.
 
-**Done when:** you can show the before and after numbers to your manager, even if the change did not work.
+Now measure it for a week before you touch anything. It feels like a delay, but without it you will never be able to show that you made a difference, and you may find that the problem is smaller than it felt. Counting on a sheet of paper is good enough.
+
+Then change one thing, give it two weeks, and measure again. If nothing got better, say so. You have ruled out an idea, and your team has seen that you look at results and not only at good intentions.
+
+**Done when:** you can show your manager the numbers from before and after, whatever they say.
 
 ## Common mistakes
 

@@ -74,34 +74,41 @@ If your company has a board, you will be invited sooner or later. Sequoia's note
 
 ## Three projects to do in your current job
 
-These work in your first months as CTO, and also later when you feel stuck in daily work. Close to the role but not in it yet? Ask your CTO if you can do one of them together.
+These suit your first months in the role. They are just as useful in year four, when you notice that you have been putting out fires since summer. If you are close to the job and not in it yet, ask your CTO if you can do one of them together.
 
 ### 1. Agree on three priorities with your CEO
 
-1. Ask your CEO: "What are the three things this company must get right this year?" Write down their words.
-2. Under each one, write what technology must do for it, and what you need.
-3. List the current projects that support none of the three. Suggest which to stop.
-4. Share the result with the whole company on one page. Look at it together every month.
+Ask your CEO, "What are the three things this company has to get right this year?" Write down the answer in their words. Do not translate it into projects yet, however tempting it is. If you get seven things, ask which three they would keep if the money was suddenly tight.
 
-**Done when:** you and your CEO, asked separately, name the same three priorities.
+Now take the list of everything your teams are working on, and put each project under one of the three. Some will not fit anywhere. There may be good reasons for them, and there may be a project that has simply never been stopped. Go back to the CEO with that list and suggest which ones to end. This is usually the moment when you find out if you have really agreed.
+
+Write the result on one page for the whole company, and look at it together once a month. After half a year, one of the three will have changed without anyone saying so. The monthly look is there to catch it.
+
+**Done when:** somebody asks you and the CEO separately, and gets the same three answers.
 
 ### 2. Write the technology risk list
 
-1. Ask your leads: "What could stop us from working for a week?"
-2. For each risk, write how likely it is, how bad it would be, who owns it and the next step.
-3. Test one of them for real, such as restoring a backup on a new server.
-4. Show the top five to the leadership team. Ask which ones the company accepts, and note the answer.
+Get your leads together and ask, "What could stop this company from working for a week?" Then let them talk. Engineers are very good at this question and are seldom asked.
 
-**Done when:** every top risk has an owner, and one test has shown you something you did not know.
+You will end up with twenty things. For each one, note how likely it is, how bad it would be, who looks after it and what happens next. Rough guesses will do. Sort the list and concentrate on the top five.
+
+Pick one of these and test it for real. Restore the backup on a new machine. Let the person who knows the invoicing take a day off, without a phone, and see what the others can do. It almost never goes quite as the document says.
+
+Then show the five to the rest of the leadership team. Some risks are too expensive to remove, and the company may decide to live with them. That is a proper decision, as long as it is made in the open and somebody writes it down. Otherwise it was only you who knew.
+
+**Done when:** each of the top risks has an owner, and one test has shown you something you did not know.
 
 ### 3. Prepare the person who could replace you
 
-1. List the decisions only you make today.
-2. Pick one person, or two, who could take some of them.
-3. Hand over one real decision each month. Agree on the limits, then support their choice in public.
-4. Take two weeks off and stay out of your messages. Afterwards, look at what came to a stop.
+This one gets postponed, because it touches a fear. If they can do without me, will they? In practice it goes the other way: people who cannot be replaced also cannot be promoted, and they cannot go on holiday.
 
-**Done when:** the company worked for two weeks without you, and you know what to hand over next.
+Write down which decisions only you make at the moment. Then think about who could take over some of them, one person or perhaps two, and tell them what you have in mind.
+
+Hand over one real decision each month. Agree beforehand on how far they may go. They will at some point decide something that you would have decided differently, and what you do then matters more than all the rest. Support it in front of the others, and talk about it with them alone afterwards.
+
+When you have done this for some time, take two weeks off and stay out of your messages. Look at what came to a stop while you were away. That is your list for the next few months.
+
+**Done when:** the company has managed two weeks without you, and you know what to hand over next.
 
 ## Common mistakes
 

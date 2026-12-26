@@ -68,32 +68,37 @@ This helps you with priorities as well. A wrong colour is annoying. A wrong invo
 
 ## Three projects to do at your current job
 
+You do not need a new job or a side project for these. Pick one, tell your lead that you would like to try it, and leave the other two for later.
+
 ### 1. Own one feature from first request to release
 
-1. Ask your lead for a small feature that you can take the whole way.
-2. Talk to the person who asked for it. Write down in five lines what they need.
-3. Build it, test it, get it reviewed and be there when it goes live.
-4. A week later, check the logs or ask a user if it works for them.
+Ask your lead for something small that you can take the whole way. A filter on a list or an extra email is big enough. What matters is that you are there from the first conversation until people use it.
 
-**Done when:** it is live, you have checked that people use it, and you can explain why it was needed.
+Begin with the person who asked. Sit down with them for a quarter of an hour and let them show you what they do today. Then write down what they need in about five lines and send it to them. You will probably get a correction, and that correction has just saved you a day.
+
+Build it, test it, get it through review, and be at your desk when it goes live. Then comes the part most people leave out: go back a week later. Look in the logs, or ask the person if it helped. Sometimes they have not used it at all, and finding out why will teach you more than the coding did.
+
+**Done when:** it is live, you know that somebody uses it, and you can explain why it was needed.
 
 ### 2. Draw the map of your system
 
-1. Pick one user action, such as "place an order".
-2. Follow it through the code from the click to the database and back.
-3. Draw it on one page: screens, services, tables, outside systems.
-4. Ask a senior developer to correct it. Add it to the team's documents.
+Choose one thing that a user does, such as placing an order, and follow it through the code. Start at the button and keep going until you reach the database, and then follow the answer back to the screen. Expect this to take a few afternoons. You will run into a service you have never heard of, and at least one place where you cannot see how the code gets from here to there.
 
-**Done when:** the next new person on your team can use your drawing.
+Put it on one page. Boxes and arrows on paper are fine. Leave out the details and show the screens, the services, the tables and the systems outside your company.
+
+Then take it to someone who has been there for years and ask, "What did I get wrong?" People enjoy this question. They will take your pen, and you will hear stories that are not written down anywhere. Put the corrected version where the team keeps its documents.
+
+**Done when:** the next new colleague can find their way with your drawing.
 
 ### 3. Fix five small bugs and write down the cause
 
-1. Choose five old, small bugs in different parts of the system.
-2. For each one, find the real cause before you change any code.
-3. Write three lines: what users saw, what caused it, how you fixed it.
-4. Look for a pattern. Do two of them have the same cause?
+Every team has old bugs that are too small for anyone to care about. Pick five of them, in five different corners of the system if you can. It is a cheap way to see parts of the code that you would never get to otherwise.
 
-**Done when:** all five are live, each with a test that would catch the bug if it came back.
+The rule is that you may not change anything until you know the cause. This is annoying, because with some of them you will see a quick way to make the symptom disappear. Resist it. When you have understood the bug, write three lines about it: what the user saw, why it happened, and what you changed.
+
+Once you have all five, read your notes in one go. Two of them may well have the same cause, perhaps dates, or empty values, or something that two people did at once. If so, you have found something your lead will want to hear about.
+
+**Done when:** all five are live, and each one has a test that would fail if the bug came back.
 
 ## Common mistakes
 

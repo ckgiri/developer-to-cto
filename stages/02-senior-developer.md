@@ -58,32 +58,39 @@ Find out which parts of the system make money, too. An hour of downtime in the c
 
 ## Three projects to do at your current job
 
+Any of these will show you, and your manager, whether you like the wider work. Take the one you are least comfortable with.
+
 ### 1. Lead one small project with two other people
 
-1. Ask your lead for work that is too big for one person. Say you want to practise leading, and that they stay responsible.
-2. Write the one-page design. Ask both teammates to find problems in it.
-3. Split the work so that each person owns a part they can finish alone.
-4. Spend ten minutes together each day on what is blocked.
+Look for something that is a bit too big for one person, perhaps three or four weeks of work. Ask your lead if you may run it. Say openly that you want to practise, and that you would like them to stay responsible in the background. Very few leads will refuse.
 
-**Done when:** it is live, and each teammate can explain the whole design.
+Write the one-page design first and give it to your two teammates with the request to find holes in it. They will, and by then it is their design as well. Split the work so that each of you has a part that can be finished without waiting for the others. That is harder than it sounds, and you will probably get it wrong once.
+
+Talk for ten minutes each day about what is stuck. Not about what everyone did yesterday, only about what is stuck. If a colleague gets into trouble, help them out of it and leave the work with them.
+
+**Done when:** it is live, and either of your teammates could explain the whole design to a stranger.
 
 ### 2. Make one risky part of the system safe
 
-1. Find the part of the code that everyone is afraid to touch.
-2. Write tests for what it does today, including the strange behaviour.
-3. Improve it in small steps. Release each step.
-4. Write half a page on how it works and what to watch out for.
+You know which part this is. When it comes up in planning, everyone looks at the table.
 
-**Done when:** another developer has changed that part without asking you first.
+Start with tests that describe what the code does today, including the things that look wrong. Do not correct them yet. Some customer may depend on the strange rounding, and you want to find that out from a test and not from a phone call. This stage is slow and has nothing to show for itself, so tell your lead in advance that it will take a while.
+
+After that, improve it in small steps and release each one. If something breaks, you will know which step it was. At the end, write half a page on how the thing works and where the traps are.
+
+**Done when:** a colleague has changed that code without asking you first.
 
 ### 3. Help one developer grow for three months
 
-1. Find a teammate who wants help, and ask them what they want to get better at.
-2. Meet for 30 minutes every two weeks. Pair on one real task each time.
-3. Give them a slightly harder task than last time. Be easy to reach.
-4. At the end, ask what helped and what did not.
+Find someone who wants this. If you choose a person who did not ask, you will both be relieved when it is over. Ask what they would like to get better at, and accept the answer, even if you would have picked something else for them.
 
-**Done when:** they do something alone that they needed you for at the start.
+Half an hour every two weeks is enough, plus one real task that you do together each time. Make the tasks a little harder as you go. The right size is one where they are unsure, and where you are near enough to help before they get desperate.
+
+You will catch yourself explaining too much. When you notice it, stop and ask what they would try next.
+
+At the end, ask what helped and what did not. Some of what you were proud of will turn out to have been useless, and a remark you had forgotten will have made the difference.
+
+**Done when:** they do something alone that they needed you for at the beginning.
 
 ## Common mistakes
 

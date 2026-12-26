@@ -63,34 +63,41 @@ Keep a list of your vendors with the end date and the notice period of each cont
 
 ## Three projects to do at your current job
 
-You can do these as a manager or an architect if your boss agrees to share the numbers you need.
+You can do these as a manager or as an architect, if your boss is willing to share some numbers with you. Asking for them is already a useful conversation.
 
 ### 1. Write the one-page tech strategy
 
-1. Ask five people outside engineering: "What do you need from us this year?" and "What worries you about us?"
-2. Ask each lead for the biggest risk and the biggest waste in their area.
-3. Write one page: the current state, up to three priorities, what you will not do and how you will measure each priority.
-4. Share the draft with the people you asked. Change it. Then use it for real choices every month.
+Go and see five people who are not in engineering. Ask them what they need from you this year, and what worries them about you. The second question will be met with a polite silence. Wait. What comes after it is what you came for.
 
-**Done when:** a lead has said no to something and pointed to the page as the reason.
+Then ask each of your leads about the biggest risk and the biggest waste in their area. You will hear things that do not fit together, and some of them cannot all be done. Choosing between them is the actual work here, and nobody can do it for you.
+
+Put the result on one page with the [template](../templates/one-page-tech-strategy.md): where you are, no more than three priorities, how you will measure them, and what you will leave alone. Take the draft back to the people you asked. They will look for their own point first, so be ready to explain why it is missing.
+
+From then on, bring the page along whenever you have to choose something, at least once a month.
+
+**Done when:** one of your leads has turned something down and used the page to explain it.
 
 ### 2. Build next year's engineering budget
 
-1. Get the last 12 months of costs from finance. Group them into people, cloud, tools and outside help.
-2. Find what nobody uses. Cancel it, after you ask the teams.
-3. Make three versions: the same money, a bit less and a bit more. Write what the company gets or loses in each.
-4. Go through it with someone in finance before you present it.
+Ask finance for the costs of the last twelve months, and sort them into people, cloud, tools and outside help. This alone will take longer than you think, since the names in the accounts were not chosen for you. Make a friend in finance. You will need one every year.
 
-**Done when:** you have presented it and answered the questions on cost without help.
+As you go through the list, you will find a tool that nobody remembers buying. Ask the teams before you cancel it, because it may turn out to run something at night.
+
+Then prepare three versions: the same money as this year, a little less, and a little more. For each one, write what the company would get or lose, in words that the head of sales would understand. The version with less money is the one to do most carefully. If you ever need it, you will need it quickly.
+
+Go through the whole thing with your friend in finance before you present it. Better that they find the mistake.
+
+**Done when:** you have presented it and could answer the questions about cost yourself.
 
 ### 3. Change one habit across all teams
 
-1. Pick one problem that shows up in several teams, such as painful releases or repeated incidents.
-2. Try a fix with one team that wants it. Give it a month.
-3. Let that team show the result to the others in its own words.
-4. Offer help to the next team. Write the habit down once two or three teams use it.
+Look for a problem that you see in several teams, such as releases that everyone dreads, or incidents that come back. Your first idea will be to write a rule and send it to everyone. People will read it, agree with it, and carry on as before.
 
-**Done when:** a team that was not in the first test uses it without being pushed.
+Try it with one team instead, one that is already unhappy about the problem. Work out a fix with them and give it a month. Then ask that team to show the others what they did, in their own words and with the parts that went wrong. A developer who says "we hated the first week" is far more convincing than you are.
+
+Offer your help to the next team that is curious. Write the habit down once two or three teams have it. By then you will know which half of your original idea was unnecessary.
+
+**Done when:** a team that was not part of the test has started to do it without being pushed.
 
 ## Common mistakes
 

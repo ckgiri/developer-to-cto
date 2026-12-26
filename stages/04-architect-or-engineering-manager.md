@@ -102,34 +102,39 @@ And practise saying no in a way that leaves the other person with a choice. We c
 
 ## Three projects to do at your current job
 
-Pick from your path. Curious about the other side? Do one from there too.
+The first project belongs to the architect's path and the second to the manager's. If you have not decided yet, start with the third.
 
 ### 1. Architect: lead one decision that affects two teams
 
-1. Find a choice that both teams keep working around, such as who owns customer data.
-2. Talk to each team alone. Write down what they need and what they fear.
-3. Write a [decision record](../templates/decision-record.md) with at least two real options.
-4. Hold one meeting to decide. Visit both teams a month later to see what happened.
+Somewhere between two teams, there is a question that nobody has answered. Who owns the customer data? Which system decides the price? You can recognise it by the workarounds: both teams have built something to avoid talking about it.
 
-**Done when:** both teams follow the decision and can explain the reason for it.
+Speak to each team by itself first. Ask what they need, and also what they are afraid of, since this second answer usually explains why nothing has happened. One team may expect to end up with all the work. Write down both sides in such a way that each would say, "Yes, that is our position."
+
+Then put it into a [decision record](../templates/decision-record.md) with at least two options that you could live with. Hold one meeting to decide. If you have talked to everyone beforehand, it will be short and almost boring, and that is a good sign.
+
+Go and visit both teams a month later. A decision that looked clear in the meeting often gets a new workaround by the third week.
+
+**Done when:** both teams follow the decision, and people in each of them can explain why it was made.
 
 ### 2. Engineering Manager: run the full growth cycle for one person
 
-1. Ask your manager if you can take responsibility for one person's growth, or for an intern.
-2. Agree on one goal for three months, using the [90-day growth plan](../templates/90-day-growth-plan.md).
-3. Find real work that trains that skill. Give feedback within a day or two of seeing it.
-4. Write a fair, short review at the end. Ask your manager to check it before you share it.
+Before you are responsible for six people, try it properly with one. Ask your manager if you may look after an intern or a newer colleague for three months, and tell that person what you are doing and why.
 
-**Done when:** the person can name what got better, and nothing in the review surprises them.
+Agree on one goal together and write it into a [90-day growth plan](../templates/90-day-growth-plan.md). Your main job is then to find real work that trains the skill, which means that you will have to negotiate with other people for it. That is a large part of management, and it is rarely mentioned.
+
+When you see something, good or bad, talk about it within a day or two. Keep a few notes with dates. You will need them, because at the end you write a short, fair review, and without notes you will only remember the last two weeks. Let your manager read it before you share it.
+
+**Done when:** the person can say what they are better at now, and nothing in the review came as news to them.
 
 ### 3. Both: shadow the other path for a month
 
-1. Find someone on the other path, inside or outside your company.
-2. Ask to see their normal week. Join two meetings if you may.
-3. Do one of their tasks: comment on a design, or plan the team's capacity for a month.
-4. Write down what gave you energy and what you avoided.
+Find somebody who does the job you are unsure about. It can be a person in another company, if yours is too small. Ask them to show you an ordinary week from their calendar, and if you may sit in on two of their meetings. Choose ordinary ones. The big strategy workshop will give you the wrong idea.
 
-**Done when:** you can explain to a friend why you choose one path for now.
+Then do a piece of the work yourself. Comment on a design for another team, or work out what your team can really get done next month, with the holidays and the support duty taken off.
+
+Take notes on your own reactions while it is going on. When did you forget the time? What did you put off until Friday? People tend to talk themselves into the job with the better title, and your notes will be more honest than your memory.
+
+**Done when:** you can tell a friend which path you want for now, and why, without mentioning the title.
 
 ## Common mistakes
 
