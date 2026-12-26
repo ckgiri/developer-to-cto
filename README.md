@@ -89,9 +89,9 @@ I am C.K. Giri, a Solution Architect and the CTO of an IT company of about 20 pe
 
 I have also written three books:
 
-- *The CTO Mindset* [LINK TO CHECK: The CTO Mindset]
-- *Ship Ugly First* [LINK TO CHECK: Ship Ugly First]
-- *The Cost of Clever* [LINK TO CHECK: The Cost of Clever]
+- *The CTO Mindset*: [about the book](https://github.com/ckgiri/the-cto-mindset), [Kindle on Amazon India](https://www.amazon.in/dp/B0HV2R1FZ5)
+- *Ship Ugly First*: [about the book](https://github.com/ckgiri/ship-ugly-first), [Kindle on Amazon India](https://www.amazon.in/dp/B0HSFGT7Y1)
+- *The Cost of Clever*: [about the book](https://github.com/ckgiri/the-cost-of-clever), [Kindle on Amazon India](https://www.amazon.in/dp/B0HTMFZWHN)
 
 You do not need the books to use this repo. More of my work is on [GitHub](https://github.com/ckgiri).
 
