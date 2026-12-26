@@ -6,23 +6,23 @@
 
 ## What the job really is
 
-You answer for what the team ships, including the code you did not write.
-You make sure everyone knows what to build next, why it matters and what "done" means.
-You still write code, but unblocking other people comes first.
+You answer for what the team ships, and most of it was written by somebody else.
+People should know what comes next, why it matters and when it counts as done, and if they do not, that is yours to repair.
+You still write code, but when a colleague is stuck, your own code waits.
 
-In some companies the tech lead also manages people: leave, salaries, performance reviews. In others, a manager does that. Ask your boss which one you are. Do it in your first week.
+In some companies the tech lead also looks after holidays, salaries and yearly reviews. In others, a manager does. Find out in your first week which kind you are, because half of the trouble in this role comes from two people who each thought that the other one was doing it.
 
 ## What changes from Senior Developer
 
 | As a Senior Developer | As a Tech Lead |
 |---|---|
-| You solve the hardest problem yourself | You decide who should solve it, and help them |
-| You get long blocks of time to code | Your day is cut up by questions and meetings |
-| A good week means your work shipped | A good week means the team's work shipped |
-| You raise a risk | You raise it, suggest a plan and follow up |
-| You argue for the best technical option | You choose an option the team can build and maintain |
+| You solve the hardest problem | You choose who gets it, and help them |
+| You have long mornings to code | Your day comes in pieces of 25 minutes |
+| It was a good week if you shipped something | It was a good week if the team did |
+| You point out a risk | You point it out, bring a plan and stay with it |
+| You argue for the best technical solution | You choose one that this team can build and look after |
 
-The hardest part is that you may feel less useful. You will finish some days with no code written. If three people got unstuck because of you, that was a working day.
+Nobody warns you about the evenings. You close the laptop after nine hours, and there is nothing you could show to anyone. No code, only conversations. But if three people got unstuck today because of you, that was a full day of work. It takes most people some months to believe it.
 
 <!-- [CK STORY: a day or week early in your time as a lead when you wrote almost no code, and how you saw later that it was useful] -->
 
@@ -126,35 +126,34 @@ What makes this hard is that the bad option feels like helping.
 
 ## Questions for your next one-to-one
 
+This one is with your own boss. You spend so much time asking others how they are doing that it is easy to forget to ask for yourself.
+
 - "What do you expect from me that I am not doing yet?"
-- "Which decisions can I make alone, and which do you want to hear about first?"
-- "If we could finish only one thing this month, which one would you pick?"
-- "What are other teams saying about working with us?"
+- "Which decisions are mine, and which ones do you want to hear about first?"
+- "If we could finish only one thing this month, what should it be?"
+- "What do the other teams say about working with us?"
 
 ## You are ready for the next stage when...
 
-Answer with a recent example for each line. If you have no example, it is not a yes yet.
+Try to remember a real case for each of these. If you have to think for a long time, leave the box empty.
 
-- [ ] You took at least a week off and the team kept shipping.
-- [ ] Your team can explain what it is building and why, without you in the room.
-- [ ] A teammate now does something well that only you could do before.
-- [ ] You gave someone hard feedback, and you still work well together.
-- [ ] You told a stakeholder about a late project early, and brought options.
-- [ ] You agreed to a technical choice that was not your favourite, and helped it succeed.
-- [ ] People from other teams ask for your view on their plans.
+- [ ] You were away for a week or more, and the team went on shipping.
+- [ ] Your team can explain what it is building, and why, when you are not in the room.
+- [ ] Somebody else is now good at a thing that only you could do before.
+- [ ] You told someone something hard, and the two of you still work well together.
+- [ ] A project was going to be late, and you said so early and brought options.
+- [ ] A technical decision went against you, and you helped it to succeed.
+- [ ] Other teams come and ask what you think of their plans.
 
-**Mostly yes?** Go to [Stage 4](04-architect-or-engineering-manager.md) and compare the two paths. If you enjoyed the system problems most, read the architect side first. If you enjoyed helping people grow, read the manager side first.
+If this looks good, go to [Stage 4](04-architect-or-engineering-manager.md), where the path divides. Were the puzzles between systems the best part of this year? Then read the architect's side first. If it was seeing somebody grow, begin with the manager's.
 
-**Mostly no?** Pick the project above that matches your first empty box.
+If there are still several empty boxes, take the first one and look for the project that fits it.
 
-**Happy here?** You can stay. A good tech lead is valuable for a whole career.
+And you can also stay. A good tech lead is worth a great deal to any company, and there is no rule that says you have to want more.
 
 ## Use these with this stage
 
-- [Incident review](../templates/incident-review.md): lead the next one.
-- [Talking to the CEO](../topics/talking-to-the-ceo.md): the same order works for any stakeholder.
-- [Hiring](../topics/hiring.md): read it before you join your first interview.
-- [Using AI in your team](../topics/using-ai-in-your-team.md): agree on half a page of rules.
+Offer to lead the next [incident review](../templates/incident-review.md). It is good practice in asking questions without blaming anyone. The page on [talking to the CEO](../topics/talking-to-the-ceo.md) works for any stakeholder, whatever their title. Read [hiring](../topics/hiring.md) before your first interview and not after it, and use the page on [AI](../topics/using-ai-in-your-team.md) to agree on half a page of rules with your team.
 
 ## Resources
 

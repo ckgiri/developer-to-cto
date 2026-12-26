@@ -6,24 +6,24 @@
 
 ## What the job really is
 
-You run the engineering department: its people, its budget and its promises to the rest of the company.
-You work through leads and managers, so most of your results come from choosing, training and trusting them.
-You build the way of working that lets several teams ship without asking you.
+You run the whole engineering department, with its people, its budget and the promises it has made to everybody else.
+Nearly everything you achieve, you achieve through your leads, so choosing them and helping them to grow is the centre of the job.
+If you do it well, several teams can deliver without asking you first.
 
-Your title may be Head of Engineering, Engineering Director or VP of Engineering. In a small company, the CTO does this job too.
+It may be called Head of Engineering, Engineering Director or VP of Engineering. In a small company there is no such title, and the CTO does all of this as well.
 
 ## What changes from Architect or Engineering Manager
 
 | Before | As a Head of Engineering |
 |---|---|
-| You know every person's work | You know every lead well, and the others through them |
-| You solve the problem in front of you | You ask why this kind of problem keeps coming back |
-| You work with the budget you get | You propose the budget and defend it |
-| You hire for one team | You decide which roles the department needs next year |
-| You protect your own team | You may move people away from a team you like |
-| You hear bad news directly | Bad news reaches you late, unless you make it safe to share |
+| You know what each person is working on | You know your leads well, and the others through them |
+| You solve the problem on your desk | You ask why this sort of problem keeps landing there |
+| You work with the budget you are given | You propose it, and defend it |
+| You hire for one team | You think about which roles will be missing next year |
+| You protect your own team | You may have to take someone away from a team you like |
+| Bad news reaches you directly | It reaches you late, unless you have made it safe to tell you |
 
-The hardest part is distance. You see less with your own eyes, and people are more careful about what they say to you. You need a few simple ways to find out what is really going on.
+The distance is hard to get used to. You walk into a room and the conversation changes. People prepare before they speak to you, and what you hear has been polished on the way. Nobody is lying to you. But if you do not go looking for the unpolished version, you will be the last to know.
 
 <!-- [CK STORY: a time you found out late about a problem in a team, why nobody had told you, and what you changed] -->
 
@@ -129,35 +129,32 @@ Then ask yourself why you did not see the eleven requests before the CEO asked.
 
 ## Questions for your next one-to-one
 
-- "Which promise from engineering do you trust least right now?"
-- "If the budget were cut by a tenth, what would you protect first?"
-- "What do you hear about my teams that I may not hear?"
-- "Which lead do you think could do my job, and what do they still need?"
+Take one of these to the CTO, the CEO, or whoever you report to. They are not comfortable, and that is why the answers are worth having.
+
+- "Which promise from engineering do you trust the least at the moment?"
+- "If we had a tenth less money, what would you protect first?"
+- "What do you hear about my teams that probably does not reach me?"
+- "Which of my leads could do my job one day, and what is still missing?"
 
 ## You are ready for the next stage when...
 
-Answer with a recent example for each line. If you have no example, it is not a yes yet.
+By now you know how this works. No example, no tick.
 
-- [ ] Your leads make most decisions without you, and you agree with most of them.
-- [ ] You built a budget and stayed close to it, or explained early why you would not.
-- [ ] You stopped a project that was going nowhere, and explained why.
-- [ ] Someone could take over your job for a month, and you know who.
-- [ ] Heads of other departments ask for your view on things outside technology.
-- [ ] You can explain how your company makes money, and what threatens it.
+- [ ] Your leads take most decisions without you, and you would have agreed with most of them.
+- [ ] You planned a budget and stayed close to it, or you said early why you would not.
+- [ ] You ended a project that was going nowhere, and explained it to the people on it.
+- [ ] Somebody could do your job for a month, and you know who.
+- [ ] Other departments ask for your opinion on things that have nothing to do with technology.
+- [ ] You can explain how your company earns its money, and what could threaten that.
 - [ ] You made a decision that was good for the company and unpopular in engineering.
 
-**Mostly yes?** Go to [Stage 6: CTO](06-cto.md).
+If you have most of them, read [Stage 6: CTO](06-cto.md). If the gaps are mostly about people, spend the next months with your leads. If they are about money, begin with the budget project.
 
-**Mostly no?** If your gaps are about people, work on your leads first. If they are about money, start with the budget project.
-
-**Prefer running the department to setting its direction?** Some companies have both a CTO and a VP of Engineering for this reason. This role can be the better one for you.
+Perhaps you find that you like running the department more than thinking about where it should go. Some companies have a CTO and a VP of Engineering side by side for exactly this reason, and the second of these may suit you far better.
 
 ## Use these with this stage
 
-- [One-page tech strategy](../templates/one-page-tech-strategy.md): see the filled example first.
-- [Money for tech people](../topics/money-for-tech-people.md): use it to prepare the budget project.
-- [Hiring](../topics/hiring.md): give every lead the same process.
-- [Incident review](../templates/incident-review.md): use one format in all teams.
+Before you write your own [one-page tech strategy](../templates/one-page-tech-strategy.md), read the filled-in example in the template. The page on [money](../topics/money-for-tech-people.md) will help you with the budget. Give all your leads the same [hiring process](../topics/hiring.md), so that a candidate meets one company and not four, and agree on one format for the [incident review](../templates/incident-review.md).
 
 ## Resources
 

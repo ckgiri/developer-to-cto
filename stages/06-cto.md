@@ -6,20 +6,24 @@
 
 ## What the job really is
 
-You decide how technology helps the company earn money, save money and stay out of trouble.
-You are part of the leadership team first, and the voice of engineering second.
-You make a small number of big decisions with incomplete information, and you live with the results.
+You decide how technology helps the company to earn money, to save money and to stay out of trouble.
+You belong to the leadership team first, and you speak for engineering second, which your old colleagues will not always like.
+There are only a few really big decisions in a year, you never have all the facts, and you live with the results.
 
 ## The job depends on the company
+
+Two people with this title can have almost nothing in common. What fills the week depends mostly on the size of the place.
 
 | Company | What often fills the week |
 |---|---|
 | Startup, a handful of people | Writing code, talking to users, choosing the first tools, hiring the first developers |
-| Small company, around 20 people | Leading the team, client or sales meetings, budgets, architecture, some code |
+| Small company | Leading the team, client or sales meetings, budgets, architecture, some code |
 | Medium company, with several teams | Working through leads, planning with other departments, security, large contracts |
 | Large company | Strategy, the board, company-wide risk, partners, choosing senior leaders |
 
-A person who does well in one row may be unhappy in another. Before you accept a CTO job, ask: "What must be different one year from now because you hired me?"
+Somebody who is brilliant in the first row can be miserable in the last one, and the other way round. A company may also grow from one row into the next while you are in the chair, and then you have a new job without having applied for it.
+
+So before you accept, ask one question: "What has to be different a year from now because you hired me?" If you get three different answers from three people, you know what your first month will be about.
 
 <!-- [CK STORY: what a normal week looks like for you as a CTO] -->
 
@@ -27,14 +31,14 @@ A person who does well in one row may be unhappy in another. Before you accept a
 
 | As a Head of Engineering | As a CTO |
 |---|---|
-| You ask "Are we building it well?" | You ask "Are we building the right thing at all?" |
-| You plan a quarter or a year | You also think two or three years ahead |
-| Your main group is your leads | Your main group is the CEO and the other leaders |
-| You defend the engineering budget | You help decide the budget of the whole company |
-| You carry delivery risk | You also carry security, legal and supplier risk |
-| Your boss knows how engineering works | Your boss may not, so you have to explain it |
+| Are we building it well? | Should we be building this at all? |
+| You plan a quarter or a year | You also have to think two or three years ahead |
+| Your leads are your main group | The CEO and the other leaders are |
+| You defend the engineering budget | You help to divide the money of the whole company |
+| You worry about delivery | You also worry about security, contracts and suppliers |
+| Your boss knows how engineering works | Your boss may not, and it is up to you to explain it |
 
-The hardest part is that few people will tell you that you are wrong. Your team is careful around you, and your CEO may not know the technology. Find two or three CTOs outside your company to talk to.
+It can be a lonely job. Your team is careful around you, and your CEO may not be able to tell when you are wrong about the technology. So nobody says anything, and you begin to think that you are always right. Look for two or three CTOs in other companies, and have lunch with them regularly. They will tell you.
 
 ## Skills to learn
 
@@ -142,34 +146,33 @@ It may still be a yes. Companies sometimes have to bend for a customer like that
 
 ## Questions for your next meeting with the CEO
 
-- "What keeps you awake about this company at the moment?"
+Most of these meetings are about whatever is urgent. Keep the last ten minutes free for one of these.
+
+- "What worries you most about this company at the moment?"
 - "What do customers or investors ask you about our technology?"
 - "Which of my decisions did you not understand?"
-- "What should technology stop doing?"
+- "What should we in technology stop doing?"
 
 ## You are doing this job well when...
 
-There is no next stage in this repo. Use this list twice a year to check yourself.
+There is no next stage here. Take this list out twice a year, perhaps in the quiet week in summer and again in December.
 
-- [ ] You can say how each big technology project helps the company, in one sentence.
-- [ ] Your CEO hears about technical problems from you first.
-- [ ] Other leaders involve you before they promise something to a customer.
-- [ ] Your team ships without your daily input.
-- [ ] You know your top risks, and at least one got smaller in the last six months.
+- [ ] For each large technology project, you can say in one sentence how it helps the company.
+- [ ] When something goes wrong, the CEO hears it from you first.
+- [ ] The other leaders talk to you before they promise something to a customer.
+- [ ] Your team delivers without hearing from you every day.
+- [ ] You know your biggest risks, and at least one of them has become smaller in the last six months.
 - [ ] You stopped something this year.
-- [ ] There is someone who could do your job, and they know you think so.
+- [ ] Somebody could do your job, and they know that you think so.
 - [ ] You still like most of your weeks.
 
-**What comes next?** You could do the same job in a larger or an earlier company, advise others, start your own company or go back to building. Going back to a hands-on role is a good choice too.
+What comes after this? Some do the same job in a bigger company, or in one that is just beginning. Some advise others, or start something of their own. And some go back to building software, and are surprised by how much they had missed it. That is not a step down.
 
-**Last box empty for a long time?** Look at the job, not only at yourself. A different size of company, or a different stage on this path, may fit you better.
+If the last box has been empty for a long time, do not look for the fault only in yourself. It may be the size of the company, or it may be that another stage on this path suited you better. You are allowed to go back to it.
 
 ## Use these with this stage
 
-- [One-page tech strategy](../templates/one-page-tech-strategy.md): use it for project 1.
-- [Talking to the CEO](../topics/talking-to-the-ceo.md): has a short update you can send every week.
-- [Build vs buy](../topics/build-vs-buy.md): has a list of checks before you sign.
-- [Using AI in your team](../topics/using-ai-in-your-team.md): has answers to questions your CEO may ask.
+The [one-page tech strategy](../templates/one-page-tech-strategy.md) goes with project 1. In [talking to the CEO](../topics/talking-to-the-ceo.md) there is a short update that you can send every week, and in [build vs buy](../topics/build-vs-buy.md) you will find what to check before you sign anything. The page on [AI](../topics/using-ai-in-your-team.md) prepares you for some questions that are certainly on their way.
 
 ## Resources
 

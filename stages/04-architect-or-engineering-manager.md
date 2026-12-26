@@ -10,27 +10,27 @@ In a small company, one person often does both jobs. If that is you, read both p
 
 ## What the job really is
 
-**Architect:** You guide the technical choices that affect several teams.
-You find the decisions that are expensive to undo and make sure they get enough thought.
-You have little formal power, so you get things done by explaining well and being right often enough to be trusted.
+**As an architect,** you look after the technical choices that touch several teams.
+Your eye is on the ones that will be expensive to undo, and you see to it that somebody has thought about them properly.
+You can rarely give orders, so everything depends on whether people trust your judgement and understand what you say.
 
-**Engineering Manager:** You are responsible for the people in a team and for the results they produce together.
-You hire, give feedback, settle conflicts and help each person grow.
-You make sure the team has clear goals, enough time and few interruptions.
+**As an engineering manager,** you are responsible for a group of people and for what they manage to do together.
+You hire, you give feedback, you step in when two of them stop talking, and you help each one to get further.
+The team should know what it is there for, and have the time and the quiet to do it.
 
 ## Which path fits you?
 
-Think about the last month and pick the answer that is more true.
+Think back over the last month, and be honest about what you enjoyed. What you ought to enjoy is not the question here.
 
 | Question | Architect | Engineering Manager |
 |---|---|---|
-| Which problem do you think about in the shower? | Two systems that do not fit together | Two people who do not work well together |
-| Which hour gave you energy? | Drawing a design with another team | A one-to-one where someone found their next step |
-| Which task would you do first on Monday? | Read a design document | Prepare a difficult conversation |
+| What do you think about in the shower? | Two systems that do not fit together | Two people who do not get on |
+| Which hour gave you energy? | Drawing a design with another team | A talk in which someone saw their next step |
+| What would you do first on Monday? | Read a design document | Prepare a difficult conversation |
 | What would you miss most? | Being close to the technology | Being close to the team |
-| What are you ready to accept? | People may ignore your advice | You may write no code for weeks |
+| What could you live with? | People may ignore your advice | You may write no code for weeks |
 
-If your answers are mixed, try the manager path for a while only if you are truly curious about people. A team suffers when its manager would prefer to be somewhere else.
+If your answers go both ways, you are in good company. But do not go into management only to see what it is like. A team notices quite soon when its manager would prefer to be somewhere else, and it is the team that pays for the experiment. Try it only if you are truly curious about people.
 
 <!-- [CK STORY: how you came to Solution Architect, whether you managed people at the same time, and which side felt more natural] -->
 
@@ -38,11 +38,13 @@ If your answers are mixed, try the manager path for a while only if you are trul
 
 | As a Tech Lead | As an Architect | As an Engineering Manager |
 |---|---|---|
-| You guide one team | You guide choices across several teams | You are responsible for one or more teams |
-| You see the result in weeks | You see the result in months or years | You see people grow over months |
-| You decide and the team builds | You advise and the teams decide | You set goals and the team decides how |
-| You review code | You review designs and risks | You review goals, workload and growth |
-| You talk to your stakeholder | You talk to many teams and vendors | You talk to HR, finance and other managers |
+| You guide one team | Several teams, on certain questions | One team or more, on everything |
+| You see results in weeks | In months, sometimes years | In how people have changed since spring |
+| You decide and the team builds | You advise and the teams decide | You set the goal and the team finds the way |
+| You review code | You review designs and risks | You look at workload, goals and growth |
+| You talk to your stakeholder | You talk to many teams and to vendors | You talk to HR, finance and other managers |
+
+On both sides, the results come later than you are used to. A lead can point to a release on Friday. You may do something in March that turns out to have been right in November, and by then nobody remembers that it was you. If you need quick feedback to stay happy, find yourself a small source of it.
 
 ## Skills to learn: Architect
 
@@ -174,45 +176,42 @@ You need both. When you read this, which half did you think of first? That may b
 
 ## Questions for your next one-to-one
 
-- "Which of the two paths do you see me on, and what makes you think so?"
-- "Can I try one part of the other role for a month?"
-- "Architect: which decision between teams has been open for too long?"
-- "Manager: who in the team needs more from me than they get?"
+Whoever you report to has seen people take both paths, and has an opinion about you that you may not have heard.
+
+- "On which of the two paths do you see me, and what makes you think so?"
+- "Could I try a part of the other role for a month?"
+- If you lean towards architecture: "Which question between teams has been open for too long?"
+- If you lean towards management: "Who on the team needs more from me than they are getting?"
 
 ## You are ready for the next stage when...
 
-Answer with a recent example for each line. If you have no example, it is not a yes yet.
+Take the list for your path, and then the one for both. As before, a box needs a real example.
 
 **Architect**
 
-- [ ] Teams ask for your view early, when they could have skipped you.
-- [ ] A cross-team decision you led still makes sense after six months or more.
-- [ ] You changed your mind in public because someone showed you a better way.
+- [ ] Teams come to you early, although they could have gone round you.
+- [ ] A decision between teams that you led still makes sense six months later.
+- [ ] Somebody showed you a better way, and you changed your mind in front of everyone.
 
 **Engineering Manager**
 
-- [ ] You hired someone who does well, and you can say why you chose them.
-- [ ] You handled poor performance or a conflict fairly and to the end.
-- [ ] Someone in your team grew into a bigger role.
+- [ ] You hired somebody who is doing well, and you know why you chose them.
+- [ ] You saw a conflict or a case of poor performance through to the end, and you were fair.
+- [ ] Someone on your team has moved into a bigger role.
 
 **Both**
 
-- [ ] You have done some real work from the other path.
-- [ ] You can explain a technical risk in terms of money, time or customers.
-- [ ] A lead or a team works well without your daily input.
+- [ ] You have done a real piece of work from the other path.
+- [ ] You can explain a technical risk as a matter of money, time or customers.
+- [ ] A lead or a team gets on well without hearing from you every day.
 
-**Mostly yes?** Go to [Stage 5: Head of Engineering](05-head-of-engineering.md). You will need both halves there, so use the time before it to fill your weaker side.
+If most of this is true, look at [Stage 5: Head of Engineering](05-head-of-engineering.md). You will need both halves there, so use the time until then to work on the weaker one. If it is not, do the project for your path and come back in a few months.
 
-**Mostly no?** Do the project for your path, then come back to this list.
-
-**Happy here?** Both roles can be the last stop you want. Stage 5 has less design work and less time with each person.
+Both of these jobs are also a fine place to stop. In stage 5 you will design less, and you will have less time for each person. Not everyone would call that a promotion.
 
 ## Use these with this stage
 
-- [Decision record](../templates/decision-record.md): the main tool of an architect.
-- [Hiring scorecard](../templates/hiring-scorecard.md): the main tool for your first hire.
-- [Build vs buy](../topics/build-vs-buy.md): both roles get asked about it.
-- [Money for tech people](../topics/money-for-tech-people.md): you will soon need the words.
+For an architect, the [decision record](../templates/decision-record.md) is the daily tool, and for a manager the [hiring scorecard](../templates/hiring-scorecard.md) will come up sooner than expected. Everybody at this level gets asked about [build vs buy](../topics/build-vs-buy.md). And read the page on [money](../topics/money-for-tech-people.md) now, while nobody is testing you on it.
 
 ## Resources
 

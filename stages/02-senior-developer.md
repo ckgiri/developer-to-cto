@@ -6,23 +6,23 @@
 
 ## What the job really is
 
-People bring you a problem, and you turn it into a clear plan and working software.
-You decide what is worth building well and what only needs to be good enough.
-You make the developers around you better through reviews, pairing and clear answers.
+People come to you with a problem that nobody has thought through, and you turn it into a plan and then into software.
+You decide what has to be built with care and where good enough really is enough.
+And the developers around you get better because you are there, through your reviews, your pairing and the way you explain things.
 
-Some companies give this title early, others only after many years. Judge yourself by the problems you can take on alone.
+Some companies give this title early, others only after many years, so it tells you little. Look at the size of the problem you can be left alone with.
 
 ## What changes from Developer
 
 | As a Developer | As a Senior Developer |
 |---|---|
-| You get a task with clear steps | You get a problem, and you write the steps |
-| You ask "How do I build this?" | You also ask "Should we build this?" |
-| You know your part of the code | You know how the parts affect each other |
-| You finish when the feature is live | You stay responsible for how it runs after that |
-| You receive reviews | You give reviews that people learn from |
+| The steps are in the ticket | You write the steps, and sometimes the ticket |
+| You ask how to build it | You also ask if it should be built |
+| You know your part of the code | You know what else will move when you touch it |
+| You are finished when it is live | You still care how it is doing next month |
+| You receive reviews | People learn something from yours |
 
-The hardest part is choosing to do less. You can now build almost anything, so you have to stop yourself from building things nobody needs.
+The difficult part is doing less. By now you can build nearly anything, and that is a temptation. A good part of your value lies in the things you talk people out of, and nobody will ever see those.
 
 <!-- [CK STORY: a time you built something too clever or too big, and what a simpler version would have looked like] -->
 
@@ -120,34 +120,32 @@ Sometimes your colleague will come up with a condition that is already true, and
 
 ## Questions for your next one-to-one
 
-- "Which problem in our area worries you most, and is anyone working on it?"
-- "Where do I make things more complicated than they need to be?"
-- "Who in the team could use my help this quarter?"
+Your manager probably thinks that you are doing well and do not need much. That is pleasant, and it can keep you in the same place for years. Ask something that needs a real answer.
+
+- "Which problem in our area worries you, and is anybody working on it?"
+- "Where do I make things more complicated than they have to be?"
+- "Who on the team could use some help from me?"
 - "What would you need to see before you let me lead a project?"
 
 ## You are ready for the next stage when...
 
-Answer with a recent example for each line. If you have no example, it is not a yes yet.
+Again, look for a real example from the last few months for each line.
 
-- [ ] You took an unclear request and turned it into a plan that others could follow.
-- [ ] You talked someone out of building something, and they were glad later.
-- [ ] You led a piece of work that included at least two other people.
-- [ ] You handled a production problem calmly and fixed the cause afterwards.
-- [ ] A less experienced developer improved because of your help.
+- [ ] You were given something vague and made a plan that others could follow.
+- [ ] You talked somebody out of building a thing, and later they were glad.
+- [ ] You led a piece of work with at least two other people in it.
+- [ ] Something broke in production, you stayed calm, and afterwards you removed the cause.
+- [ ] A less experienced colleague is better at something because of you.
 - [ ] People outside your team understand you when you explain a technical problem.
-- [ ] You would be happy to see a teammate build the interesting part.
+- [ ] You would be happy to watch a teammate build the interesting part.
 
-**Mostly yes?** Go to [Stage 3: Tech Lead](03-tech-lead.md).
+With most of them ticked, have a look at [Stage 3: Tech Lead](03-tech-lead.md). If there are gaps, find the first empty box and choose the project above that fits it.
 
-**Mostly no?** Pick the project above that matches your first empty box.
-
-**Last box empty?** That is worth knowing. Tech leads give away much of the interesting work. You may prefer to grow as a deep technical expert, and many companies need those.
+Look at the last box for a moment. If you hesitated there, take it seriously, because tech leads give away a lot of the interesting work. You may be happier as a deep technical expert, and many companies need those badly.
 
 ## Use these with this stage
 
-- [Decision record](../templates/decision-record.md): write one for your next design with two real options.
-- [Tech debt](../topics/tech-debt.md): learn to show what old code costs.
-- [Build vs buy](../topics/build-vs-buy.md): read it before you suggest a new tool.
+Write a [decision record](../templates/decision-record.md) for your next design, with two options that you could really defend. Read the page on [tech debt](../topics/tech-debt.md) when you are tired of hearing that there is no time to clean up, and [build vs buy](../topics/build-vs-buy.md) before you suggest the next new tool.
 
 ## Resources
 

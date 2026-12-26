@@ -6,23 +6,23 @@
 
 ## What the job really is
 
-You turn a task that someone else defined into working code.
-You read far more code than you write, and most of it was written by other people.
-Your main job at this stage is to become someone who finishes: tested, reviewed, released and checked.
+Somebody describes a task, and you turn it into code that works for real people.
+Most of your day goes into reading what others wrote before you, and only a small part into typing.
+What your team needs from you is that things get finished, which means tested, reviewed, live, and looked at once more afterwards.
 
 ## What changes from before
 
-This is the first stage, so compare it with learning to code on your own or in a course.
+There is no stage before this one, so compare it with the time when you learned to code on your own or in a course.
 
 | When you were learning | As a Developer |
 |---|---|
-| You start with an empty folder | You start inside a large codebase you did not write |
-| It is done when it runs on your machine | It is done when real users have it and it works |
-| Only you read your code | Others must read, fix and extend it |
-| Being stuck costs only your time | Being stuck in silence delays other people |
-| You pick the tools | You use the team's tools, even the old ones |
+| You start with an empty folder | You start in the middle of something large that others built |
+| It is done when it runs on your machine | It is done when people use it and it holds |
+| Only you read your code | Somebody will have to change it when you are not there |
+| Being stuck costs only your time | Someone may be waiting for you |
+| You pick the tools | The tools are already there, and some of them are old |
 
-The hardest part is feeling slow. Everyone is slow in a codebase they do not know. Take notes on how things fit together, and each task will teach you a bit more of the map.
+What bothers most people in their first year is how slow they feel. You were quick at home, and now you need two days for a button. That is normal. You are learning a system that took other people years to build. Take notes about how things hang together, and you will notice after a few months that you have stopped asking where things are.
 
 <!-- [CK STORY: your first months as a developer, something that confused you or broke, and what you learned from it] -->
 
@@ -126,34 +126,32 @@ The third way is usually best, and the reason is worth remembering. You found so
 
 ## Questions for your next one-to-one
 
-- "Which part of my last pull request would you have done differently?"
-- "Which part of the system should I learn next, and who knows it best?"
-- "Is there a small feature I could take from the first talk to the release?"
-- "What do you wish I asked you more often?"
+If your lead asks how things are going and you always say "fine", the meeting is wasted. Bring one of these along instead.
+
+- "Is there something in my last pull request that you would have done differently, and did not mention?"
+- "Which part of the system should I get to know next, and who can show it to me?"
+- "Could I take a small feature from the first conversation to the release?"
+- "What do you wish I would ask you more often?"
 
 ## You are ready for the next stage when...
 
-Answer with a recent example for each line. If you have no example, it is not a yes yet.
+Go through the list with your last few months in mind. Tick a box only if a real example comes to you.
 
-- [ ] You took a feature from request to live with little help.
-- [ ] You fixed a bug in a part of the system you had never seen before.
-- [ ] Your review comments are mostly about choices, and rarely about errors.
-- [ ] You found a missing case in a task before you started to code it.
-- [ ] Your estimates for small tasks are usually close, and you warn people when they are not.
-- [ ] You can explain how your main system works on a whiteboard.
-- [ ] A teammate has asked for your help, and you got them moving again.
+- [ ] You took a feature from the first request to production, and needed little help.
+- [ ] You fixed a bug in a corner of the system that you had never seen before.
+- [ ] The comments on your pull requests are about choices now, and rarely about mistakes.
+- [ ] You noticed a missing case in a task before you started to write code.
+- [ ] Your guesses for small tasks are usually close, and you say so early when they are not.
+- [ ] You could draw your main system on a whiteboard and explain it.
+- [ ] A colleague came to you because they were stuck, and left with an idea.
 
-**Mostly yes?** Go to [Stage 2: Senior Developer](02-senior-developer.md).
+If most of them are ticked, go on to [Stage 2: Senior Developer](02-senior-developer.md). If not, begin with project 1, since it touches more of these boxes than the other two.
 
-**Mostly no?** Start with project 1. It covers more of these boxes than the other two.
-
-**Not sure you want to lead one day?** You do not have to decide now. Every skill on this page is useful on any path.
+And if you are not sure that you want to lead anyone one day, you do not have to know that now. Nothing on this page will be wasted, whichever way you go.
 
 ## Use these with this stage
 
-- [Self-assessment](../templates/self-assessment.md): score only the lines marked Stage 1 and Stage 2.
-- [90-day growth plan](../templates/90-day-growth-plan.md): use it for project 1.
-- [Using AI in your team](../topics/using-ai-in-your-team.md): read the parts on daily work and juniors.
+Start with the [self-assessment](../templates/self-assessment.md), and look only at the lines for stages 1 and 2. If you decide to do project 1, the [90-day growth plan](../templates/90-day-growth-plan.md) keeps you from losing sight of it. And if AI tools are part of your day, read the sections on daily work and on juniors in [using AI in your team](../topics/using-ai-in-your-team.md).
 
 ## Resources
 
