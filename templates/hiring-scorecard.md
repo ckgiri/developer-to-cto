@@ -149,7 +149,7 @@ Sam went on holiday in week 20 and nobody had to call. Two suppliers were added,
 
 ## What usually goes wrong
 
-Everybody gets a 3. It feels polite, and it helps nobody to decide. If that keeps happening, your description of a weak and a good answer in part 1 is too vague, so make it more concrete before the next interview.
+Everybody gets a 3. It feels polite, and it does not help you to decide. If that keeps happening, your description of a weak and a good answer in part 1 is too vague, so make it more concrete before the next interview.
 
 It also happens that you like someone very much and start to move the bar. You notice it when you read your own notes and find sentences like "seems really motivated" where a fact should be. Go back to what the person said or did.
 

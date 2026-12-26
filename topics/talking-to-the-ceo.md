@@ -27,7 +27,7 @@ Writing deserves a special word, because more and more of these decisions happen
 
 ## Translate before you speak
 
-You have used some words for so long that you no longer notice them. Tech debt, end of life, coverage. The other person nods, because nobody likes to ask, and then forgets it. Say what it does to the company instead.
+You have used some words for so long that you no longer notice them. Tech debt, end of life, coverage. The other person nods, because it is embarrassing to ask, and then forgets it. Say what it does to the company instead.
 
 | You want to say | Say this |
 |---|---|

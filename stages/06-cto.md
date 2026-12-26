@@ -38,7 +38,7 @@ So before you accept, ask one question: "What has to be different a year from no
 | You worry about delivery | You also worry about security, contracts and suppliers |
 | Your boss knows how engineering works | Your boss may not, and it is up to you to explain it |
 
-It can be a lonely job. Your team is careful around you, and your CEO may not be able to tell when you are wrong about the technology. So nobody says anything, and you begin to think that you are always right. Look for two or three CTOs in other companies, and have lunch with them regularly. They will tell you.
+It can be a lonely job. Your team is careful around you, and your CEO may not be able to tell when you are wrong about the technology. So you hear no objections, and you begin to think that you are always right. Look for two or three CTOs in other companies, and have lunch with them regularly. They will tell you.
 
 ## Skills to learn
 
@@ -46,7 +46,7 @@ It can be a lonely job. Your team is careful around you, and your CEO may not be
 
 Your main technical decision is what to own. Build the part that makes customers choose you, and be reluctant about everything else. This sounds simple until you look at what your teams are really working on. Many companies have a home-made version of something they could rent, looked after by one person who would rather be doing something else. The page on [build vs buy](../topics/build-vs-buy.md) helps you do the sum.
 
-The answers change over time. 37signals, the company behind Basecamp, spent years in the cloud and then [decided to leave it](https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0). Its co-founder David Heinemeier Hansson wrote that they were paying more than half a million dollars a year for database and search services alone for one product. The same post says the cloud was the right place when 300,000 people signed up within three weeks. Read it for how they reasoned with their own numbers. Your numbers will be different.
+The answers change over time. 37signals, the company behind Basecamp, launched a product in the cloud and later decided to leave it, and both decisions made sense at the time. The story, with their numbers, is in [when the answer changes](../topics/build-vs-buy.md#when-the-answer-changes).
 
 Know your worst risks by name. Data loss, a break-in, a supplier that disappears, the one person who understands the invoicing. Each needs an owner and a next step. If you want an outside view of what the basics are, the [CIS Controls](https://www.cisecurity.org/controls) are a well-known list to check yourself against.
 

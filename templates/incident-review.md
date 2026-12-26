@@ -123,7 +123,7 @@ On Tuesday morning, nobody could pay by card in our shop for 47 minutes. About 1
 
 **Why it happened**
 
-The setting had been added to the test system two weeks earlier, and a note about production was in the ticket. The ticket was closed before the release, so nobody read the note again. Our tests could not catch this, because they only run on the test system, where everything was fine.
+The setting had been added to the test system two weeks earlier, and a note about production was in the ticket. The ticket was closed before the release, so the note was not read again. Our tests could not catch this, because they only run on the test system, where everything was fine.
 
 It took us 26 minutes to notice. We get an alert when the shop is slow. We had none for failed payments, and in fact the shop was very fast that morning.
 

@@ -74,9 +74,9 @@ Many IT companies live from client work, and there the sums are different. If yo
 
 The first is how many of your days a client pays for. Suppose a developer works 200 days and 140 of them are billed. The rest went into training, internal meetings, sales support and waiting for the next project. The price of those 140 days has to pay for all 200. This is why the daily rate that you see on an offer looks so high next to your salary, and why your boss gets nervous when two people have nothing to do in March.
 
-The second is who carries the risk. With a fixed price, it is you. You sold 30 days, the work takes 45, and your company pays for the other 15. That can still be the right deal, if you know the client and have done something similar before. It is a bad idea for a problem that nobody understands yet.
+The second is who carries the risk. With a fixed price, it is you. You sold 30 days, the work takes 45, and your company pays for the other 15. That can still be the right deal, if you know the client and have done something similar before. It is a bad idea for a problem that is not understood yet.
 
-The third is the small favour. "Can you also add this field?" Of course you can, it takes an hour. After thirty of those, the project has lost its profit, and nobody can say when it happened. You do not have to refuse. Write it down, say what it costs, and let the client decide. Good clients respect this.
+The third is the small favour. "Can you also add this field?" Of course you can, it takes an hour. After thirty of those, the project has lost its profit, and you cannot say when it happened. You do not have to refuse. Write it down, say what it costs, and let the client decide. Good clients respect this.
 
 <!-- [CK STORY: a project where the money side surprised you, for example a fixed price that went wrong, and what you check now] -->
 

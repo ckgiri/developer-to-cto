@@ -6,7 +6,7 @@ It takes between 30 and 60 minutes. There is a [short example](#short-example) a
 
 ## How to use it
 
-Write it before you decide, while people can still change your mind. Send it round, collect the comments, then fill in the decision. If you write it afterwards, it turns into a justification and nobody learns anything from it.
+Write it before you decide, while people can still change your mind. Send it round, collect the comments, then fill in the decision. If you write it afterwards, it turns into a justification and there is little to learn from it.
 
 Keep it next to the code, in a folder such as `docs/decisions/`, with a number in the name: `0001-use-postgres.md`. A wiki works too, as long as people can find it.
 
@@ -69,7 +69,7 @@ A date, or something that happens. For example: "When we pass 1,000 orders a day
 >
 > **The problem:** We send emails while the customer waits for the page. When the mail provider is slow, our page is slow too, and last month it timed out twice. The emails have to go out in the background.
 >
-> **What matters most:** We must not lose an email. After that, we want as little new software to look after as possible. Speed comes last, because nobody minds if a receipt arrives a minute later.
+> **What matters most:** We must not lose an email. After that, we want as little new software to look after as possible. Speed comes last, because it does not matter if a receipt arrives a minute later.
 >
 > **The options:** We could keep a jobs table in the database we already have. We could run a separate queue service, which is built for this and handles far more than we need. Or we could do nothing, and live with a timeout now and then.
 >

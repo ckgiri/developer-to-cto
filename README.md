@@ -50,7 +50,7 @@ flowchart TD
 
 Architect and Engineering Manager are at the same level, and you can move from one to the other. Many people do.
 
-Real careers are not as tidy as this picture. In a small company, one person may do stages 3 to 6 in a single week. In a large one there are more steps in between, with names that nobody outside understands.
+Real careers are not as tidy as this picture. In a small company, one person may do stages 3 to 6 in a single week. In a large one there are more steps in between, with names that mean little to anyone outside.
 
 ## Before you start
 

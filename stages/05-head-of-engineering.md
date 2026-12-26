@@ -31,7 +31,7 @@ The distance is hard to get used to. You walk into a room and the conversation c
 
 ### Tech
 
-You need a strategy that people can use, and it should fit on a page. Most of the effort goes into leaving things out. If the document says that you will improve quality, speed, security and the user experience, nobody can use it to turn anything down. Will Larson's advice in [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) is to look at five design documents your teams have already written, and pull out what they have in common. That gives you a strategy people recognise. The [template](../templates/one-page-tech-strategy.md) here has a filled-in example.
+You need a strategy that people can use, and it should fit on a page. Most of the effort goes into leaving things out. If the document says that you will improve quality, speed, security and the user experience, it cannot be used to turn anything down. Will Larson's advice in [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) is to look at five design documents your teams have already written, and pull out what they have in common. That gives you a strategy people recognise. The [template](../templates/one-page-tech-strategy.md) here has a filled-in example.
 
 Track a few delivery numbers, and be careful with them. How often do you release, how long does a change take to go live, how often does a release cause trouble, and how long until it is fixed? [DORA](https://dora.dev/guides/dora-metrics/) explains these well, along with the ways people misuse them. Look at each team over time. As soon as you put two teams side by side on a slide, they will start to look after the number, and this has a name as well: [Goodhart's law](https://en.wikipedia.org/wiki/Goodhart%27s_law).
 
@@ -59,7 +59,7 @@ Be ready to show where the time goes. Other departments see the features, and no
 
 When you promise something, the whole department has promised it. Check with the leads first. Give one answer to everybody, and when it changes, tell everybody on the same day. Few things cost you more trust than sales and support hearing different dates.
 
-Keep a list of your vendors with the end date and the notice period of each contract. It is dull, and it will save you from paying another year for a tool that nobody opens.
+Keep a list of your vendors with the end date and the notice period of each contract. It is dull, and it will save you from paying another year for a tool that is never opened.
 
 ## Three projects to do at your current job
 
@@ -81,7 +81,7 @@ From then on, bring the page along whenever you have to choose something, at lea
 
 Ask finance for the costs of the last twelve months, and sort them into people, cloud, tools and outside help. This alone will take longer than you think, since the names in the accounts were not chosen for you. Make a friend in finance. You will need one every year.
 
-As you go through the list, you will find a tool that nobody remembers buying. Ask the teams before you cancel it, because it may turn out to run something at night.
+As you go through the list, you will find a tool that no one remembers buying. Ask the teams before you cancel it, because it may turn out to run something at night.
 
 Then prepare three versions: the same money as this year, a little less, and a little more. For each one, write what the company would get or lose, in words that the head of sales would understand. The version with less money is the one to do most carefully. If you ever need it, you will need it quickly.
 
@@ -121,7 +121,7 @@ Offer your help to the next team that is curious. Write the habit down once two 
 
 You have three teams. One of them, let us call it billing, has missed three dates in a row. The lead, Tomas, is respected and works long hours. The CEO asks you if Tomas is the right person.
 
-Before you answer, find out what billing was asked to do in that time. In our case, there were eleven requests from four departments, and Tomas said yes to all of them, because nobody ever told him that he may say no. His people are tired. Two of them have started to answer recruiters.
+Before you answer, find out what billing was asked to do in that time. In our case, there were eleven requests from four departments, and Tomas said yes to all of them, because he was never told that he may say no. His people are tired. Two of them have started to answer recruiters.
 
 You could replace Tomas. The new lead would get the same eleven requests. You could give him two more developers, and he would spend the next months training them. The slower answer is to sit down with him, choose three of the eleven, and go to the four departments yourself to explain the other eight. After that you will find out quite quickly if Tomas is the right person, since you will have taken away the reason he could not show it.
 

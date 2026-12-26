@@ -14,7 +14,7 @@ Before you publish it, give it to someone outside engineering and say nothing wh
 
 After that, use it. When you turn down a request, point to the line that explains why. Go through it every three months and change what is no longer true.
 
-One test helps with every sentence: could a sensible person disagree with it? Nobody will argue against "we will write high-quality code", so it tells nobody what to do. "We will not build a mobile app this year" will start a discussion, and that is a discussion you want to have now and not in October.
+One test helps with every sentence: could a sensible person disagree with it? Nobody will argue against "we will write high-quality code", so it does not tell anyone what to do. "We will not build a mobile app this year" will start a discussion, and that is a discussion you want to have now and not in October.
 
 ---
 
@@ -107,7 +107,7 @@ This example is made up, including all the numbers. "Example Shop" is an online 
 | Priority | Which company goal it helps | What we will do | How we will measure it | Owner |
 |---|---|---|---|---|
 | 1. Company accounts | Larger customers | Let a company have several users, and let one of them approve the orders of the others | From 0 to 10 business customers using it by September | Lead, shop team |
-| 2. Release every week | Both | Automatic tests for checkout and invoices, so that nobody has to click for four days | From 1 to 4 releases a month by June | Lead, platform |
+| 2. Release every week | Both | Automatic tests for checkout and invoices, so that the four days of clicking go away | From 1 to 4 releases a month by June | Lead, platform |
 | 3. Fewer orders fixed by hand | Cost per order | Check the address and the stock before the customer pays | From 60 to 20 corrections a week by December | Lead, orders team |
 
 **4. What we will not do**

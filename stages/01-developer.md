@@ -30,7 +30,7 @@ What bothers most people in their first year is how slow they feel. You were qui
 
 ### Tech
 
-Stay with one language and one framework until you know them well, and let your team's choice decide which ones. Knowing a framework well means you can say what happens between a request arriving and a response leaving, and where errors go when nobody catches them. That takes longer than the tutorial suggests. It is also the knowledge that carries over when you change jobs, because the next framework has to solve the same problems.
+Stay with one language and one framework until you know them well, and let your team's choice decide which ones. Knowing a framework well means you can say what happens between a request arriving and a response leaving, and where errors go when they are not caught. That takes longer than the tutorial suggests. It is also the knowledge that carries over when you change jobs, because the next framework has to solve the same problems.
 
 Learn to debug on purpose. Many beginners change things until the error goes away, and then cannot say what fixed it. Try it slowly a few times: make the bug happen again, read the whole error message, write down one possible cause, then find a way to prove yourself wrong. Julia Evans has a short [debugging manifesto](https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/) worth printing. Her first point is to inspect the bug before you try to squash it.
 
@@ -118,9 +118,9 @@ Once you have all five, read your notes in one go. Two of them may well have the
 
 *This case is made up. There is no single right answer.*
 
-You get a ticket: "Add a field for the VAT number to the customer form. Small task." You add the field, and it takes two hours. While testing, you notice that the invoice does not show the number, and that nobody checks if the number is valid. The ticket says nothing about either.
+You get a ticket: "Add a field for the VAT number to the customer form. Small task." You add the field, and it takes two hours. While testing, you notice that the invoice does not show the number, and that there is no check if the number is valid. The ticket says nothing about either.
 
-You could close the ticket as written. You could build all three parts, which would take two more days that nobody planned. Or you could spend five minutes on a message: the field is ready, the invoice does not show it yet, and there is no check. Which of these are needed for this release?
+You could close the ticket as written. You could build all three parts, which would take two more days that are not in the plan. Or you could spend five minutes on a message: the field is ready, the invoice does not show it yet, and there is no check. Which of these are needed for this release?
 
 The third way is usually best, and the reason is worth remembering. You found something that the person who wrote the ticket did not know. The decision is theirs, but only if you tell them.
 

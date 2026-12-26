@@ -44,7 +44,7 @@ If your answers go both ways, you are in good company. But do not go into manage
 | You review code | You review designs and risks | You look at workload, goals and growth |
 | You talk to your stakeholder | You talk to many teams and to vendors | You talk to HR, finance and other managers |
 
-On both sides, the results come later than you are used to. A lead can point to a release on Friday. You may do something in March that turns out to have been right in November, and by then nobody remembers that it was you. If you need quick feedback to stay happy, find yourself a small source of it.
+On both sides, the results come later than you are used to. A lead can point to a release on Friday. You may do something in March that turns out to have been right in November, and by then it has been forgotten that it was you. If you need quick feedback to stay happy, find yourself a small source of it.
 
 ## Skills to learn: Architect
 
@@ -62,7 +62,7 @@ You will also inherit old systems that must go. Replace them one piece at a time
 
 ### People
 
-Nobody has to do what you say. That is the honest starting point for most architects, and it shapes how you work. Talk to the people who will build the thing and to those who will be woken up by it, and do it while the document still has gaps. People support what they helped to shape. They will also tell you about the nightly job that nobody documented.
+Nobody has to do what you say. That is the honest starting point for most architects, and it shapes how you work. Talk to the people who will build the thing and to those who will be woken up by it, and do it while the document still has gaps. People support what they helped to shape. They will also tell you about the nightly job that is not in any document.
 
 Andrew Harmel-Law describes a way of working where any team may take an architecture decision, provided that it first asks the people affected and those with experience. He calls it the [advice process](https://martinfowler.com/articles/scaling-architecture-conversationally.html). Even if you do not adopt it, it is a good test of how much really has to go through you.
 
@@ -88,7 +88,7 @@ Learn to see waiting. Take one change that went live last week and write down it
 
 Everyone on your team should be able to tell you what good work looks like in their role. Ask them. If the answers are vague, that is your job and not theirs, so write half a page with examples and talk it through.
 
-Sooner or later someone will not be doing well. New managers tend to wait, because they like the person and hope it will get better alone. Meanwhile the person gets no warning, and may well know that something is off. Tell them plainly what is missing. Agree on what has to change and by when, and then meet every week and really help. Bring in HR at the start, and check what the law in your country asks of you. Often it works out. When it does not, at least nobody was surprised.
+Sooner or later someone will not be doing well. New managers tend to wait, because they like the person and hope it will get better alone. Meanwhile the person gets no warning, and may well know that something is off. Tell them plainly what is missing. Agree on what has to change and by when, and then meet every week and really help. Bring in HR at the start, and check what the law in your country asks of you. Often it works out. When it does not, at least it did not come as a surprise.
 
 Hiring will take more of your time than you expect. The main thing is to be fair and consistent: the same main questions for every candidate, with scores written down before you discuss. The [hiring page](../topics/hiring.md) and the [scorecard](../templates/hiring-scorecard.md) go into the details.
 
@@ -108,7 +108,7 @@ The first project belongs to the architect's path and the second to the manager'
 
 ### 1. Architect: lead one decision that affects two teams
 
-Somewhere between two teams, there is a question that nobody has answered. Who owns the customer data? Which system decides the price? You can recognise it by the workarounds: both teams have built something to avoid talking about it.
+Somewhere between two teams, there is a question that has been left open. Who owns the customer data? Which system decides the price? You can recognise it by the workarounds: both teams have built something to avoid talking about it.
 
 Speak to each team by itself first. Ask what they need, and also what they are afraid of, since this second answer usually explains why nothing has happened. One team may expect to end up with all the work. Write down both sides in such a way that each would say, "Yes, that is our position."
 
@@ -211,7 +211,7 @@ Both of these jobs are also a fine place to stop. In stage 5 you will design les
 
 ## Use these with this stage
 
-For an architect, the [decision record](../templates/decision-record.md) is the daily tool, and for a manager the [hiring scorecard](../templates/hiring-scorecard.md) will come up sooner than expected. Everybody at this level gets asked about [build vs buy](../topics/build-vs-buy.md). And read the page on [money](../topics/money-for-tech-people.md) now, while nobody is testing you on it.
+For an architect, the [decision record](../templates/decision-record.md) is the daily tool, and for a manager the [hiring scorecard](../templates/hiring-scorecard.md) will come up sooner than expected. Everybody at this level gets asked about [build vs buy](../topics/build-vs-buy.md). And read the page on [money](../topics/money-for-tech-people.md) now, before you are tested on it.
 
 ## Resources
 

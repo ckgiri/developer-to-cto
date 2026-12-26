@@ -90,7 +90,7 @@ This example is made up. It belongs to a senior developer in an online shop who 
 | I split a project into parts that others can build | Stage 3 | 2 | 1 | The returns page again. I did split it, but Sam had to wait for me twice |
 | I hand over work and do not take it back | Stage 3 | 2 | 0 | I gave Sam the return form. Then we got close to the date and I finished it myself |
 | I give estimates as a range and warn people early | Stage 3 | 1 | 1 | I told support about the delay one day before the date, which was too late for them |
-| I explain a technical risk without technical words | Stage 3 | 2 | 2 | I explained to sales why the payment change needed another week, and nobody was angry |
+| I explain a technical risk without technical words | Stage 3 | 2 | 2 | I explained to sales why the payment change needed another week, and they took it well |
 
 **The line where we disagreed most, and why:** Handing over work. I gave myself a 2 because I had given Sam the form. My lead gave me a 0 and asked me who had finished it. I thought that I was helping. It had not occurred to me that Sam spent that evening watching someone else do the interesting part.
 
@@ -110,7 +110,7 @@ People score how they feel on that day. After a bad week everything is a 1, and 
 
 The other thing that happens is that the second person is too kind. If your colleague gives you a 2 on every line, ask a different question: "Which of these would you not want to rely on me for?" You will get a real answer to that one.
 
-And please do not use this page to rate other people for their pay. Once money depends on it, nobody will fill it in honestly again.
+And please do not use this page to rate other people for their pay. Once money depends on it, you will not get an honest answer again.
 
 ## Learn more
 

@@ -91,7 +91,7 @@ You will get some of these decisions wrong, and so does everyone else. It is wor
 
 Keep the vendor behind one small module of your own. The rest of your code calls `sendInvoice()` and does not know who does the work. If you change the provider one day, you change one file and not forty. Keep a copy of the important data on your side too. And take the monthly contract at first, even though the yearly one is cheaper. The difference is the price of being able to say, "This was a mistake."
 
-Write a short [decision record](../templates/decision-record.md) and put into it what would make you look again, a number or a date. Otherwise nobody will, until the bill hurts.
+Write a short [decision record](../templates/decision-record.md) and put into it what would make you look again, a number or a date. Otherwise it will not happen until the bill hurts.
 
 For a small tool that you could replace in a day, forget all of this and just try it.
 
@@ -99,7 +99,7 @@ For a small tool that you could replace in a day, forget all of this and just tr
 
 Make a list of the tools your team pays for. There will be one that nobody uses any more, and cancelling it is a pleasant way to start.
 
-Then make a second list, with the tools you have built for yourselves, and ask how many days a year each of them takes. This one is harder, because nobody has ever counted. Take the most expensive line from both lists and ask the team: would we make the same choice today?
+Then make a second list, with the tools you have built for yourselves, and ask how many days a year each of them takes. This one is harder, because those days have never been counted. Take the most expensive line from both lists and ask the team: would we make the same choice today?
 
 ## Resources
 

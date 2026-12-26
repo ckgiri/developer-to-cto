@@ -54,11 +54,11 @@ Then go in small steps, with the tests running after each one. Read what comes b
 
 Simon Willison has written down [how he works with these tools](https://simonwillison.net/2025/Mar/11/using-llms-for-code/), in more detail than most, including what they are bad at. Addy Osmani describes [the 70% problem](https://addyo.substack.com/p/the-70-problem-hard-truths-about): getting most of the way is quick, and the rest is as hard as it always was, or harder if you do not understand the first part.
 
-One more thing about size. It takes an hour now to produce 1,000 lines. It still takes your colleague an afternoon to read them properly, or five minutes to pretend. If the pull requests in your team are growing, talk about it soon.
+One more thing about size. It takes an hour now to produce 1,000 lines. It still takes your colleague an afternoon to read them properly, or five minutes to pretend. If the pull requests in your team are growing, talk about it soon. The [developer page](../stages/01-developer.md#common-mistakes) shows how to split a large one.
 
 ## Juniors still need to learn
 
-Think about how you learned to debug. Probably by being stuck, for hours, with nobody to ask. It was not pleasant, and it worked. A junior today can get out of that situation in thirty seconds. The task gets done, and it is quite possible that nothing was learned. You will find out on the day when the tool is wrong and nobody notices.
+Think about how you learned to debug. Probably by being stuck, for hours, with nobody to ask. It was not pleasant, and it worked. A junior today can get out of that situation in thirty seconds. The task gets done, and it is quite possible that nothing was learned. You will find out on the day when the tool is wrong and the mistake goes live.
 
 Forbidding the tools is no solution, since they will need them for the rest of their career. But you can ask for a little friction. Try it yourself for 20 or 30 minutes first, and then use the tool. In reviews, ask why the code works, and what would break it. If the answer is a shrug, go through it together, without making it an exam.
 
@@ -80,7 +80,7 @@ Never measure people by how much AI they use. Look at what reached customers and
 
 ## Questions your CEO may ask
 
-You will get these sooner or later, perhaps after somebody has read an article on a plane. Prepare your answers while nobody is waiting for them.
+You will get these sooner or later, perhaps after somebody has read an article on a plane. Prepare your answers before you need them.
 
 **"Can we have fewer developers now?"** Do not be offended, it is a fair question. Show what your developers do in a normal week. Only a part of it is typing code. The rest is finding out what is needed, checking, repairing, and keeping the thing alive. Then show what your own test has brought, whichever way it went. If the tools really have made you faster, the more interesting question is what you could now build that you had given up on.
 
@@ -102,7 +102,7 @@ Tell people when they are talking to a machine and give them a way to reach a hu
 
 Have the conversation with your team, with the four questions from the top of this page. Agree on your half page of rules after that, and put it where a new colleague will find it on the first day.
 
-Then choose one kind of work and start a four-week test. Write the end date down now. Tests without an end date have a way of turning into a habit that nobody ever decided on.
+Then choose one kind of work and start a four-week test. Write the end date down now. Tests without an end date have a way of turning into a habit that was never decided on.
 
 ## Resources
 

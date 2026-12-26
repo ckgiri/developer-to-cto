@@ -6,7 +6,7 @@
 
 ## What the job really is
 
-People come to you with a problem that nobody has thought through, and you turn it into a plan and then into software.
+People come to you with a problem that is still half-formed, and you turn it into a plan and then into software.
 You decide what has to be built with care and where good enough really is enough.
 And the developers around you get better because you are there, through your reviews, your pairing and the way you explain things.
 
@@ -22,7 +22,7 @@ Some companies give this title early, others only after many years, so it tells 
 | You are finished when it is live | You still care how it is doing next month |
 | You receive reviews | People learn something from yours |
 
-The difficult part is doing less. By now you can build nearly anything, and that is a temptation. A good part of your value lies in the things you talk people out of, and nobody will ever see those.
+The difficult part is doing less. By now you can build nearly anything, and that is a temptation. A good part of your value lies in the things you talk people out of, and those never show up anywhere.
 
 <!-- [CK STORY: a time you built something too clever or too big, and what a simpler version would have looked like] -->
 
@@ -36,7 +36,7 @@ The second solution on that page matters. If you can only think of one, you have
 
 You also need to be able to change a system while people are using it. Take something simple, like renaming a column. On a live system that becomes a small journey: add the new column, write to both, copy the old data, read from the new one, and only then remove the old. Danilo Sato describes the pattern as [Parallel Change](https://martinfowler.com/bliki/ParallelChange.html). Once you have done it a few times, you will start to plan releases differently.
 
-Then there is what happens after the release. You should know that your feature is broken before a customer calls. Decide while you build which two or three numbers would tell you, and put an alert on the one that matters. Alerts that nobody acts on are worse than none, because people learn to ignore the channel. The chapter on [monitoring](https://sre.google/sre-book/monitoring-distributed-systems/) in Google's SRE book is good on this point.
+Then there is what happens after the release. You should know that your feature is broken before a customer calls. Decide while you build which two or three numbers would tell you, and put an alert on the one that matters. Alerts that get ignored are worse than none, because people learn to ignore the channel. The chapter on [monitoring](https://sre.google/sre-book/monitoring-distributed-systems/) in Google's SRE book is good on this point.
 
 And be suspicious of your own cleverness. Dan McKinley suggests that a company has about three [innovation tokens](https://mcfunley.com/choose-boring-technology) to spend, and that every new and unproven technology costs one. You may argue about the number. The useful part is the question it leads to: is this really where we want to spend one?
 
@@ -100,7 +100,7 @@ At the end, ask what helped and what did not. Some of what you were proud of wil
 
 **You win every argument.** You may even be right each time. After a while people stop bringing you ideas, and you will think it is because they have none. Save your energy for decisions that are hard to undo.
 
-**You become the only one who knows.** It feels like safety. In practice it means phone calls on holiday, and a manager who cannot promote you because nobody could take over. Choose one area that only you understand and spend an afternoon this month walking a colleague through it.
+**You become the only one who knows.** It feels like safety. In practice it means phone calls on holiday, and a manager who cannot promote you because there is no one to take over. Choose one area that only you understand and spend an afternoon this month walking a colleague through it.
 
 **You expect people to notice your work.** Your manager sees a fraction of what you do. Julia Evans suggests keeping a [brag document](https://jvns.ca/blog/brag-documents/), which is a running list of what you did and why it mattered. The name is awkward. The idea is good, and it makes your yearly review much easier to write.
 

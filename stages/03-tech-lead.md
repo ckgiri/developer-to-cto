@@ -30,7 +30,7 @@ Nobody warns you about the evenings. You close the laptop after nine hours, and 
 
 ### Tech
 
-The technical skill that changes most is how you cut up work. A task like "build checkout" looks harmless on a board and then sits there for three weeks, and nobody can tell if it is going well. Try to get to pieces of one to three days that each leave something you can see. "Save the delivery address and show it on the order page" is one of those. You will not manage it for everything, and that is fine. If a piece cannot be made smaller, it often means that someone needs to find something out first, so make the finding out its own task.
+The technical skill that changes most is how you cut up work. A task like "build checkout" looks harmless on a board and then sits there for three weeks, and you cannot tell if it is going well. Try to get to pieces of one to three days that each leave something you can see. "Save the delivery address and show it on the order page" is one of those. You will not manage it for everything, and that is fine. If a piece cannot be made smaller, it often means that someone needs to find something out first, so make the finding out its own task.
 
 In reviews, move your attention to risk. Where could we lose data, let the wrong person in, or charge someone twice? Style can be left to a formatter, and names can be a friendly suggestion. If your team has no shared idea of what a review is for, borrow [Google's guide](https://google.github.io/eng-practices/review/) and cut it down to what fits you.
 
@@ -56,7 +56,7 @@ Before a project starts, you should be able to say who it is for, what they will
 
 You will be asked for dates. People are bad at this, all of us, and there is even a name for it: the [planning fallacy](https://en.wikipedia.org/wiki/Planning_fallacy). We tend to be too hopeful about our own work, even when we remember that the last project was late. So give a range, and name what makes it wide. Two to four weeks, and the open question is the bank's test system. When you know more, make the range smaller and tell people.
 
-If a date is slipping, say it on the day you begin to suspect it. Waiting until you are certain takes away the time that others could have used. Come with choices: we can leave out the reports, or move the date by a week, or launch with a known gap.
+If a date is slipping, say it on the day you begin to suspect it. Waiting until you are certain takes away the time that others could have used. Come with choices: we can leave out the reports, or move the date by a week, or launch with a known gap. How to begin that conversation is described in [give bad news well](../topics/talking-to-the-ceo.md#give-bad-news-well).
 
 Finally, leave the technical words at your desk. "We need to refactor the auth module" makes people nod and forget. Tell them that each login change takes a week today, and that you want to get it down to a day. Only say it if it is true, and be ready to show where the numbers come from.
 
@@ -98,7 +98,7 @@ Then change one thing, give it two weeks, and measure again. If nothing got bett
 
 ## Common mistakes
 
-**You keep the hardest tasks.** It is natural. You are good at them, and they used to be the best part of your week. But the team waits for you, and nobody else gets the chance to become good at them. Give the next hard one away and pair on the first part.
+**You keep the hardest tasks.** It is natural. You are good at them, and they used to be the best part of your week. But the team waits for you, and the others never get the chance to become good at them. Give the next hard one away and pair on the first part.
 
 **Your code is on the critical path.** You planned a full day for that feature. Then came two interruptions, an incident and a meeting that ran over. Now four people wait for your branch. Keep coding if you like it, but choose work that can wait until next week.
 
