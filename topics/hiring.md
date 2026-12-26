@@ -9,41 +9,36 @@ A good hire will make your next two years easier, and a bad one will use up your
 
 ## First: do you need to hire?
 
-Answer these before you write the ad:
+When a team is overloaded, a new colleague looks like the obvious answer. Ask yourself a few things before you write the ad. What would really not get done if you hired nobody? Is there something you could stop instead? Will the need still be there in two years, or is it one project, in which case a freelancer might suit you both better?
 
-- What will not get done if we hire nobody?
-- Can we stop something else instead?
-- Is the need there for years, or only for one project? For one project, a freelancer may fit better.
-- Who will help the new person in the first month, and what will that person stop doing?
-
-A new developer makes the team slower at first. If you need help for a date six weeks away, hiring will probably not save it.
+And who is going to look after the new person in the first month? That colleague will have much less time for their own work, so the team gets slower before it gets faster. If you are hiring to save a date that is six weeks away, it will not work.
 
 ## Write the ad from the work
 
-Do not start with a list of tools. Start with what the person will do.
+Most job ads are a list of tools with a paragraph about a dynamic environment. You can do better in ten minutes, by describing what the person will do:
 
-> "You will take over our order import. It works, but it breaks when a supplier changes a file. In your first three months, you will make it tell us what went wrong and add two new suppliers."
+> You will take over our order import. It works, but it breaks when a supplier changes a file. In your first three months, you will make it tell us what went wrong and add two new suppliers.
 
-Then add:
+Someone who likes this sort of work will recognise themselves. Someone who does not will go elsewhere, and that is just as useful.
 
-- Three to five things the person must be able to do
-- What they can learn with you
-- Where, when and how you work
-- The pay range, if you can share it. You save everyone's time
-- The steps of your process and how long it takes
+Below it, put three to five things that the person must be able to do on the first day, and say what they can learn with you. Tell them where and when you work, what the steps of your process are, and how long it takes. Give the pay range if you are allowed to. You will save yourself a number of conversations that end with a sad silence at the last minute.
 
-Cut each requirement you would drop for a great candidate. "Five years of React" is usually one of them. "Has built and run a web app that people use" says more.
+Now go through the requirements and imagine a wonderful candidate who does not have this one. Would you still want to talk to them? Then delete it. "Five years of React" rarely survives this. "Has built and looked after a web app that people use" usually does.
 
 ## A process for a small team
+
+You can do this without an HR department. Four steps are enough, and none of them should be there only because other companies do it.
 
 | Step | Time for the candidate | What you want to find out |
 |---|---|---|
 | 1. Short call | 20 to 30 minutes | Do the work, the pay and the start date suit both sides? |
 | 2. Work sample | Up to 2 hours | Can they do the kind of work you do? |
 | 3. Main interview | About 1 hour | How do they think, work with others and handle problems? |
-| 4. Meet the team | 30 minutes | Can they ask your team honest questions about the job? |
+| 4. Meet the team | 30 minutes | Do they like us, once we are not in the room? |
 
-Try to give an answer within a few days of each step. Good people have other offers.
+Talk about pay in the first call. It is a little awkward, and it is much worse in step four.
+
+After each step, answer within a few days. A good candidate is talking to others at the same time, and while you are looking for a slot in everybody's calendar, somebody else is making an offer.
 
 ## Work samples that are fair
 
@@ -87,19 +82,19 @@ And write to the people you turn down. Two polite sentences are enough. They gav
 
 ## The first 30 days
 
-Hiring ends when the person is useful and wants to stay.
+The hiring is not over when the contract is signed. It is over when the person is useful and wants to stay, and a lot of that is decided in the first weeks.
 
-- **Before day 1:** laptop, accounts and a first small task are ready.
-- **Day 1:** they meet the team and know who to ask.
-- **Week 1:** they put one small change live.
-- **Week 2:** they join a call with a customer or with support.
-- **Day 30:** you ask: "What surprised you?" and "What is worse than we told you?"
+Have the laptop, the accounts and a small first task ready before they arrive. It is a poor beginning to sit there for two days without a password. On the first day they should meet the team and find out whom they can ask the stupid questions. Before the end of the week, let them put something live, however small. It takes away a fear, and it shows you what is missing in your instructions.
+
+In the second week, let them listen in when a customer or support is on the phone. They will understand the product better after that than after a week with the documentation.
+
+At the end of the month, sit down together and ask two things: what surprised you, and what is worse than we told you? They still see everything that you have stopped seeing. In three months, they will not notice it any more either.
 
 ## Do this in the next month
 
-1. Ask your newest teammate what was confusing in your hiring process and in their first week. Fix one thing.
-2. Write the three results you expect after six months for your next role.
-3. Practise one interview with a colleague and give each other feedback.
+Talk to the last person who joined your team. What confused them during the interviews, and what in their first week? Repair one of these things now, while you are not under pressure.
+
+If you know which role comes next, write down the three results that you would like to see after six months. And do a practice interview with a colleague, half an hour each, with honest feedback afterwards. Almost nobody does this. We practise everything else.
 
 ## Resources
 

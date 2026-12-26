@@ -7,14 +7,13 @@ Developers like to build, and salespeople like to sell. Between those two forces
 
 ## Start with one question
 
-**Would a customer choose us because we do this better than others?**
+Would a customer choose you because you do this better than others? If yes, think about building it, since you will want to control it and improve it for years. If no, look for something that you can buy, or use for free. Hardly anyone has ever picked a shop because of its payroll software.
 
-- **Yes:** think about building it. You want to control it and improve it for years.
-- **No:** look for something to buy or to use for free. Payroll, email delivery, login and error tracking are in this group for most companies.
-
-It depends on your business. Search is something to buy for a small shop, and something to build for a travel site that lives from its search.
+It is not always so clear. Search is something that a small shop should simply buy. For a travel site that lives from people finding the right hotel, it may be the most important thing they have. The same function, two different answers. So be suspicious if someone tells you what "everybody" does.
 
 ## You have more than two options
+
+The question is usually put as build or buy, and that hides some good choices.
 
 | Option | Good when | Watch out for |
 |---|---|---|
@@ -24,23 +23,17 @@ It depends on your business. Search is something to buy for a small shop, and so
 | Buy it and build a thin layer on top | It covers most of your needs | The layer grows into a product of its own |
 | Build it | It makes you different, or nothing fits | You own it for as long as it lives |
 
+Do not laugh at the first line. A spreadsheet that one person fills in for three months will tell you more about what you need than any list of requirements. After that you may find out that you do not need the thing at all.
+
+People often forget that open source is not free. You save the licence, and you become the company that has to install the security update on a Sunday.
+
 ## Compare the full cost over three years
 
-Most people compare the price of a licence with the days to build a first version. Both numbers are too low.
+The usual comparison goes like this: the licence costs 300 a month, and we could write it in two weeks. Both sides of it are wrong.
 
-**If you build, count:**
+On the building side, the first version is only the beginning. Add the tests and the security, then the updates and the small wishes every year, the hosting, and somebody who answers when it breaks. Add as well what your team does not build during that time. This last one never appears in any table, and it may be the biggest.
 
-- The first version, including tests, security and documents
-- Fixes, updates and small wishes, every year
-- Hosting and someone to call when it breaks
-- The features your team does not build during that time
-
-**If you buy, count:**
-
-- The price at the size you expect in three years. Check what happens at the next price level
-- The work to connect it and move your data
-- Training, and someone who looks after it
-- The cost of leaving
+On the buying side, take the price for the size you expect to be in three years and not for today. Vendors know very well where the next price level begins. Then add the work to connect it, moving your data, training, and a person who looks after it. And one day you will want to leave, which also costs something.
 
 ### Example with made-up numbers
 
@@ -52,20 +45,21 @@ A team needs a help desk tool. One working day costs 300.
 | Each year | 20 days = 6,000 | Licence 3,600 + 2 days = 4,200 |
 | Three years | **30,000** | **14,100** |
 
-Here buying costs less than half, and the team keeps 89 working days for its own product. With 500 support staff, the licence would cost far more, so do the sum again when your size changes.
+Buying costs less than half here, and the team keeps 89 working days for its own product. With 500 support staff, the licence would be a very different number and the result might turn round. So do the sum again when you grow.
 
-To work out your own cost per day, see [money for tech people](money-for-tech-people.md).
+If you do not know what a day of your team costs, the page on [money](money-for-tech-people.md) shows you how to work it out.
 
 ## Check a vendor before you sign
 
-- **Test it with your hardest case.** The demo shows the easy one.
-- **Can we get all our data out?** Try the export in the trial.
-- **What does it cost at three times our size?**
-- **Where is the data stored, and who can see it?** Ask your legal or privacy person to read the terms.
-- **What happens when it is down?** Look at the status page history, and plan what your users will see.
-- **How do we cancel?** Note the date and the notice period.
-- **Who else uses it?** Ask for a customer of your size and call them without the vendor.
-- **What if the company closes or gets sold?** You need at least a rough plan B.
+In the demo, everything works. The data is clean and the person presenting knows where not to click. So bring your ugliest case. The customer with two addresses in different countries, the order that was cancelled halfway. Watch what happens to the presenter's face.
+
+During the trial, export everything and open the file. If you could not move to another tool with what you see there, you will be tied to this one for a long time.
+
+Then ask the questions that are a bit unpleasant. What would we pay at three times our size? Where is our data, and who can look at it? How do we cancel, and how long before the end? What happens to us if you are sold? You will learn as much from the way they answer as from the answers. Have somebody with legal knowledge read the terms as well, above all the part about data.
+
+Look at their status page, and scroll back a year. Everyone has outages. You want to see if they talk about them. At the same time, think about what your own users will see when this service is down for a morning.
+
+Last, ask for a customer of your size, and call them without the vendor on the line. Ask what they would do differently. That is the most useful quarter of an hour in the whole process.
 
 ## Arguments you will hear
 
@@ -93,18 +87,19 @@ If you want to think about this more deeply, [Wardley Mapping](https://learnward
 
 ## Make it easy to change your mind
 
-1. Keep the vendor behind one small module of your own. Your code calls `sendInvoice()`, and only that module knows the vendor.
-2. Keep a copy of important data on your side.
-3. Start with a monthly contract if you can, even if it costs a bit more.
-4. Write a [decision record](../templates/decision-record.md) with the number or event that will make you look again.
+You will get some of these decisions wrong, and so does everyone else. It is worth a little effort to make that less painful.
 
-Do this for services you depend on. For a small tool you can replace in a day, skip it.
+Keep the vendor behind one small module of your own. The rest of your code calls `sendInvoice()` and does not know who does the work. If you change the provider one day, you change one file and not forty. Keep a copy of the important data on your side too. And take the monthly contract at first, even though the yearly one is cheaper. The difference is the price of being able to say, "This was a mistake."
+
+Write a short [decision record](../templates/decision-record.md) and put into it what would make you look again, a number or a date. Otherwise nobody will, until the bill hurts.
+
+For a small tool that you could replace in a day, forget all of this and just try it.
 
 ## Do this in the next month
 
-1. List the tools your team pays for. Find one that nobody uses.
-2. List the tools your team built for itself. How many days a year does each one take?
-3. For the most expensive line on both lists, ask: "Would we make the same choice today?"
+Make a list of the tools your team pays for. There will be one that nobody uses any more, and cancelling it is a pleasant way to start.
+
+Then make a second list, with the tools you have built for yourselves, and ask how many days a year each of them takes. This one is harder, because nobody has ever counted. Take the most expensive line from both lists and ask the team: would we make the same choice today?
 
 ## Resources
 

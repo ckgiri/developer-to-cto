@@ -7,14 +7,9 @@ You have spent three weeks on a problem and you have ten minutes with the person
 
 ## What a CEO is usually thinking about
 
-Every CEO is different, but these questions are rarely far away:
+CEOs are different from each other, but some worries come with the chair. Is there enough money for the next months? Are the customers happy, and are new ones coming? Are the right people working on the right things? And the one that keeps them awake: what is going wrong that nobody has told me about?
 
-- Do we have enough money?
-- Are customers happy, and are new ones coming?
-- What could hurt us that nobody has told me about?
-- Are the right people working on the right things?
-
-If you connect your topic to one of these, you will be heard. If you cannot connect it, ask yourself if the CEO needs to hear it at all.
+If your topic touches one of these, say so and you will be listened to. If you cannot find the connection, think again about whether the CEO has to hear it. Perhaps it is something that you can decide yourself.
 
 ## Start with the end
 
@@ -32,14 +27,16 @@ Writing deserves a special word, because more and more of these decisions happen
 
 ## Translate before you speak
 
+You have used some words for so long that you no longer notice them. Tech debt, end of life, coverage. The other person nods, because nobody likes to ask, and then forgets it. Say what it does to the company instead.
+
 | You want to say | Say this |
 |---|---|
 | "We have a lot of tech debt" | "Changes to billing take us three weeks. After this work, they should take one" |
 | "The server is at end of life" | "From June we get no security fixes for it. A break-in would hit customer data" |
 | "We need more tests" | "Three of our last ten releases broke something. I want to bring that down" |
-| "We should move to microservices" | First check if you can name a business reason. If you cannot, do not ask yet |
+| "We should move to microservices" | First find the business reason. If you cannot, do not ask yet |
 
-The numbers here are examples. Use your own, and only if you can show where they come from.
+These numbers are only examples. Use your own, and be ready for the question of where they come from. If you do not have a number, a true little story does the job: "Last Tuesday two people spent the whole day on one invoice."
 
 ## Bring options, and say which one you want
 
@@ -67,35 +64,38 @@ If the news is really bad, look at how GitLab handled the loss of production dat
 
 ## When the CEO asks for something you think is wrong
 
-Do not start with "no", and do not say "yes" and then complain.
+A CEO comes back from a conference and wants a chatbot. Your first impulse is to say no, and there are two bad ways to handle that. One is to say it. The other is to say yes and complain to your team over lunch.
 
-1. Ask what is behind it. "What would this give us?"
-2. Say what it costs. "We can do it. The mobile release would then move by four weeks."
-3. Offer a smaller step. "Can we test it with two customers first?"
-4. If they still want it, and it is legal and safe, do it properly.
+Be curious first. "What would this give us?" Behind the chatbot there may be a customer who waited three days for an answer, and that is a real problem which you can solve, perhaps without a chatbot. Then make the price visible. "We can do it, and the mobile release would move by four weeks" is not a refusal. It is information they did not have when they came in.
 
-If it is illegal, or puts people or their data in danger, say clearly that you will not do it, and put your reasons in writing.
+Offer something small if you can. Could we try it with two customers first? A lot of ideas get their answer that way, for little money, and sometimes the answer is that you were wrong.
+
+And if they still want it after all this, do it, and do it properly. They run the company, and they may see something that you do not. The exception is anything illegal, or anything that puts people or their data in danger. Then say clearly that you will not do it, and put your reasons in writing.
 
 ## "How long will it take?"
 
-You will be asked in a corridor, and the first number you say will be remembered. Try: "I do not know yet. I can give you a rough range by tomorrow." If you must answer now, give the range and say it is a guess.
+This question comes in the corridor, on the way to something else, and it sounds casual. The first number you say will be remembered for months. It will appear on a slide.
+
+So do not give one on the spot. "I do not know yet. I can give you a rough range by tomorrow" is a perfectly good answer, and it sounds more professional than a guess. If you are pressed, give a wide range and call it a guess, twice.
 
 ## A simple regular update
 
-Send this every week or two. It takes a few minutes, and it prevents many surprise questions.
+Much of the pressure from above is simply a lack of news. A short message every week or two takes you a few minutes, and it does away with most of the surprise questions. Something like this:
 
 ```text
-1. Done: what customers or colleagues can now do
-2. Next: what comes in the next two weeks
-3. At risk: what may go wrong, and what I am doing about it
-4. I need: a decision, money or a contact, with a date
+Done: Customers can now pay by invoice. Six have used it.
+Next: The returns page, planned for the 20th.
+At risk: The bank has not answered us. I am calling them on Monday.
+I need: A decision on the new supplier by Friday.
 ```
+
+Send it on the same day each time, also when it is dull. If there is nothing at risk, say that. When you write "at risk" one day, it will be taken seriously, because it is not always there.
 
 ## Do this in the next month
 
-1. Rewrite your last long message to a boss in four lines, using the order above.
-2. Ask your CEO, or your boss: "What do you want to hear from me at once, and what can wait for our meeting?"
-3. Before your next request, ask a friend outside technology to read it. Fix each word they do not know.
+Find the last long message that you wrote to your boss, and rewrite it in four lines with the result first. Compare the two. It is a slightly painful exercise.
+
+Then ask your CEO or your boss what they want to hear from you at once, and what can wait until you meet. Most people have never been asked. And before your next big request, give the text to a friend who does not work in technology. Change every word that makes them stop.
 
 ## Resources
 

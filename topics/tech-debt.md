@@ -15,53 +15,56 @@ There is an argument that comes up in every company: we have no time for quality
 
 ## What it is not
 
-- Code in a style you do not like
-- A framework that is no longer fashionable, but still gets security fixes
-- Ugly code that works and that nobody has to change
-- A bug. Bugs go on the bug list
+A lot of things get called tech debt that are really a matter of taste. Code in a style you would not choose. A framework that nobody talks about at conferences any more, but which still gets its security fixes. An ugly module that has done its job since 2016 without anyone having to open it. Bugs do not belong here either, they have their own list.
 
-Ask one question: **"What does this cost us, and how often?"** If you have no answer, leave it alone.
+There is one question that sorts most of this out: what does it cost us, and how often? If you have no answer, leave it alone and be glad that it works.
 
 ## Make a debt list
 
-One shared table is enough. Keep it to about 20 lines.
+Keep one table that everybody can see, and keep it short. About twenty lines is plenty. A list of 200 items is a way of feeling bad, and nobody will work through it.
 
 | Where | What hurts | How often | Cost each time | Work to fix | Risk if we wait |
 |---|---|---|---|---|---|
 | Example: price rules | Copied in 4 places | Every price change, about twice a month | 1 extra day | 5 days | Wrong prices for customers |
 
-In this made-up example, the debt costs about 2 days a month and takes 5 days to fix. It pays for itself in under three months, so do it.
+In this made-up example, the copies cost you about two days a month, and it would take five days to get rid of them. After two and a half months you are ahead. That is an easy decision, and it was not visible before somebody wrote it down.
 
-You do not need exact numbers. For the next two weeks, ask everyone to add a short note when old code costs them more than an hour. Patterns will show up.
+If you do not know the numbers, ask the team to leave a short note for the next two weeks, each time old code costs them more than an hour. You will be surprised by the pattern. The module that everyone complains about is often not the one that costs the most time.
 
 ## What to fix first
+
+Two things matter: how much it hurts, and how often you have to go there.
 
 | | You change this code often | You rarely change it |
 |---|---|---|
 | **It hurts a lot** | Fix it now | Fix it before the next big change there |
 | **It hurts a little** | Clean it up as you pass | Leave it |
 
-One exception: security holes and software that no longer gets security fixes go to the top, even if you never touch that code.
+The box at the bottom right is the difficult one for good developers. You know that it is there, and you know how you would do it properly. Leave it anyway.
+
+Security does not follow this table. Known holes, and software that no longer gets fixes, go to the top of the list even if nobody has touched that code for years.
 
 ## Three ways to pay it back
 
-1. **As you go.** When you change a file, leave it slightly better. Keep the clean-up in a separate commit so that the review stays easy. This is enough for small debt.
-2. **As part of a feature.** "To add the third price type, we first bring the price rules into one place. That is 5 of the 12 days." Put it in the estimate and say so openly.
-3. **As its own project.** Use this for large debt. Give it a goal, an end date and steps that go live one by one.
+Most of it can be done in passing. You are in the file anyway, so you leave it a little better than you found it. Put the clean-up into its own commit, so that your reviewer can see what is a change and what is only tidying up. For small debt this is all you need, and you do not have to ask anyone.
 
-Some teams keep a fixed share of each week or sprint for this. If you try it, choose a share you can defend in a busy month, and show what it brought.
+Middle-sized debt goes best with a feature that runs into it. To add the third kind of price, you first have to bring the price rules together, which is five of the twelve days. Say this openly in the estimate. If you hide it, people wonder why a simple thing takes twelve days, and they begin to doubt your other numbers.
+
+Only the large pieces need a project of their own. Give it a goal, an end date, and steps that go live one after another. A clean-up project without an end date will be the first thing that is stopped when money gets short, and it will stop in the middle, which is the worst place.
+
+Some teams set aside a fixed part of each week for this. It can work well. Choose a share that you can still defend in a bad month, and tell people from time to time what it has brought them.
 
 ## How to ask for time
 
-"The code is bad" does not work. It sounds like a complaint, and it raises the question of who wrote it.
+"The code is bad, we need time to fix it." You have probably said something like this, and it probably did not work. To the person listening, it sounds like a complaint, and it leads to the question of who wrote the code. You do not want to have that conversation.
 
-Use this instead:
+Try it from the other end:
 
-> "Each new supplier takes us 8 days to add. 5 of those are spent on old import code. With 10 days of work now, a new supplier would take about 3 days. We plan to add six suppliers this year."
+> Each new supplier takes us 8 days to add, and 5 of those go into the old import code. If we spend 10 days on it now, a new supplier would take about 3 days. We want to add six this year.
 
-Here the company spends 10 days and saves about 30. The numbers are examples, so put in your own.
+The company pays ten days and gets back about thirty. Anyone can follow this, and nobody has to feel guilty. The figures here are invented, of course. Yours should come from your list.
 
-If the answer is no, ask: "What would have to be true for this to be a yes?" Write down the cost each time it hits you, and come back in two months with the list. For more on this, read [talking to the CEO](talking-to-the-ceo.md).
+You may still hear a no. Ask what would have to be true for it to become a yes. Then write down what the old code costs you every time, and come back in two months with the total. It is a different conversation when you can say, "Since we last spoke, this has cost us eleven days." There is more on this in [talking to the CEO](talking-to-the-ceo.md).
 
 ## Think hard before a rewrite
 
@@ -85,15 +88,17 @@ The same care applies when someone suggests splitting the system into services t
 
 ## Take on less debt by accident
 
-- When you take a shortcut, add it to the list on the same day, with the reason.
-- Update libraries in small steps every month. Four years at once is a project.
-- Delete features nobody uses. This is often the cheapest clean-up there is.
+You will go on taking shortcuts, and you should. Just put each one on the list on the same day, with the reason, while you still remember it.
+
+Update your libraries a little every month. It is boring work for a Friday morning. If you leave it for four years, it becomes a project with a name.
+
+And delete things. In every product there are features that nobody uses, and you still test them, translate them and work around them. Look at the usage figures, ask around, and take them out. It is the only kind of clean-up that makes everything faster at once.
 
 ## Do this in the next month
 
-1. Start the list with your team. Ten minutes, five lines.
-2. Fix one item from the "fix it now" box.
-3. Tell someone outside engineering what got faster because of it.
+Start the list with your team. Ten minutes and five lines will do. Choose one item from the "fix it now" box and really fix it, all the way to production.
+
+Then tell somebody outside engineering what has become faster because of it. This is the part that gets forgotten, and it is what will get you the time for the next one.
 
 ## Resources
 

@@ -9,18 +9,15 @@ Your developers have an opinion on AI tools, and so does your CEO, and they are 
 
 ## Find out what is happening now
 
-Some of your team probably use AI tools already, perhaps with private accounts. Ask without judging:
+Some of your team already use AI tools. A few of them use private accounts and have not mentioned it, since they were not sure if they were allowed to. If your first move is a rule, you will never hear about it.
 
-- What do you use it for?
-- Where does it save you time?
-- Where did it give you something wrong?
-- What have you pasted into it?
+So ask first, and make it clear that nobody is in trouble. What do you use it for? Where does it save you time? When did it give you something that was wrong, and how did you notice? And then, in the same friendly tone, the question you need most: what have you pasted into it?
 
-If people fear trouble, they will hide it. Tell them that you want to make it safe, and that you are not looking for someone to blame.
+You may not like every answer. Say thank you anyway. You have just found out where your real risks are, and you will only get honest answers once if you react badly.
 
 ## Agree on a few rules
 
-Write them on half a page, together with the team. Here is a start:
+Half a page is enough. Write it together with the team, because they know the situations that you would not think of. You can start from this and change it:
 
 > 1. **You own what you submit.** "The AI wrote it" is never an answer in a review or an incident.
 > 2. **You can explain each change.** If you cannot, do not merge it.
@@ -30,9 +27,13 @@ Write them on half a page, together with the team. Here is a start:
 > 6. **An AI agent gets the smallest access that works.** It has no write access to production.
 > 7. **Not sure? Ask [name] first.**
 
-Before you approve a tool, find out: Is our input stored, and for how long? Is it used for training? Where is it processed? Who owns the output? Do our client contracts allow it? Read the terms of your exact plan, because free and paid plans can differ. Ask a legal expert if client code is involved.
+The third rule means work for you. Someone has to approve the tools, and it has to be quick, or people will go back to their private accounts. Before you say yes to one, find out if your input is stored and for how long, if it is used for training, where it is processed, and who owns what comes out. Read the terms for exactly the plan that you are going to pay for. Free and paid plans can be quite different here.
+
+If you write code for clients, look into those contracts too. Some of them forbid it, and some were written before anyone thought of the question. In that case ask the client. It is much better if they hear it from you.
 
 ## Where it helps, and where to slow down
+
+This changes with every new version, so take it as a place to begin and not as a law.
 
 | Often a good place to start | Slow down and check every line |
 |---|---|
@@ -43,7 +44,7 @@ Before you approve a tool, find out: Is our input stored, and for how long? Is i
 | Listing cases you may have missed | Legal texts and promises to customers |
 | Repeating the same change in many files | Any subject where nobody in the team can judge the answer |
 
-The last line on the right matters most. If you cannot tell a good answer from a bad one, the tool cannot help you safely.
+The last line on the right is the one to remember. These tools write just as fluently when they are wrong. If nobody in your team can tell the difference, you have no protection at all, and it does not matter how good the tool is.
 
 ## Daily work: how to get useful results
 
@@ -57,12 +58,11 @@ One more thing about size. It takes an hour now to produce 1,000 lines. It still
 
 ## Juniors still need to learn
 
-A junior who gets every answer from a tool may finish tasks and still not learn to find a bug alone. You will see it on the day the tool is wrong.
+Think about how you learned to debug. Probably by being stuck, for hours, with nobody to ask. It was not pleasant, and it worked. A junior today can get out of that situation in thirty seconds. The task gets done, and it is quite possible that nothing was learned. You will find out on the day when the tool is wrong and nobody notices.
 
-- Ask them to try first for 20 to 30 minutes, then use the tool.
-- In reviews, ask: "Why does this work?" and "What would break it?"
-- Do some tasks together without AI, such as reading a log or following a request through the system.
-- Let them use it as a teacher: "Explain this query, then ask me three questions about it."
+Forbidding the tools is no solution, since they will need them for the rest of their career. But you can ask for a little friction. Try it yourself for 20 or 30 minutes first, and then use the tool. In reviews, ask why the code works, and what would break it. If the answer is a shrug, go through it together, without making it an exam.
+
+Do some things by hand together from time to time, such as reading a long log, or following a request through the whole system. And show them that the tool can also be used the other way round: "Explain this query to me, and then ask me three questions about it." Used like that, it is a very patient teacher.
 
 <!-- [CK STORY: how your team uses AI today, one rule you added after something went wrong or nearly did] -->
 
@@ -80,14 +80,13 @@ Never measure people by how much AI they use. Look at what reached customers and
 
 ## Questions your CEO may ask
 
-**"Can we have fewer developers now?"**
-Show what your developers do in a week. Writing code is only one part, next to finding out what is needed, checking, fixing and running it. Then share what your own test showed.
+You will get these sooner or later, perhaps after somebody has read an article on a plane. Prepare your answers while nobody is waiting for them.
 
-**"Why are we not using it more?"**
-Show what you tested, what worked and what you will try next. "We tried it" with numbers is a strong answer.
+**"Can we have fewer developers now?"** Do not be offended, it is a fair question. Show what your developers do in a normal week. Only a part of it is typing code. The rest is finding out what is needed, checking, repairing, and keeping the thing alive. Then show what your own test has brought, whichever way it went. If the tools really have made you faster, the more interesting question is what you could now build that you had given up on.
 
-**"Can we add AI to our product?"**
-Ask which customer problem it would solve. Then ask what happens when the answer is wrong, because sometimes it will be. A wrong film tip is harmless. A wrong dose of medicine is not.
+**"Why are we not using it more?"** Say what you have tried, what worked and what comes next. This is an easy conversation if you have done a test, and a very uncomfortable one if you have not.
+
+**"Can we put AI into our product?"** Perhaps. Ask which problem of which customer it would solve. Then ask what happens when the answer is wrong, because now and then it will be. For a film tip that does not matter. For the dose of a medicine it does.
 
 ## If you build AI into your product
 
@@ -101,9 +100,9 @@ Tell people when they are talking to a machine and give them a way to reach a hu
 
 ## Do this in the next month
 
-1. Ask your team the four questions at the top of this page.
-2. Agree on your half page of rules and put it where new people will find it.
-3. Start one four-week test with an end date.
+Have the conversation with your team, with the four questions from the top of this page. Agree on your half page of rules after that, and put it where a new colleague will find it on the first day.
+
+Then choose one kind of work and start a four-week test. Write the end date down now. Tests without an end date have a way of turning into a habit that nobody ever decided on.
 
 ## Resources
 
