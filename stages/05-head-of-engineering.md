@@ -87,7 +87,7 @@ You can do these as a manager or an architect if your boss agrees to share the n
 - **Reorganising too often.** Each change costs weeks of confusion. Write down the problem you want to solve, and check if a smaller change would solve it.
 - **Turning a number into a target for people.** Count lines or tickets, and you will get more lines and tickets. Use numbers to start a conversation.
 - **Promoting the best developer to manager by habit.** You may lose a great developer and gain an unhappy manager. Offer a trial with a clear way back.
-- **Hiding problems from the CEO.** They will find out from a customer. Tell them early, with your plan.
+- **Hiding problems from the CEO.** They will find out from a customer. Follow the steps in [give bad news well](../topics/talking-to-the-ceo.md#give-bad-news-well).
 
 [CK STORY: a hiring, promotion or team change that went wrong, and the check you use now]
 

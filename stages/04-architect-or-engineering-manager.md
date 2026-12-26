@@ -59,7 +59,7 @@ If your answers are mixed, try the manager path for a while only if you are trul
 
 ### Business
 
-- **Total cost.** Add up licences, hosting, the work to connect it, support and the cost of leaving later. Compare three years, not the first month.
+- **Total cost.** Add up licences, hosting, the work to connect it, support and the cost of leaving later. See [build vs buy](../topics/build-vs-buy.md) for a worked example over three years.
 - **Rules and contracts.** Know which laws and customer contracts limit where data is stored and how long you keep it. Ask a legal expert when you are unsure.
 
 ## Skills to learn: Engineering Manager
@@ -123,7 +123,7 @@ Pick from your path. Curious about the other side? Do one from there too.
 
 **As an Engineering Manager**
 
-- **Staying the best developer in the team.** You take the interesting work, and nobody gets your attention. Take only small tasks that can wait.
+- **Staying the best developer in the team.** You take the interesting work, and nobody gets your attention. Give that work to the team, and use the time for your people.
 - **Being a friend first.** You put off bad news to keep the mood good. Kind and clear feedback early is easier to hear than a bad surprise in the yearly review.
 - **Passing on every request from above.** The team gets five top priorities. Go back and ask which one comes first.
 

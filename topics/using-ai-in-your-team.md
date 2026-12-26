@@ -74,7 +74,7 @@ Do not trust a feeling of speed, and do not trust the numbers in a vendor's adve
 4. Compare the time from start to live, including review and fixes. Count bugs too.
 5. Decide: keep it, change how you use it, or stop.
 
-Never measure people by how much AI they use or how many lines it wrote. You will get more lines.
+Never measure people by how much AI they use. Look at what reached customers and how well it works.
 
 ## Questions your CEO may ask
 

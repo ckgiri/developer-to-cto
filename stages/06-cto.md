@@ -90,9 +90,9 @@ These work in your first months as CTO, and also later when you feel stuck in da
 
 ## Common mistakes
 
-- **Hiding in the code.** Coding feels productive, and the hard decision about a person or a budget waits. If you code, stay away from anything a customer is waiting for.
+- **Hiding in the code.** Coding feels productive, and the hard decision about a person or a budget waits. Make that decision first, then open your editor.
 - **Saying "the business" as if you were outside it.** You are the business too. Say "we".
-- **Rewriting the main product in your first year.** Rewrites often take longer than planned, and customers see nothing new until late. Replace the worst part first.
+- **Rewriting the main product in your first year.** Rewrites often take longer than planned, and customers see nothing new until late. Read [think hard before a rewrite](../topics/tech-debt.md#think-hard-before-a-rewrite) first.
 - **Talking about technology to people who asked about results.** Start with what changes for customers, money or risk. Keep the details ready for questions.
 - **Agreeing in the meeting and complaining to your team.** They will stop trusting the leadership, and later you. Argue in the room, then support the decision.
 - **Following every trend, or none.** Set aside a small, fixed amount of time for tests. Stop those that give no answer.

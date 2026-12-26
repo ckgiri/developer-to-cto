@@ -25,11 +25,12 @@ flowchart TD
     B --> C["3. Tech Lead<br/>You answer for a team's work"]
     C --> D["4a. Architect<br/>You guide systems"]
     C --> E["4b. Engineering Manager<br/>You guide people"]
-    D <-->|You can switch| E
     D --> F["5. Head of Engineering<br/>You run the department"]
     E --> F
     F --> G["6. CTO<br/>You connect technology and business"]
 ```
+
+Architect and Engineering Manager are two paths at the same level, and you can switch between them.
 
 Real careers are messier than this. In a small company, one person may do stages 3 to 6 in the same week. In a large one, there may be more steps between them.
 
