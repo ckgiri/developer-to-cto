@@ -7,6 +7,12 @@ You do not need to become an accountant. You need to follow the conversation, as
 
 All numbers on this page are made up to keep the sums easy.
 
+## The short version
+
+1. Profit and cash are different. A company can make a profit and still run out of money.
+2. Find out what one day of your team costs. Use it to explain every request.
+3. A good business case fits in half a page: problem, cost, gain, payback time, risk.
+
 ## The words you will hear
 
 | Word | Plain meaning |
@@ -62,7 +68,7 @@ Many IT companies earn money from client work. Then three more numbers matter.
 - **Fixed-price risk.** You sell a project for 30 days of work. It takes 45. Your company pays for the extra 15.
 - **Scope changes.** Each small "can you also" costs days. Write it down, name the price and ask before you build it.
 
-[CK STORY: a project where the money side surprised you, for example a fixed price that went wrong, and what you check now]
+<!-- [CK STORY: a project where the money side surprised you, for example a fixed price that went wrong, and what you check now] -->
 
 ## Do this in the next month
 
@@ -79,5 +85,9 @@ Many IT companies earn money from client work. Then three more numbers matter.
 
 ## Resources
 
-- Beginners' Guide to Financial Statements, by the US SEC [LINK TO CHECK: Beginners' Guide to Financial Statements]. Walks through the main money reports with simple examples.
 - [Manage your business](https://www.sba.gov/counseling/manage-your-business/) by the US Small Business Administration. Covers the basics of running a small company, including finances. The tax and legal parts are for the US only.
+- [Default Alive or Default Dead?](https://www.paulgraham.com/aord.html) by Paul Graham. Shows how to tell if a young company will reach profit before its cash runs out.
+- [SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/) by David Skok. Explains churn, customer cost and customer value for subscription companies.
+- [FinOps Framework](https://www.finops.org/framework/). Gives you a shared way to manage cloud costs together with finance.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

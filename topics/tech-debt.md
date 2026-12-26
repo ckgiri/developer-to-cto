@@ -3,6 +3,12 @@
 **Read this when:** old code slows you down and nobody will give you time to fix it.
 **Most useful from:** [Stage 2](../stages/02-senior-developer.md) onwards.
 
+## The short version
+
+1. Debt is only worth fixing if it costs you something. Find out what, and how often.
+2. Fix the code that hurts and changes often. Leave the ugly code nobody touches.
+3. Ask for time with a cost and a gain, never with "the code is bad".
+
 ## What it is
 
 Tech debt is the extra work you do today because of a shortcut or an old choice in the code. The extra time on each change is the interest. Cleaning it up is paying back the loan.
@@ -71,7 +77,7 @@ Before you start one, try this:
 4. Delete the old part. The work is not finished until you do.
 5. Decide again if you still need to replace the next one.
 
-[CK STORY: a shortcut that paid off, or a rewrite you would not do again. This could connect to Ship Ugly First or The Cost of Clever]
+<!-- [CK STORY: a shortcut that paid off, or a rewrite you would not do again. This could connect to Ship Ugly First or The Cost of Clever] -->
 
 ## Take on less debt by accident
 
@@ -90,3 +96,9 @@ Before you start one, try this:
 - [Technical Debt](https://martinfowler.com/bliki/TechnicalDebt.html) by Martin Fowler. Explains interest and loan with a simple example you can reuse with your boss.
 - [Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) by Martin Fowler. Helps you tell a sensible shortcut from a careless one.
 - [Things You Should Never Do, Part I](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) by Joel Spolsky. Makes the case against rewriting from scratch. It is from 2000, and the argument is still worth knowing.
+- [Is High Quality Software Worth the Cost?](https://martinfowler.com/articles/is-quality-worth-cost.html) by Martin Fowler. Gives you the argument that good code makes new features cheaper.
+- [Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html) by Martin Fowler. Explains how to replace an old system piece by piece.
+- [Parallel Change](https://martinfowler.com/bliki/ParallelChange.html). Shows how to change something many others depend on without breaking them.
+- [Migrations](https://lethain.com/migrations/) by Will Larson. Explains how to finish a large migration, which is the part many teams never reach.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

@@ -3,6 +3,8 @@
 **Use it when:** you have picked one skill and need dates and actions.
 **Time:** 30 minutes to write, then 10 minutes a week.
 
+[See a filled-in example](#filled-in-example)
+
 ## How to use it
 
 1. Pick one goal. Two goals usually means that both get half done.
@@ -71,3 +73,44 @@ Copy this block each week. Three lines are enough.
 - **Next step:** a new goal, the same goal for longer, or a rest
 
 If you missed the goal, write down why before you make a new plan. "No time" often means that nothing was removed from your week.
+
+---
+
+## Filled-in example
+
+<details>
+<summary><b>Open the example</b></summary>
+
+This example is made up. It continues the self-assessment example.
+
+**My goal: in 90 days I will be able to** lead a small project without doing other people's parts.
+
+**I will know it worked when:** the supplier import is live, and two teammates built at least two thirds of it.
+
+| | |
+|---|---|
+| Project or task | Import product files from two new suppliers |
+| Who needs it | The purchasing team, who type the data by hand today |
+| What I will do that I have not done before | Hand over the hardest part, which is reading the files |
+| What could stop me | I get nervous before a date and take the work back |
+| What I will drop or hand over to make time | The weekly server updates go to Robin |
+
+| Days | Focus | My actions | Done? |
+|---|---|---|---|
+| 1 to 30 | Learn and start small | 1. Write the one-page plan.<br>2. Split the work with Sam and Robin.<br>3. Hand over the server updates. | Yes |
+| 31 to 60 | Do the real work with support | 1. Pair with Sam for the first two days on file reading.<br>2. Send a short update every Friday.<br>3. Ask my lead to tell me when I take work back. | Yes |
+| 61 to 90 | Do it with less help, then show it | 1. Put the first supplier live.<br>2. Let Sam present it to purchasing.<br>3. Ask the team what I should change. | Partly |
+
+**Weekly note, week 6**
+
+- **What I did for my goal:** Sam was stuck for a day. I asked questions and did not touch the code. Sam solved it.
+- **What I will do next week, or what help I need:** Purchasing has not sent the second file. I need my lead to call them.
+
+**At the end:** The first supplier is live. The second is two weeks late, because the file came late. I took work back once, in week 9. Next step: ask for the file before I plan the dates.
+
+</details>
+
+## Learn more
+
+- [How to ask good questions](https://jvns.ca/blog/good-questions/) by Julia Evans. Helps you get more from your support person.
+- [One-to-ones](https://handbook.gitlab.com/handbook/leadership/1-1/) in the GitLab Handbook. Has ideas for the check meetings.

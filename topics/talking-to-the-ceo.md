@@ -3,6 +3,12 @@
 **Read this when:** you need a yes from someone who does not write code.
 **Most useful from:** [Stage 3](../stages/03-tech-lead.md) onwards. It works for any senior person, such as a client or a director.
 
+## The short version
+
+1. Say the result first, then the effect, then what you need.
+2. Bring two or three options, and say which one you would choose.
+3. Give bad news early, and say when you will call again.
+
 ## What a CEO is usually thinking about
 
 Every CEO is different, but these questions are rarely far away:
@@ -58,7 +64,7 @@ Always include what you would do. "It depends on you" is not a recommendation.
 4. **Say what happens next, and when you will call again.** Then call at that time, even if you have no news.
 5. **Take responsibility for your part.** Do not name a team member as the cause.
 
-[CK STORY: a piece of bad news you had to give to a CEO, an owner or a client, how you said it and how they reacted]
+<!-- [CK STORY: a piece of bad news you had to give to a CEO, an owner or a client, how you said it and how they reacted] -->
 
 ## When the CEO asks for something you think is wrong
 
@@ -95,3 +101,7 @@ Send this every week or two. It takes a few minutes, and it prevents many surpri
 ## Resources
 
 - [Plain language guides](https://digital.gov/guides/plain-language) from Digital.gov. Teaches you to write so that a busy reader understands it the first time.
+- [Feedback Equation](https://larahogan.me/blog/feedback-equation/) by Lara Hogan. Gives you a simple structure for hard messages, which also works upwards.
+- [Writing engineering strategy](https://staffeng.com/guides/engineering-strategy/) from StaffEng. Helps you explain where technology is going and why.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

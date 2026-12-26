@@ -5,6 +5,12 @@
 
 Laws on job ads, questions, tests and data differ by country. Check yours before you begin.
 
+## The short version
+
+1. Check first if you need to hire at all.
+2. Describe the work, and drop every requirement you would skip for a great candidate.
+3. Ask everyone the same questions, and score alone before you talk.
+
 ## First: do you need to hire?
 
 Answer these before you write the ad:
@@ -76,7 +82,7 @@ Watch out for these:
 
 Always tell people no, and do it politely. A short message is much better than silence.
 
-[CK STORY: a hire that surprised you, good or bad, and the question or step you added to your process because of it]
+<!-- [CK STORY: a hire that surprised you, good or bad, and the question or step you added to your process because of it] -->
 
 ## The first 30 days
 
@@ -96,4 +102,9 @@ Hiring ends when the person is useful and wants to stay.
 
 ## Resources
 
-- Use structured interviewing, a guide from Google re:Work [LINK TO CHECK: Google re:Work, Use structured interviewing]. Explains why the same questions and scores for everyone lead to better decisions.
+- [Structured Interviews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/) from the US Office of Personnel Management. Explains how to ask all candidates the same questions and score them the same way.
+- [The Guerrilla Guide to Interviewing](https://www.joelonsoftware.com/2006/10/25/the-guerrilla-guide-to-interviewing-version-30/) by Joel Spolsky. Makes the case for a clear yes or no after each interview. It is from 2006, so take the ideas and skip the puzzles.
+- [GitLab interviewer preparation](https://handbook.gitlab.com/handbook/hiring/interviewing/). Shows how one company prepares its interviewers.
+- [The Holloway Guide to Technical Recruiting and Hiring](https://www.holloway.com/g/technical-recruiting-hiring). Goes deep into every step. The full guide is paid.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

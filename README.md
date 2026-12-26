@@ -17,6 +17,20 @@ Ignore your job title. Look at what fills most of your week.
 
 Between two stages? Start with the lower one. Its checklist will show you what is missing.
 
+## Or start with your problem
+
+| Your problem today | Go to |
+|---|---|
+| "I do not know what to learn next" | [Self-assessment](templates/self-assessment.md) |
+| "I am a new lead and I have no time to code" | [Tech Lead](stages/03-tech-lead.md) |
+| "Should I become a manager or stay technical?" | [Which path fits you?](stages/04-architect-or-engineering-manager.md#which-path-fits-you) |
+| "Nobody gives us time to clean up old code" | [How to ask for time](topics/tech-debt.md#how-to-ask-for-time) |
+| "I have to tell my boss we will be late" | [Give bad news well](topics/talking-to-the-ceo.md#give-bad-news-well) |
+| "Production broke yesterday" | [Incident review](templates/incident-review.md) |
+| "We need to hire and I have never done it" | [Hiring](topics/hiring.md) |
+| "I need a budget for this idea" | [How to make a business case](topics/money-for-tech-people.md#how-to-make-a-business-case) |
+| "Everyone uses AI tools and nobody has rules" | [Agree on a few rules](topics/using-ai-in-your-team.md#agree-on-a-few-rules) |
+
 ## The roadmap
 
 ```mermaid
@@ -53,7 +67,7 @@ You do not need to read everything. One stage file and one project is enough to 
 
 ## Templates
 
-Copy these and change them to fit your team.
+Copy these and change them to fit your team. Each one has a filled-in example.
 
 | Template | Use it when |
 |---|---|
@@ -77,15 +91,21 @@ Short guides to problems that come up at several stages.
 | [Build vs buy](topics/build-vs-buy.md) | You could write it yourself or pay for it |
 | [Using AI in your team](topics/using-ai-in-your-team.md) | Your team uses AI tools and has no shared rules |
 
+## Books and links
+
+[RESOURCES.md](RESOURCES.md) lists books, guides and communities by stage and by subject, with one line on why each one helps.
+
 ## Contribute
 
 Found a broken link, unclear advice or a missing step? Open an issue or a pull request. Advice you have used at work is the most helpful kind. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; it is short.
+
+If this repo helps you, give it a star so that you can find it again and others can find it too.
 
 ## About the author
 
 I am C.K. Giri, a Solution Architect and the CTO of an IT company of about 20 people. I made this repo to put the whole path in one free place.
 
-[CK STORY: two or three sentences on your own move from developer to CTO, and the step you found hardest]
+<!-- [CK STORY: two or three sentences on your own move from developer to CTO, and the step you found hardest] -->
 
 I have also written three books:
 

@@ -3,6 +3,8 @@
 **Use it when:** people keep asking what the tech team will do next, and why.
 **Time:** one to two weeks, mostly spent listening.
 
+[See a filled-in example](#filled-in-example)
+
 ## How to use it
 
 1. Talk to the CEO or your boss, sales, support and your developers before you write.
@@ -75,3 +77,58 @@ Two to four rules that help people choose without asking you.
 What would make us change this plan? For example: a large customer leaves, or a test shows the idea does not work.
 
 -
+
+---
+
+## Filled-in example
+
+<details>
+<summary><b>Open the example</b></summary>
+
+This example is made up. "Example Shop" is an online shop with 12 people in technology. All numbers are made up.
+
+**1. What the company needs**
+
+1. Win larger business customers.
+2. Lower the cost of handling each order.
+
+**2. Where we are today**
+
+- **What works well:** The shop is stable. We had one short outage last year.
+- **What slows us down:** We release once a month, because testing by hand takes four days.
+- **Our biggest risk:** Only one person understands the invoice code.
+
+**3. Our priorities**
+
+| Priority | Which company goal it helps | What we will do | How we will measure it | Owner |
+|---|---|---|---|---|
+| 1. Company accounts | Win larger customers | Several users per customer, with approval of orders | From 0 to 10 business customers using it by September | Lead, shop team |
+| 2. Release every week | Both | Automatic tests for checkout and invoices | From 1 to 4 releases a month by June | Lead, platform |
+| 3. Fewer orders fixed by hand | Lower cost per order | Check addresses and stock before payment | From 60 to 20 fixes a week by December | Lead, orders team |
+
+**4. What we will not do**
+
+- We will not build a mobile app this year, because business customers order from their desks.
+- We will not change the programming language, because it does not help either goal.
+
+**5. How we decide**
+
+- We buy anything that customers do not see.
+- Invoice code is always changed by two people together, until three people know it.
+
+**6. What we need**
+
+| Need | Cost or time | What happens without it |
+|---|---|---|
+| One tester with automation skills | One salary from March | Weekly releases move to next year |
+
+**7. What could prove us wrong**
+
+- Our first three business customers do not use order approval.
+
+</details>
+
+## Learn more
+
+- [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) by Will Larson. Explains how to build a strategy from choices you already make.
+- [Crafting Engineering Strategy](https://craftingengstrategy.com/) by Will Larson. Goes deeper, with cases from real companies.

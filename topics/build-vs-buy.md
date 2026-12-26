@@ -3,6 +3,12 @@
 **Read this when:** you could write it yourself or pay for it.
 **Most useful from:** [Stage 2](../stages/02-senior-developer.md), when you suggest tools, to [Stage 6](../stages/06-cto.md), when you sign the contracts.
 
+## The short version
+
+1. Build what makes customers choose you. Buy most of the rest.
+2. Compare the full cost over three years, including your own time.
+3. Test the export before you sign, so that you can leave later.
+
 ## Start with one question
 
 **Would a customer choose us because we do this better than others?**
@@ -79,7 +85,7 @@ To work out your own cost per day, see [money for tech people](money-for-tech-pe
 - "Everyone uses it." Ask what problem they have, and whether you have it too.
 - "We can always leave." Try the export first.
 
-[CK STORY: something you built and wish you had bought, or bought and wish you had built, and how you noticed]
+<!-- [CK STORY: something you built and wish you had bought, or bought and wish you had built, and how you noticed] -->
 
 ## Make it easy to change your mind
 
@@ -100,3 +106,8 @@ Do this for services you depend on. For a small tool you can replace in a day, s
 
 - [Utility Vs Strategic Dichotomy](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) by Martin Fowler. Helps you tell the systems that make you different from those that only need to work.
 - [In Defense of Not-Invented-Here Syndrome](https://www.joelonsoftware.com/2001/10/14/in-defense-of-not-invented-here-syndrome/) by Joel Spolsky. Gives the best reasons for building your core product yourself.
+- [Choosing technology](https://www.gov.uk/service-manual/technology/choosing-technology-an-introduction) from the UK Government. Covers what to check before you choose, including how to avoid lock-in.
+- [Choose Boring Technology](https://mcfunley.com/choose-boring-technology) by Dan McKinley. Helps you see the long-term cost of each new tool.
+- [Technology Radar](https://www.thoughtworks.com/radar) from Thoughtworks. Gives you one consulting company's view on which tools to try and which to avoid.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

@@ -3,6 +3,8 @@
 **Use it when:** something broke, customers noticed or could have noticed, and you want to stop it happening again.
 **Time:** a meeting of 45 to 60 minutes, within a few days of the incident.
 
+[See a filled-in example](#filled-in-example)
+
 ## How to use it
 
 1. Fix the problem for customers first. Write the review afterwards.
@@ -82,3 +84,58 @@ Do we need to tell them? If yes: what happened, what it meant for them, what we 
 ---
 
 **One month later:** open this page again. Are the actions done? If not, do them or write down why you no longer need them.
+
+---
+
+## Filled-in example
+
+<details>
+<summary><b>Open the example</b></summary>
+
+This example is made up. "Example Shop" is an online shop with 12 people in technology.
+
+# Incident: customers could not pay by card for 47 minutes
+
+**Summary:** Card payments failed for 47 minutes on Tuesday morning. About 130 customers saw an error, and some paid later. We went back to the previous version, and payments worked again.
+
+| | |
+|---|---|
+| Started | 09:12 |
+| We noticed | 09:38 |
+| Fixed for users | 09:59 |
+| Who was affected, and how many | About 130 customers who tried to pay by card |
+| Money, data or promises affected | Some lost orders. No wrong charges, no data lost |
+| How we found out | A customer called support |
+
+| Time | What happened, or what we did |
+|---|---|
+| 09:12 | New version goes live. It has a new setting for the payment provider, which is missing in production |
+| 09:38 | Support tells the developer on call that a customer cannot pay |
+| 09:45 | The developer finds "missing key" in the logs |
+| 09:52 | We decide to go back to the previous version |
+| 09:59 | A test payment works. Support is informed |
+
+**Why it happened**
+
+- **What started it:** The new setting was added on the test system only.
+- **Why our tests or reviews did not catch it:** Nothing compares the settings of the two systems.
+- **Why it took as long as it did to notice:** We have alerts for a slow site, and none for failed payments.
+- **Why it took as long as it did to fix:** Going back to the old version needed a manual step that only two people knew.
+
+**What went well:** Support had a direct line to the developer on call.
+
+**Where we were lucky:** It was a quiet Tuesday. The spring sale started on Thursday.
+
+| Action | Prevents it, finds it sooner or fixes it faster? | Owner | Date | Done? |
+|---|---|---|---|---|
+| The app refuses to start if a required setting is missing | Prevents it | Lead, shop team | 14 March | Yes |
+| Alert when more than 5 payments fail in 5 minutes | Finds it sooner | Developer on call | 10 March | Yes |
+| One command to go back to the previous version | Fixes it faster | Lead, platform | 28 March | No |
+
+</details>
+
+## Learn more
+
+- [Example postmortem](https://sre.google/sre-book/example-postmortem/) from Google. Shows a longer, more technical review.
+- [Postmortem best practices](https://docs.pagerduty.com/ops-guides/postmortem-best-practices) from PagerDuty. Helps you run the meeting without blame.
+- [Incident postmortem templates](https://www.atlassian.com/incident-management/postmortem/templates) from Atlassian. Gives you other formats to compare.

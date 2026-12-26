@@ -3,6 +3,8 @@
 **Use it when:** you want to know which skills to work on first.
 **Time:** about 20 minutes. Repeat it every six months.
 
+[See a filled-in example](#filled-in-example)
+
 ## How to use it
 
 1. Copy this page. Score yourself from 0 to 3 on each line.
@@ -73,3 +75,33 @@ You do not need a 3 everywhere. Look at the column "Matters most from" and compa
 - **The one line I will work on:**
 - **Why this one, and why now:**
 - **Do I want the next stage, or a better version of this one?**
+
+---
+
+## Filled-in example
+
+<details>
+<summary><b>Open the example</b></summary>
+
+This example is made up. It shows five lines from a senior developer who wants to become a tech lead.
+
+| Skill | Matters most from | Me | Other person | My example |
+|---|---|---|---|---|
+| I write a one-page design with more than one option | Stage 2 | 2 | 2 | Design for the returns page, with two options |
+| I split a project into parts that others can build | Stage 3 | 2 | 1 | Returns page: I split it, but Sam had to wait for me twice |
+| I hand over work and do not take it back | Stage 3 | 2 | 0 | Gave Sam the return form, then finished it myself |
+| I give estimates as a range and warn people early | Stage 3 | 1 | 1 | I warned support one day before the date |
+| I explain a technical risk without technical words | Stage 3 | 2 | 2 | Explained the payment change to the sales team |
+
+- **The line where we disagreed most, and why:** Handing over work. I thought I was helping. My lead saw that Sam learned nothing from it.
+- **A strength I should use more:** Explaining technical things to other departments.
+- **The one line I will work on:** I hand over work and do not take it back.
+- **Why this one, and why now:** We start the supplier import next month, and three people will work on it.
+- **Do I want the next stage, or a better version of this one?** I want to try leading before I decide.
+
+</details>
+
+## Learn more
+
+- [Engineering Ladders](https://www.engineeringladders.com/). Shows another way to compare roles and levels.
+- [Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/) by Julia Evans. Helps you collect the examples you need here.

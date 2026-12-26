@@ -5,6 +5,12 @@
 
 AI tools change quickly, so this page names no products. It covers the parts that stay the same: who is responsible, what you may share and how you check the result.
 
+## The short version
+
+1. The person who submits the code is responsible for it, whoever or whatever wrote it.
+2. Write half a page of rules together: tools, data, review, access.
+3. Test the gain with real work for four weeks before you believe any number.
+
 ## Find out what is happening now
 
 Some of your team probably use AI tools already, perhaps with private accounts. Ask without judging:
@@ -62,7 +68,7 @@ A junior who gets every answer from a tool may finish tasks and still not learn 
 - Do some tasks together without AI, such as reading a log or following a request through the system.
 - Let them use it as a teacher: "Explain this query, then ask me three questions about it."
 
-[CK STORY: how your team uses AI today, one rule you added after something went wrong or nearly did]
+<!-- [CK STORY: how your team uses AI today, one rule you added after something went wrong or nearly did] -->
 
 ## Is it worth the money?
 
@@ -106,3 +112,8 @@ Ask which customer problem it would solve. Then ask what happens when the answer
 
 - [Not all AI-assisted programming is vibe coding](https://simonwillison.net/2025/Mar/19/vibe-coding/) by Simon Willison. Draws a clear line between using AI with care and accepting code you have not read.
 - [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/). Lists the main security risks to check when you build AI into a product.
+- [Here's how I use LLMs to help me write code](https://simonwillison.net/2025/Mar/11/using-llms-for-code/) by Simon Willison. Shows one experienced developer's way of working, step by step.
+- [Exploring Generative AI](https://martinfowler.com/articles/exploring-gen-ai.html) on martinfowler.com. Collects notes from developers who test these tools on real work.
+- [DORA on AI](https://dora.dev/ai/). Shares research on how AI affects software teams.
+
+More links are in [RESOURCES.md](../RESOURCES.md).

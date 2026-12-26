@@ -2,6 +2,14 @@
 
 [← Stage 1: Developer](01-developer.md) | [All stages](../README.md#find-your-stage) | [Stage 3: Tech Lead →](03-tech-lead.md)
 
+## In a hurry?
+
+| | |
+|---|---|
+| **Your focus** | Turn unclear problems into simple plans |
+| **Do this week** | Take the next task you get and write down three questions about why it is needed. Ask them before you code (20 minutes) |
+| **Watch out for** | Building something clever that nobody needs |
+
 ## What the job really is
 
 People bring you a problem, and you turn it into a clear plan and working software.
@@ -22,7 +30,7 @@ Some companies give this title early, others only after many years. Judge yourse
 
 The hardest part is choosing to do less. You can now build almost anything, so you have to stop yourself from building things nobody needs.
 
-[CK STORY: a time you built something too clever or too big, and what a simpler version would have looked like]
+<!-- [CK STORY: a time you built something too clever or too big, and what a simpler version would have looked like] -->
 
 ## Skills to learn
 
@@ -85,6 +93,15 @@ The hardest part is choosing to do less. You can now build almost anything, so y
 - **Hiding your work.** Your manager cannot see most of what you do. Keep a short list of what you finished and what it changed, and share it before your review.
 - **Waiting for perfect requirements.** They will not come. Write down your guesses, send them to the person who asked and start with the safe part.
 
+## Questions for your next one-to-one
+
+Pick one or two. Then listen, and write down the answer.
+
+- "Which problem in our area worries you most, and is anyone working on it?"
+- "Where do I make things more complicated than they need to be?"
+- "Who in the team could use my help this quarter?"
+- "What would you need to see before you let me lead a project?"
+
 ## You are ready for the next stage when...
 
 Answer with a recent example for each line. If you have no example, it is not a yes yet.
@@ -103,9 +120,18 @@ Answer with a recent example for each line. If you have no example, it is not a 
 
 **Last box empty?** That is worth knowing. Tech leads give away much of the interesting work. You may prefer to grow as a deep technical expert, and many companies need those.
 
+## Use these with this stage
+
+- [Decision record](../templates/decision-record.md): write one for your next design with two real options.
+- [Tech debt](../topics/tech-debt.md): learn to show what old code costs.
+- [Build vs buy](../topics/build-vs-buy.md): read it before you suggest a new tool.
+
 ## Resources
 
 - [On Being a Senior Engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) by John Allspaw. Describes how mature engineers behave, beyond their coding skill.
 - [Choose Boring Technology](https://mcfunley.com/choose-boring-technology) by Dan McKinley. Gives you a simple way to decide when a new tool is worth its cost.
 - [Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/) by Julia Evans. Shows how to record your work so that reviews are fair.
 - [Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) from Google's SRE book. Helps you decide what to measure and what should wake someone up.
+- [Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) by Malte Ubl. Shows what to put in a design document, and when you do not need one.
+
+More books and links for every stage are in [RESOURCES.md](../RESOURCES.md).

@@ -24,11 +24,11 @@ For a typo or a link, send a pull request directly. For a new section or a new f
 - Do not invent stories, quotes, numbers or salaries.
 - If you use numbers in an example, say that they are made up.
 - Open every link before you add it. Write one line on why it helps.
-- Each stage has room for up to five resources. If it is full, say which one yours should replace.
+- Each stage file has room for up to five resources. If it is full, add yours to [RESOURCES.md](RESOURCES.md), or say which one it should replace.
 - If you used an AI tool, check every fact and link yourself.
 - Do not share private details about your company or colleagues.
 
-You may see `[CK STORY: ...]` and `[LINK TO CHECK: ...]` in some files. The first is a place for a story from the author, so please leave it. If you find a working link for the second, send it.
+You may see `<!-- [CK STORY: ...] -->` in some files. It marks a place for a story from the author, so please leave it.
 
 ## How to send a change
 

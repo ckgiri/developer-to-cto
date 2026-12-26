@@ -2,6 +2,14 @@
 
 [← Stage 4: Architect or Engineering Manager](04-architect-or-engineering-manager.md) | [All stages](../README.md#find-your-stage) | [Stage 6: CTO →](06-cto.md)
 
+## In a hurry?
+
+| | |
+|---|---|
+| **Your focus** | Build a department that works without you |
+| **Do this week** | Write down the last five decisions people brought to you. Mark the ones a lead could have made, and tell them so (30 minutes) |
+| **Watch out for** | Going around your leads to fix things yourself |
+
 ## What the job really is
 
 You run the engineering department: its people, its budget and its promises to the rest of the company.
@@ -23,7 +31,7 @@ Your title may be Head of Engineering, Engineering Director or VP of Engineering
 
 The hardest part is distance. You see less with your own eyes, and people are more careful about what they say to you. You need a few simple ways to find out what is really going on.
 
-[CK STORY: a time you found out late about a problem in a team, why nobody had told you, and what you changed]
+<!-- [CK STORY: a time you found out late about a problem in a team, why nobody had told you, and what you changed] -->
 
 ## Skills to learn
 
@@ -89,7 +97,16 @@ You can do these as a manager or an architect if your boss agrees to share the n
 - **Promoting the best developer to manager by habit.** You may lose a great developer and gain an unhappy manager. Offer a trial with a clear way back.
 - **Hiding problems from the CEO.** They will find out from a customer. Follow the steps in [give bad news well](../topics/talking-to-the-ceo.md#give-bad-news-well).
 
-[CK STORY: a hiring, promotion or team change that went wrong, and the check you use now]
+<!-- [CK STORY: a hiring, promotion or team change that went wrong, and the check you use now] -->
+
+## Questions for your next one-to-one
+
+Pick one or two. Then listen, and write down the answer.
+
+- "Which promise from engineering do you trust least right now?"
+- "If the budget were cut by a tenth, what would you protect first?"
+- "What do you hear about my teams that I may not hear?"
+- "Which lead do you think could do my job, and what do they still need?"
 
 ## You are ready for the next stage when...
 
@@ -109,6 +126,13 @@ Answer with a recent example for each line. If you have no example, it is not a 
 
 **Prefer running the department to setting its direction?** Some companies have both a CTO and a VP of Engineering for this reason. This role can be the better one for you.
 
+## Use these with this stage
+
+- [One-page tech strategy](../templates/one-page-tech-strategy.md): see the filled example first.
+- [Money for tech people](../topics/money-for-tech-people.md): use it to prepare the budget project.
+- [Hiring](../topics/hiring.md): give every lead the same process.
+- [Incident review](../templates/incident-review.md): use one format in all teams.
+
 ## Resources
 
 - [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) by Will Larson. Shows how to build a strategy from decisions your teams have already made.
@@ -116,3 +140,5 @@ Answer with a recent example for each line. If you have no example, it is not a 
 - [DORA's software delivery metrics](https://dora.dev/guides/dora-metrics/). Explains the delivery numbers worth tracking and how they get misused.
 - [Conway's Law](https://martinfowler.com/bliki/ConwaysLaw.html) by Martin Fowler. Explains why your team structure ends up in your software.
 - [Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) from Google's SRE book. Shows how to learn from incidents without blaming people.
+
+More books and links for every stage are in [RESOURCES.md](../RESOURCES.md).

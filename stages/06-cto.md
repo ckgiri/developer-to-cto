@@ -2,6 +2,14 @@
 
 [← Stage 5: Head of Engineering](05-head-of-engineering.md) | [All stages](../README.md#find-your-stage)
 
+## In a hurry?
+
+| | |
+|---|---|
+| **Your focus** | Connect technology to what the company needs |
+| **Do this week** | Ask your CEO for the three things that must go right this year. Compare them with your project list (30 minutes) |
+| **Watch out for** | Hiding in the code when a hard decision waits |
+
 ## What the job really is
 
 You decide how technology helps the company earn money, save money and stay out of trouble.
@@ -19,7 +27,7 @@ You make a small number of big decisions with incomplete information, and you li
 
 A person who does well in one row may be unhappy in another. Before you accept a CTO job, ask: "What must be different one year from now because you hired me?"
 
-[CK STORY: what a normal week looks like for you as CTO of a company of about 20 people]
+<!-- [CK STORY: what a normal week looks like for you as CTO of a company of about 20 people] -->
 
 ## What changes from Head of Engineering
 
@@ -98,7 +106,16 @@ These work in your first months as CTO, and also later when you feel stuck in da
 - **Following every trend, or none.** Set aside a small, fixed amount of time for tests. Stop those that give no answer.
 - **Never resting.** Tired leaders make poor decisions, and the team copies your hours. Do not send messages at night, or schedule them for the morning.
 
-[CK STORY: a decision you made as CTO that you would make differently today, and how you decide now]
+<!-- [CK STORY: a decision you made as CTO that you would make differently today, and how you decide now] -->
+
+## Questions for your next meeting with the CEO
+
+Pick one or two. Then listen, and write down the answer.
+
+- "What keeps you awake about this company at the moment?"
+- "What do customers or investors ask you about our technology?"
+- "Which of my decisions did you not understand?"
+- "What should technology stop doing?"
 
 ## You are doing this job well when...
 
@@ -117,10 +134,19 @@ There is no next stage in this repo. Use this list twice a year to check yoursel
 
 **Last box empty for a long time?** Look at the job, not only at yourself. A different size of company, or a different stage on this path, may fit you better.
 
+## Use these with this stage
+
+- [One-page tech strategy](../templates/one-page-tech-strategy.md): use it for project 1.
+- [Talking to the CEO](../topics/talking-to-the-ceo.md): has a short update you can send every week.
+- [Build vs buy](../topics/build-vs-buy.md): has a list of checks before you sign.
+- [Using AI in your team](../topics/using-ai-in-your-team.md): has answers to questions your CEO may ask.
+
 ## Resources
 
 - [Your first 90 days as CTO or VP Engineering](https://lethain.com/first-ninety-days-cto-vpe/) by Will Larson. Gives you a concrete list for starting in the role.
 - [The Startup CTO's Handbook](https://github.com/ZachGoldberg/Startup-CTO-Handbook) by Zach Goldberg. Covers leadership, management and technical topics in one free book.
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework). Gives you a structure for talking about security risk, with quick start guides.
-- The Different CTO Roles, by Werner Vogels [LINK TO CHECK: The Different CTO Roles]. Helps you see which kind of CTO your company needs.
-- Beginners' Guide to Financial Statements, by the US SEC [LINK TO CHECK: Beginners' Guide to Financial Statements]. Explains the main money reports in plain language.
+- [Default Alive or Default Dead?](https://www.paulgraham.com/aord.html) by Paul Graham. Teaches the one question about cash that every leader of a young company should be able to answer.
+- [awesome-cto](https://github.com/kuchin/awesome-cto). A long, curated list of links for CTOs, mostly for startups.
+
+More books and links for every stage are in [RESOURCES.md](../RESOURCES.md).

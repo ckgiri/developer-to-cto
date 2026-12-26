@@ -6,6 +6,14 @@ At this stage the path splits in two. Both sides can lead to Head of Engineering
 
 In a small company, one person often does both jobs. If that is you, read both paths and notice which half you keep putting off.
 
+## In a hurry?
+
+| | |
+|---|---|
+| **Your focus** | Architect: decisions that affect several teams. Manager: people and their results |
+| **Do this week** | Look at your last two weeks in the calendar. Mark each hour as systems or people, then as gave energy or took energy (20 minutes) |
+| **Watch out for** | Choosing a path for the title |
+
 ## What the job really is
 
 **Architect:** You guide the technical choices that affect several teams.
@@ -30,7 +38,7 @@ Think about the last month and pick the answer that is more true.
 
 If your answers are mixed, try the manager path for a while only if you are truly curious about people. A team suffers when its manager would prefer to be somewhere else.
 
-[CK STORY: how you came to Solution Architect, whether you managed people at the same time, and which side felt more natural]
+<!-- [CK STORY: how you came to Solution Architect, whether you managed people at the same time, and which side felt more natural] -->
 
 ## What changes from Tech Lead
 
@@ -131,7 +139,16 @@ Pick from your path. Curious about the other side? Do one from there too.
 
 - **Taking the role only for the title or the pay.** Ask your company if there is a senior technical path with equal pay. If you dislike the new job after a fair try, say so and move back.
 
-[CK STORY: a mistake from your time as an architect or as a manager, with what you changed afterwards]
+<!-- [CK STORY: a mistake from your time as an architect or as a manager, with what you changed afterwards] -->
+
+## Questions for your next one-to-one
+
+Pick one or two. Then listen, and write down the answer.
+
+- "Which of the two paths do you see me on, and what makes you think so?"
+- "Can I try one part of the other role for a month?"
+- "Architect: which decision between teams has been open for too long?"
+- "Manager: who in the team needs more from me than they get?"
 
 ## You are ready for the next stage when...
 
@@ -161,6 +178,13 @@ Answer with a recent example for each line. If you have no example, it is not a 
 
 **Happy here?** Both roles can be the last stop you want. Stage 5 has less design work and less time with each person.
 
+## Use these with this stage
+
+- [Decision record](../templates/decision-record.md): the main tool of an architect.
+- [Hiring scorecard](../templates/hiring-scorecard.md): the main tool for your first hire.
+- [Build vs buy](../topics/build-vs-buy.md): both roles get asked about it.
+- [Money for tech people](../topics/money-for-tech-people.md): you will soon need the words.
+
 ## Resources
 
 - [The Engineer/Manager Pendulum](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/) by Charity Majors. Makes the case for moving between both paths during your career. Contains strong language.
@@ -168,3 +192,5 @@ Answer with a recent example for each line. If you have no example, it is not a 
 - [Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html) by Andrew Harmel-Law. Shows how teams can make their own architecture decisions after asking for advice.
 - [The C4 model](https://c4model.com/) by Simon Brown. Gives you a simple way to draw a system at different levels of detail.
 - [Questions for our first 1:1](https://larahogan.me/blog/first-one-on-one-questions/) by Lara Hogan. Gives you a ready list for your first meeting with each person you manage.
+
+More books and links for every stage are in [RESOURCES.md](../RESOURCES.md).

@@ -78,3 +78,9 @@ A date, or something that happens. For example: "When we pass 1,000 orders a day
 > **Look again:** When jobs wait longer than one minute on a normal day.
 
 This example is made up to show the format.
+
+## Learn more
+
+- [Documenting Architecture Decisions](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions) by Michael Nygard. The article that made decision records popular.
+- [MADR](https://github.com/adr/madr). A more detailed Markdown format, if this one is too short for you.
+- [Architecture decision record examples](https://github.com/architecture-decision-record/architecture-decision-record). Many templates and examples to compare.

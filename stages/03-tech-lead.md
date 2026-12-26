@@ -2,6 +2,14 @@
 
 [← Stage 2: Senior Developer](02-senior-developer.md) | [All stages](../README.md#find-your-stage) | [Stage 4: Architect or Engineering Manager →](04-architect-or-engineering-manager.md)
 
+## In a hurry?
+
+| | |
+|---|---|
+| **Your focus** | Get the whole team moving |
+| **Do this week** | Ask each teammate one question: "What are you waiting for?" Remove one of those waits today (30 minutes) |
+| **Watch out for** | Taking the hardest tasks yourself |
+
 ## What the job really is
 
 You answer for what the team ships, including the code you did not write.
@@ -22,7 +30,7 @@ In some companies the tech lead also manages people: leave, salaries, performanc
 
 The hardest part is that you may feel less useful. You will finish some days with no code written. If three people got unstuck because of you, that was a working day.
 
-[CK STORY: a day or week early in your time as a lead when you wrote almost no code, and how you saw later that it was useful]
+<!-- [CK STORY: a day or week early in your time as a lead when you wrote almost no code, and how you saw later that it was useful] -->
 
 ## Skills to learn
 
@@ -87,7 +95,16 @@ You can do all three before you have the title. Tell your manager first.
 - **Avoiding a hard talk.** A small problem with one person becomes a problem for the whole team. Talk to them this week, in private.
 - **Changing everything in the first month.** You do not yet know why things are the way they are. Listen first, then change one thing.
 
-[CK STORY: one of these mistakes that you made yourself, what it cost and what you do now]
+<!-- [CK STORY: one of these mistakes that you made yourself, what it cost and what you do now] -->
+
+## Questions for your next one-to-one
+
+Pick one or two. Then listen, and write down the answer.
+
+- "What do you expect from me that I am not doing yet?"
+- "Which decisions can I make alone, and which do you want to hear about first?"
+- "If we could finish only one thing this month, which one would you pick?"
+- "What are other teams saying about working with us?"
 
 ## You are ready for the next stage when...
 
@@ -107,6 +124,13 @@ Answer with a recent example for each line. If you have no example, it is not a 
 
 **Happy here?** You can stay. A good tech lead is valuable for a whole career.
 
+## Use these with this stage
+
+- [Incident review](../templates/incident-review.md): lead the next one.
+- [Talking to the CEO](../topics/talking-to-the-ceo.md): the same order works for any stakeholder.
+- [Hiring](../topics/hiring.md): read it before you join your first interview.
+- [Using AI in your team](../topics/using-ai-in-your-team.md): agree on half a page of rules.
+
 ## Resources
 
 - [The Definition of a Tech Lead](https://www.patkua.com/blog/the-definition-of-a-tech-lead/) by Pat Kua. Helps you agree with your boss on what your role covers.
@@ -114,3 +138,5 @@ Answer with a recent example for each line. If you have no example, it is not a 
 - [Being Glue](https://www.noidea.dog/glue) by Tanya Reilly. Shows how to share out the unseen work that keeps a team running, so it does not hurt one person's career.
 - [Maker's Schedule, Manager's Schedule](https://www.paulgraham.com/makersschedule.html) by Paul Graham. Explains why one meeting can ruin a developer's afternoon, which helps you plan your team's week.
 - [Architectural Decision Records](https://adr.github.io/). Explains what a decision record is and why teams keep them.
+
+More books and links for every stage are in [RESOURCES.md](../RESOURCES.md).
