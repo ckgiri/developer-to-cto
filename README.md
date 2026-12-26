@@ -2,22 +2,26 @@
 
 **A free, step-by-step path from developer to CTO. Find your stage, then do the next step.**
 
+Nobody explains these jobs to you before you have them. One day you write code, and the next day you are responsible for people who do. This repo describes each step on the way: what the work is really like, what to learn, what usually goes wrong, and what you can try this week in the job you already have.
+
 ## Find your stage
 
-Ignore your job title. Look at what fills most of your week.
+Forget your job title for a moment and think about last week. What took up most of it?
 
 | Most of your week is... | Your stage | Your next step |
 |---|---|---|
-| Finishing tasks that someone else defined | [1. Developer](stages/01-developer.md) | Own one feature from first request to release |
+| Finishing tasks that someone else defined | [1. Developer](stages/01-developer.md) | Take one feature from the first request to the release |
 | Solving unclear problems and reviewing other people's code | [2. Senior Developer](stages/02-senior-developer.md) | Lead one small project with two other people |
 | Answering for what a whole team ships | [3. Tech Lead](stages/03-tech-lead.md) | Hand over one task that only you can do today |
-| Designing systems across teams, or managing people | [4. Architect or Engineering Manager](stages/04-architect-or-engineering-manager.md) | Compare both paths and pick one to try |
+| Designing systems across teams, or managing people | [4. Architect or Engineering Manager](stages/04-architect-or-engineering-manager.md) | Compare both paths and try one of them |
 | Managing leads, hiring and a budget | [5. Head of Engineering](stages/05-head-of-engineering.md) | Write a [one-page tech strategy](templates/one-page-tech-strategy.md) |
 | Deciding how technology helps the business | [6. CTO](stages/06-cto.md) | Agree on three priorities with your CEO |
 
-Between two stages? Start with the lower one. Its checklist will show you what is missing.
+If you are somewhere between two of them, start with the lower one. You will read it quickly, and the checklist at the end shows you if anything is missing.
 
 ## Or start with your problem
+
+Maybe you did not come here to plan a career. Something went wrong today, and you need help with that.
 
 | Your problem today | Go to |
 |---|---|
@@ -44,9 +48,9 @@ flowchart TD
     F --> G["6. CTO<br/>You connect technology and business"]
 ```
 
-Architect and Engineering Manager are two paths at the same level, and you can switch between them.
+Architect and Engineering Manager are at the same level, and you can move from one to the other. Many people do.
 
-Real careers are messier than this. In a small company, one person may do stages 3 to 6 in the same week. In a large one, there may be more steps between them.
+Real careers are not as tidy as this picture. In a small company, one person may do stages 3 to 6 in a single week. In a large one there are more steps in between, with names that nobody outside understands.
 
 ## Before you start
 
@@ -60,39 +64,39 @@ You can also go back. Plenty of managers return to building, and some go back an
 
 ## How to use this repo
 
-1. Find your stage in the table above and read that one file.
-2. Fill in the [self-assessment](templates/self-assessment.md). Ask your manager or a colleague to fill it in about you too.
-3. Pick **one** of the three projects in your stage file. You can do each one in your current job.
-4. Put it in a [90-day growth plan](templates/90-day-growth-plan.md) and show the plan to your manager.
-5. After 90 days, go through the "You are ready for the next stage when..." checklist. Move on, or pick the next project.
+Please do not read it from beginning to end. Open the file for your stage, and leave the others alone for now.
 
-You do not need to read everything. One stage file and one project is enough to begin.
+When you have read it, fill in the [self-assessment](templates/self-assessment.md), and ask your manager or a colleague to fill it in about you as well. Where the two of you disagree, there is usually something to learn.
+
+Then choose one of the three projects in your stage file. One, not three. They are all things that you can do in the job you have now, without asking for a new title first. Write it into a [90-day growth plan](templates/90-day-growth-plan.md) and show the plan to your manager, because you will need their help to get the right kind of work.
+
+After the 90 days, go back to the checklist at the end of your stage. Perhaps you are ready to move on. Perhaps you pick the second project and stay for another round, and there is nothing wrong with that.
 
 ## Templates
 
-Copy these and change them to fit your team. Each one has a filled-in example.
+These are meant to be copied and changed until they fit your team. Each one comes with an example that is already filled in, because an empty form is hard to learn from.
 
-| Template | Use it when |
+| Template | Open it when |
 |---|---|
-| [Self-assessment](templates/self-assessment.md) | You want to know which skills to work on first |
-| [90-day growth plan](templates/90-day-growth-plan.md) | You have picked a skill and need dates and actions |
+| [Self-assessment](templates/self-assessment.md) | You want to know what to work on first |
+| [90-day growth plan](templates/90-day-growth-plan.md) | You know what you want to learn, and need dates and real work for it |
 | [One-page tech strategy](templates/one-page-tech-strategy.md) | People keep asking what the tech team will do next, and why |
-| [Decision record](templates/decision-record.md) | You are making a choice that will be hard to undo |
-| [Hiring scorecard](templates/hiring-scorecard.md) | You are about to interview someone |
-| [Incident review](templates/incident-review.md) | Something broke and you want to stop it happening again |
+| [Decision record](templates/decision-record.md) | You are about to choose something that will be hard to undo |
+| [Hiring scorecard](templates/hiring-scorecard.md) | You will interview someone soon |
+| [Incident review](templates/incident-review.md) | Something broke, and you do not want to see it again |
 
 ## Topics
 
-Short guides to problems that come up at several stages.
+Some problems do not care which stage you are in. These pages take one of them at a time.
 
 | Topic | Read it when |
 |---|---|
 | [Money for tech people](topics/money-for-tech-people.md) | Someone says "margin" or "cash flow" and you go quiet |
 | [Talking to the CEO](topics/talking-to-the-ceo.md) | You need a yes from someone who does not write code |
-| [Hiring](topics/hiring.md) | Your team needs one more person |
+| [Hiring](topics/hiring.md) | Your team needs one more person, or thinks so |
 | [Tech debt](topics/tech-debt.md) | Old code slows you down and nobody will give you time to fix it |
-| [Build vs buy](topics/build-vs-buy.md) | You could write it yourself or pay for it |
-| [Using AI in your team](topics/using-ai-in-your-team.md) | Your team uses AI tools and has no shared rules |
+| [Build vs buy](topics/build-vs-buy.md) | You could write it yourself, or pay for it |
+| [Using AI in your team](topics/using-ai-in-your-team.md) | Your team uses AI tools, and everybody has their own rules |
 
 ## Good things to read
 
@@ -129,9 +133,9 @@ A short selection. The full list, with free and paid books for every stage, is i
 
 ## Contribute
 
-Found a broken link, unclear advice or a missing step? Open an issue or a pull request. Advice you have used at work is the most helpful kind. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; it is short.
+If you find a link that no longer works, or a sentence that you had to read twice, please open an issue or send a pull request. What helps most is advice that you have used at work yourself, together with what happened. That includes telling me that something on these pages did not work for you. Have a look at [CONTRIBUTING.md](CONTRIBUTING.md) before you start. It takes two minutes.
 
-If this repo helps you, give it a star so that you can find it again and others can find it too.
+And if you found something useful here, give the repo a star. You will find it again more easily, and so will other people.
 
 ## About the author
 
@@ -145,8 +149,8 @@ I have also written three books:
 - *Ship Ugly First*: [about the book](https://github.com/ckgiri/ship-ugly-first), [Kindle on Amazon India](https://www.amazon.in/dp/B0HSFGT7Y1)
 - *The Cost of Clever*: [about the book](https://github.com/ckgiri/the-cost-of-clever), [Kindle on Amazon India](https://www.amazon.in/dp/B0HTMFZWHN)
 
-You do not need the books to use this repo. More of my work is on [GitHub](https://github.com/ckgiri).
+You do not need any of them to use what is here. The rest of my work is on [GitHub](https://github.com/ckgiri).
 
 ## License
 
-[CC BY 4.0](LICENSE). You can copy, change and share this, also for paid work, if you give credit.
+Everything here is under [CC BY 4.0](LICENSE). Copy it, change it, use it in your company or in paid work. The only thing you have to do is say where it came from, link to the license, and mention it if you changed something.
