@@ -50,10 +50,13 @@ Real careers are messier than this. In a small company, one person may do stages
 
 ## Before you start
 
-- **You do not have to become a CTO.** The job has less code, more meetings and more decisions about money and people. If you love building, you can stop at any stage and still have a good career.
-- **Titles differ between companies.** A CTO of 5 people and a CTO of 500 people do different jobs. Compare the work.
-- **There is no fixed timeline.** This repo gives you checklists instead of years. Your speed depends on your company, your chances to lead and your life outside work.
-- **You can go back.** Moving from manager to developer is a choice many people make.
+You do not have to become a CTO. I say this first because many career guides treat it as the only way up. The job has much less code in it than people expect, and a lot more meetings, money and difficult conversations. If building things is what makes you happy, you can stop at any stage on this page and have a very good career there.
+
+Do not take the titles too seriously either. A CTO in a company of five writes code all day. A CTO in a company of five hundred may not have opened an editor this year. Compare what people do, and ignore what it says under their name.
+
+You will not find timelines here. Some people lead a team after three years because somebody left and they were the one who stepped in. Others wait ten years in a place where nothing ever opens up. That says little about how good they are. Each stage ends with a checklist, and you move on when you can tick most of it with real examples.
+
+You can also go back. Plenty of managers return to building, and some go back and forth for their whole career. Charity Majors wrote a well-known essay about this, [The Engineer/Manager Pendulum](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/).
 
 ## How to use this repo
 
@@ -91,9 +94,38 @@ Short guides to problems that come up at several stages.
 | [Build vs buy](topics/build-vs-buy.md) | You could write it yourself or pay for it |
 | [Using AI in your team](topics/using-ai-in-your-team.md) | Your team uses AI tools and has no shared rules |
 
-## Books and links
+## Good things to read
 
-[RESOURCES.md](RESOURCES.md) lists books, guides and communities by stage and by subject, with one line on why each one helps.
+A short selection. The full list, with free and paid books for every stage, is in [RESOURCES.md](RESOURCES.md).
+
+**Developer and Senior Developer**
+
+- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/): the command line, Git and debugging, taught properly.
+- [How to ask good questions](https://jvns.ca/blog/good-questions/) by Julia Evans: worth reading in your first week at any job.
+- [On Being a Senior Engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) by John Allspaw: what the word "senior" should mean.
+- [Choose Boring Technology](https://mcfunley.com/choose-boring-technology) by Dan McKinley: why each new tool costs more than it seems.
+
+**Tech Lead, Architect and Engineering Manager**
+
+- [The Definition of a Tech Lead](https://www.patkua.com/blog/the-definition-of-a-tech-lead/) by Pat Kua: helps you agree with your boss on what the job is.
+- [Being Glue](https://www.noidea.dog/glue) by Tanya Reilly: about the work that holds a team together and rarely gets rewarded.
+- [Google's code review guide](https://google.github.io/eng-practices/review/): short, and easy to adapt for your team.
+- [Staff archetypes](https://staffeng.com/guides/staff-archetypes/): four ways to be senior without managing people.
+- [Team Topologies: key concepts](https://teamtopologies.com/key-concepts): how to shape teams so that they do not wait for each other.
+
+**Head of Engineering and CTO**
+
+- [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) by Will Larson: how to write a strategy people will use.
+- [DORA metrics](https://dora.dev/guides/dora-metrics/): which delivery numbers to look at, and how they get misused.
+- [Your first 90 days as CTO or VP Engineering](https://lethain.com/first-ninety-days-cto-vpe/) by Will Larson: a list to work through when you start.
+- [The Startup CTO's Handbook](https://github.com/ZachGoldberg/Startup-CTO-Handbook) by Zach Goldberg: a whole book, free on GitHub.
+
+**Real stories from real companies**
+
+- [GitLab deletes its production database](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/) and finds that the backups are empty.
+- [Segment goes back from more than 140 services to one](https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices).
+- [Shopify keeps its monolith](https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity) and puts walls inside it.
+- [37signals leaves the cloud](https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0) after doing the sums again.
 
 ## Contribute
 

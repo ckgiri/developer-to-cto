@@ -3,11 +3,7 @@
 **Read this when:** you need a yes from someone who does not write code.
 **Most useful from:** [Stage 3](../stages/03-tech-lead.md) onwards. It works for any senior person, such as a client or a director.
 
-## The short version
-
-1. Say the result first, then the effect, then what you need.
-2. Bring two or three options, and say which one you would choose.
-3. Give bad news early, and say when you will call again.
+You have spent three weeks on a problem and you have ten minutes with the person who can approve the solution. What you say in the first two will decide most of it. This page is about those two minutes, and also about bad news, impossible requests, and the question "how long will it take?"
 
 ## What a CEO is usually thinking about
 
@@ -22,20 +18,17 @@ If you connect your topic to one of these, you will be heard. If you cannot conn
 
 ## Start with the end
 
-Developers like to explain how they got to the answer. A CEO needs the answer first, and then as much detail as they ask for.
+Developers tell a story in the order it happened. We looked at the queue, then we saw that the workers ran out of memory, because the library loads the whole file, and then we tried something else. It is a natural way to explain. For the listener it is stressful, because until the last sentence they cannot tell if this is a small thing or a disaster.
 
-**Hard to follow:**
-"So we looked at the queue, and the workers were running out of memory because the library loads the whole file, and then we tried..."
+Turn it round:
 
-**Easy to follow:**
-"Some customers got their invoices a day late. It is fixed. I need two days next week so that it does not happen again. Is that OK?"
+> Some customers got their invoices a day late. It is fixed. I would like two days next week to make sure that it does not happen again. Is that all right?
 
-Use this order:
+Now they know how serious it is, that it is over, and what you want. If they are interested in the queue, they will ask.
 
-1. What happened, or what you want
-2. What it means for customers, money or risk
-3. What you suggest
-4. What you need from them, and by when
+This is an old idea. Journalists call it the [inverted pyramid](https://www.nngroup.com/articles/inverted-pyramid/), and the military calls it [bottom line up front](https://en.wikipedia.org/wiki/BLUF_%28communication%29). You put the result first, then what it means, then what you need and by when. It works for emails, for chat messages, and for the first line of a document.
+
+Writing deserves a special word, because more and more of these decisions happen in writing. 37signals has published its [guide to internal communication](https://basecamp.com/guides/how-we-communicate), and you may not agree with all of it, but it will make you think about which of your meetings should have been a page.
 
 ## Translate before you speak
 
@@ -50,19 +43,25 @@ The numbers here are examples. Use your own, and only if you can show where they
 
 ## Bring options, and say which one you want
 
-A question with no options gives your work to the CEO. A single option feels like pressure. Bring two or three.
+Going in with an open question ("what should we do about the bank project?") gives your job to the CEO. Going in with one option feels like pressure, and people push back against pressure even when the option is good.
 
-> "We can launch on the 1st without reports, or on the 20th with everything. I suggest the 1st, because the client only needs reports at the end of the month. Do you agree?"
+Two or three is right. We can launch on the 1st without reports, or on the 20th with everything. Then say what you would do and why: I would take the 1st, because the client only needs the reports at the end of the month.
 
-Always include what you would do. "It depends on you" is not a recommendation.
+That last part takes some courage, since you can be wrong. It is also what they pay you for. If you leave it out, they have to guess what you think, and some will conclude that you do not know.
+
+Be ready for the case that they choose the other option. They may know something that you do not, about the client, or the bank account. Ask about it afterwards. You will make better suggestions next time.
 
 ## Give bad news well
 
-1. **Tell them soon.** Call if it is serious. They should not hear it from a customer.
-2. **Say it in the first sentence.** "We will miss the date for the bank project."
-3. **Separate what you know from what you think.** "We know the import fails. We think it is the new file format. I will know by 4 pm."
-4. **Say what happens next, and when you will call again.** Then call at that time, even if you have no news.
-5. **Take responsibility for your part.** Do not name a team member as the cause.
+Tell them soon. The worst version of this conversation is the one where a customer got there first. If it is serious, call and do not write.
+
+Say it in the first sentence. "We are going to miss the date for the bank project." You will want to warm up with some background, and while you do, the other person hears that something is wrong and stops listening until you get to it.
+
+Keep what you know apart from what you think. We know the import fails. We think it is the new file format. I will know by four o'clock. This is calming, even when the news is bad, since it shows that somebody is working through it in order. Then call at four o'clock. Call even if you have found nothing, because a missed update worries people more than an empty one.
+
+Speak about your own part, and leave names out of it. "Dev made a mistake" may be true, but the CEO now wonders why a single mistake could do this, and that question is addressed to you.
+
+If the news is really bad, look at how GitLab handled the loss of production data in 2017. The [public report](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/) says what was lost, how it happened and what will change, without hiding behind vague words. You can use the same structure for a one-page note to your boss.
 
 <!-- [CK STORY: a piece of bad news you had to give to a CEO, an owner or a client, how you said it and how they reacted] -->
 

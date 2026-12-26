@@ -5,11 +5,7 @@
 
 Laws on job ads, questions, tests and data differ by country. Check yours before you begin.
 
-## The short version
-
-1. Check first if you need to hire at all.
-2. Describe the work, and drop every requirement you would skip for a great candidate.
-3. Ask everyone the same questions, and score alone before you talk.
+A good hire will make your next two years easier, and a bad one will use up your evenings. Even so, most of us learn interviewing by copying the interviews we went through ourselves. This page describes a simple process that a team of five can run without an HR department.
 
 ## First: do you need to hire?
 
@@ -51,36 +47,41 @@ Try to give an answer within a few days of each step. Good people have other off
 
 ## Work samples that are fair
 
-- Use a problem close to your real work. Reviewing a small pull request with a few planted mistakes works well.
-- Never use the result in your product. That would be unpaid work.
-- Keep it short. People with children or a second job cannot spend a weekend on your test.
-- Say if AI tools are allowed. If your team uses them, allow them and ask the candidate to explain the result.
-- Talk about the sample together. The reasons behind a choice tell you more than the code.
+Of all the steps, this is the one to put your effort into. Talking about code and writing it are different abilities, and interviews mostly measure the first one. Thomas Ptacek describes in [The Hiring Post](https://sockpuppet.org/blog/2015/03/06/the-hiring-post/) how his company moved away from interviews and towards work samples, and found good people who would never have passed a normal interview. It is long and has strong opinions, and it may change how you hire.
+
+Take a problem that looks like your real work. One that works well for small teams is a pull request of about 100 lines with a few mistakes planted in it: one security problem, one missing case, one confusing name. Ask the candidate to review it as they would for a colleague. You will see what they notice, what they think is important, and how they talk to people about it. All of that takes an hour.
+
+Some rules keep it fair. Tell candidates how long it should take, and mean it, because somebody with small children cannot give you a weekend. Never use the result in your product, since that would be unpaid work. Say if AI tools are allowed. If your team uses them every day, it makes little sense to forbid them here, so allow them and then ask the person to explain the result. And give everyone the same task, or you cannot compare anything.
+
+Afterwards, talk it through together. Why did you do it like this? What would you do with another day? Someone who can explain the weak points of their own solution is often a better colleague than someone whose solution had none.
+
+If you look for ideas, [Hiring Without Whiteboards](https://github.com/poteto/hiring-without-whiteboards) lists companies that interview with practical tasks, with a short description of what each of them does.
 
 ## Questions that work
 
-Ask about things that really happened. Then ask "What did you do yourself?" and "What happened next?"
+Ask about things that happened. "How do you handle conflict?" gets you a little speech about communication. "Tell me about a decision in your team that you did not agree with" gets you a story, and you can ask about the story. What did you do yourself? What happened then? How do you see it today?
 
-- "Tell me about a bug that took you a long time to find."
-- "Tell me about a decision in your team that you did not agree with."
-- "Tell me about something you built that you would build differently now."
-- "When did you last help someone who was stuck? What did you do?"
+Three more that tend to lead somewhere:
 
-Avoid puzzles, trick questions and anything about family, health, religion or age.
+- Tell me about a bug that took you a very long time to find.
+- What have you built that you would build differently now?
+- When did you last help somebody who was stuck?
 
-Leave 10 to 15 minutes for their questions. Answer them truthfully. If your code is old and messy, say so. They will find out in the first week anyway.
+Then be quiet. The first answer is often the prepared one, and the interesting part comes after the pause.
 
-## Decide with notes, not with a feeling
+Stay away from puzzles. And stay away from family plans, health, religion, age and origin, even as small talk. It is unfair, and in many places it is against the law. In the US, the [EEOC](https://www.eeoc.gov/prohibited-employment-policiespractices) explains what employers may not do. Look up the rules for your own country.
 
-Use the [hiring scorecard](../templates/hiring-scorecard.md). Write what a good answer is before the first interview, and score before you talk to each other. The first opinion spoken in a room changes all the others.
+Leave a quarter of an hour for their questions, and answer truthfully. If the code is old and the tests are thin, say so, and say what you are doing about it. They will find out in the first week. Some of the best people will be attracted by a mess, provided they were told about it.
 
-Watch out for these:
+## Decide with notes
 
-- **"They are like us."** You may be choosing someone to have lunch with. Ask which skill you are scoring.
-- **"We need someone now."** A wrong hire costs more months than an empty seat.
-- **"They worked at a famous company."** Ask what they did there.
+Imagine three interviewers in a room. The most senior one says, "I really liked her." From this moment the other two are no longer giving their own opinion. They are agreeing or disagreeing with the boss.
 
-Always tell people no, and do it politely. A short message is much better than silence.
+This is why everyone should write their scores and notes before anybody speaks. Use the [hiring scorecard](../templates/hiring-scorecard.md), and agree on what a good answer sounds like before the first interview takes place. It feels bureaucratic with only two interviewers. Do it anyway, because the person you will want to hire on a feeling is quite often the person who reminds you of yourself.
+
+Listen for a few sentences in that discussion. "He would fit in well here" usually means that he is like us. "We really need someone by March" has nothing to do with the candidate at all. "She worked at Google" is a reason to ask what she did there.
+
+And write to the people you turn down. Two polite sentences are enough. They gave you hours of their time, and they talk to other developers.
 
 <!-- [CK STORY: a hire that surprised you, good or bad, and the question or step you added to your process because of it] -->
 

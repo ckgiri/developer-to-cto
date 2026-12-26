@@ -3,17 +3,15 @@
 **Read this when:** old code slows you down and nobody will give you time to fix it.
 **Most useful from:** [Stage 2](../stages/02-senior-developer.md) onwards.
 
-## The short version
-
-1. Debt is only worth fixing if it costs you something. Find out what, and how often.
-2. Fix the code that hurts and changes often. Leave the ugly code nobody touches.
-3. Ask for time with a cost and a gain, never with "the code is bad".
+Every team has a part of the code that people avoid. Someone says "tech debt" in the planning meeting, the product manager sighs, and nothing happens. That is mostly because the word means everything and nothing. This page is about making it concrete enough that you either fix it or stop complaining about it.
 
 ## What it is
 
-Tech debt is the extra work you do today because of a shortcut or an old choice in the code. The extra time on each change is the interest. Cleaning it up is paying back the loan.
+Suppose a feature should take four days, and it takes six because the code around it is a mess. Those two extra days are the interest. Cleaning up the mess would be paying back the loan. The example comes from Martin Fowler's page on [technical debt](https://martinfowler.com/bliki/TechnicalDebt.html), and it is a good one to use on people outside engineering, since everybody understands a loan.
 
-Some debt is a good deal. If a quick version helps you find out whether customers want the feature, take the shortcut and write it down. The trouble starts when nobody remembers it, or when you never pay it back.
+A loan can be a sensible thing. If a rough version tells you in two weeks that nobody wants the feature, you have saved yourself from building the good version. Take the shortcut, and write down that you took it. Fowler's [quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) separates the debt you chose with open eyes from the debt you got because nobody knew better. You will have both.
+
+There is an argument that comes up in every company: we have no time for quality now, we need features. Fowler answers it in [Is High Quality Software Worth the Cost?](https://martinfowler.com/articles/is-quality-worth-cost.html). His point is that messy code starts to slow you down within weeks and not years, so the trade that people think they are making is hardly ever on offer.
 
 ## What it is not
 
@@ -67,15 +65,21 @@ If the answer is no, ask: "What would have to be true for this to be a yes?" Wri
 
 ## Think hard before a rewrite
 
-A full rewrite looks attractive because you can see the old problems and cannot see the new ones yet. The old code also holds years of small fixes for cases nobody wrote down.
+You open the old code, you see how bad it is, and you think: we could build this again in three months, and do it right this time.
 
-Before you start one, try this:
+You can see the faults of the old version because you live with them. The faults of the new one are still invisible. And the old code knows things. That odd `if` on line 340 is there because one supplier sends dates backwards. Nobody wrote it down, and you will discover it again, in production.
 
-1. Put tests around the part that hurts most.
-2. Build the new version of that part only.
-3. Send some of the traffic to it, compare, then switch.
-4. Delete the old part. The work is not finished until you do.
-5. Decide again if you still need to replace the next one.
+Joel Spolsky wrote the classic warning in 2000, when Netscape had thrown away its browser code and started from zero. He called it [the single worst strategic mistake](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) a software company can make. That may be a little strong. Some rewrites do work, mostly small ones. But the pattern he describes is common: the new version takes longer than planned, the old one still needs fixes, and for a year customers see nothing new.
+
+Replacing it in pieces is slower to start and much safer:
+
+1. Put tests around the part that hurts most, including its strange behaviour.
+2. Build a new version of that part only.
+3. Send a little of the real traffic to it, compare the results, then move the rest.
+4. Delete the old part. This step gets skipped all the time, and then you have two systems to maintain. Will Larson makes the same point about [migrations](https://lethain.com/migrations/): most of the value comes from finishing them.
+5. Ask again if the next part still needs replacing. Quite often it does not, because the worst is over.
+
+The same care applies when someone suggests splitting the system into services to escape from the debt. Read how [Segment went to more than 140 services and back](https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices) first.
 
 <!-- [CK STORY: a shortcut that paid off, or a rewrite you would not do again. This could connect to Ship Ugly First or The Cost of Clever] -->
 

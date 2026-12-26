@@ -2,13 +2,7 @@
 
 [← Stage 4: Architect or Engineering Manager](04-architect-or-engineering-manager.md) | [All stages](../README.md#find-your-stage) | [Stage 6: CTO →](06-cto.md)
 
-## In a hurry?
-
-| | |
-|---|---|
-| **Your focus** | Build a department that works without you |
-| **Do this week** | Write down the last five decisions people brought to you. Mark the ones a lead could have made, and tell them so (30 minutes) |
-| **Watch out for** | Going around your leads to fix things yourself |
+> Only have half an hour this week? Write down the last five decisions that people brought to you. Mark the ones a lead could have made without you. Then tell those leads that next time, they should.
 
 ## What the job really is
 
@@ -37,25 +31,35 @@ The hardest part is distance. You see less with your own eyes, and people are mo
 
 ### Tech
 
-- **A tech strategy people can use.** Fit it on one page: where you are, the two or three things you will improve this year and what you will not do. Use the [one-page tech strategy](../templates/one-page-tech-strategy.md).
-- **A few delivery numbers.** Start with how often you release, how long a change takes to go live, how often a release causes a problem and how long recovery takes. Compare a team with its own past, and never with another team.
-- **A small set of shared standards.** Agree on how to handle logins, secrets, backups, releases and alerts. Leave the rest to the teams.
-- **Incidents as a system.** Decide who is on call, who leads, who tells customers and how you learn afterwards. Use the [incident review](../templates/incident-review.md).
+You need a strategy that people can use, and it should fit on a page. Most of the effort goes into leaving things out. If the document says that you will improve quality, speed, security and the user experience, nobody can use it to turn anything down. Will Larson's advice in [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) is to look at five design documents your teams have already written, and pull out what they have in common. That gives you a strategy people recognise. The [template](../templates/one-page-tech-strategy.md) here has a filled-in example.
+
+Track a few delivery numbers, and be careful with them. How often do you release, how long does a change take to go live, how often does a release cause trouble, and how long until it is fixed? [DORA](https://dora.dev/guides/dora-metrics/) explains these well, along with the ways people misuse them. Look at each team over time. As soon as you put two teams side by side on a slide, they will start to look after the number, and this has a name as well: [Goodhart's law](https://en.wikipedia.org/wiki/Goodhart%27s_law).
+
+Agree on a small set of things that every team does the same way. Logins, secrets, backups, releases and alerts are good candidates, because a mistake there hurts everyone. For the rest, let teams differ. You will be tempted to standardise more, since it looks tidy from where you sit.
+
+Incidents need a system too. Who is on call, who leads, who writes to the customers, and what happens in the week after? If the same person is woken up every time, you have a problem that will soon become a resignation. Google's chapter on [being on call](https://sre.google/sre-book/being-on-call/) is worth reading for how seriously it takes the load on people.
 
 ### People
 
-- **Managing managers.** In your one-to-ones, ask: "Who in your team are you worried about?" and "Which decision are you putting off?" Help them think it through. Do not go around them.
-- **Listening one level down.** Talk to each person who reports to your leads a few times a year. Ask what slows them down. Tell the lead about themes, and never quote names.
-- **Team design.** Give each team one clear area to own. If every feature needs three teams, change the areas before you add more meetings.
-- **A simple career ladder.** Write half a page per level with examples of the work. Use it for hiring, pay and promotion, so that two people doing the same work are treated the same.
-- **Letting someone go with respect.** It should never be a surprise. Get HR and legal advice first, be brief and clear, and tell the team what you are allowed to share.
+Your leads are now your main work. In your meetings with them, ask who in their team they are worried about, and which decision they are putting off. Help them think. Try hard not to solve it for them, even when you can see the answer, because next month there will be another one and you will not be there.
+
+You also need to hear from the people one level down, or you will only ever get the edited version. Talk to each of them a few times a year. Ask what slows them down. Take themes back to the lead and never names, since a single slip here will end the honesty for a long time. DORA's research on [team culture](https://dora.dev/capabilities/generative-organizational-culture/) builds on the work of Ron Westrum, who studied how information moves inside organisations, and what happens to the people who bring bad news. Ask yourself what happens to them in yours.
+
+How you cut up the teams will shape what they build. Melvin Conway noticed this in the 1960s, and Martin Fowler's page on [Conway's law](https://martinfowler.com/bliki/ConwaysLaw.html) explains why you are unlikely to beat it. If every feature needs three teams, more meetings will not help. Change what the teams own. [Team Topologies](https://teamtopologies.com/key-concepts) gives you useful words for that discussion.
+
+Write a simple career ladder before you need it. Half a page per level with examples from your own company will do. Without one, pay and promotion follow whoever asks most confidently, and it takes years to repair. [Engineering Ladders](https://www.engineeringladders.com/) is a good model to borrow from.
+
+At some point you will have to let someone go. Get advice from HR and a lawyer first. If the person is surprised, something went wrong in the months before. Be short, be clear, do not argue about the past, and give them their dignity on the way out. The people who stay are watching, and they will remember how you did it.
 
 ### Business
 
-- **Build a budget.** List people, cloud, tools, outside help and training for each month. Mark what is fixed and what you can stop. Read [money for tech people](../topics/money-for-tech-people.md).
-- **Explain where the time goes.** Show the split between new features, keeping things running and paying back tech debt. Take it from your real task list.
-- **Commit as a department.** Before you promise a date to sales, check it with the leads. Give one answer, and tell everyone the same thing if it changes.
-- **Handle vendors.** Know when each contract ends, how much notice you must give and what it takes to leave. Put the dates in your calendar.
+You will own a budget. The first one is intimidating, and then you discover that it is mostly a list: people, cloud, tools, outside help and training, month by month. Mark what is fixed and what you could stop. Somebody will ask what happens if you get a tenth less, so work it out before they do. The page on [money](../topics/money-for-tech-people.md) covers the vocabulary.
+
+Be ready to show where the time goes. Other departments see the features, and nothing else. If a third of the work is keeping things running, they should hear that from you, with real figures from your own task list.
+
+When you promise something, the whole department has promised it. Check with the leads first. Give one answer to everybody, and when it changes, tell everybody on the same day. Few things cost you more trust than sales and support hearing different dates.
+
+Keep a list of your vendors with the end date and the notice period of each contract. It is dull, and it will save you from paying another year for a tool that nobody opens.
 
 ## Three projects to do at your current job
 
@@ -90,18 +94,33 @@ You can do these as a manager or an architect if your boss agrees to share the n
 
 ## Common mistakes
 
-- **Going around your leads.** You give a developer a task directly, and their lead looks weak. Take it to the lead, even if that is slower.
-- **Hiring to fix a planning problem.** New people need months to learn and take time from the others. First cut the number of projects running at the same time.
-- **Reorganising too often.** Each change costs weeks of confusion. Write down the problem you want to solve, and check if a smaller change would solve it.
-- **Turning a number into a target for people.** Count lines or tickets, and you will get more lines and tickets. Use numbers to start a conversation.
-- **Promoting the best developer to manager by habit.** You may lose a great developer and gain an unhappy manager. Offer a trial with a clear way back.
-- **Hiding problems from the CEO.** They will find out from a customer. Follow the steps in [give bad news well](../topics/talking-to-the-ceo.md#give-bad-news-well).
+**You go around your leads.** Something is urgent, you know exactly who could fix it, so you write to that developer directly. It works. The lead finds out in the afternoon, and has just learned what their role is worth. Go to the lead, even if it costs you an hour.
+
+**You hire your way out of a planning problem.** New people need months, and they need them from the colleagues who are already busy. Fred Brooks wrote in 1975 that adding people to a late software project makes it later, and [Brooks's law](https://en.wikipedia.org/wiki/Brooks%27s_law) is still quoted because it keeps happening. Count how many projects are running at the same time. Stop two.
+
+**You reorganise again.** The new structure solves a real problem and creates three that you will discover by spring. Before you do it, write down the one problem you want to fix, and ask if a smaller change would do. Larson's piece on [durably excellent teams](https://lethain.com/durably-excellent-teams/) argues for patience with teams that are on the right path.
+
+**You turn a number into a target for people.** Count tickets, and you will get more tickets.
+
+**You promote your best developer into management because it is the only reward you have.** Now you have one unhappy manager and no best developer. Offer a trial period with an agreed way back, and create a senior role that involves no staff.
+
+**You keep problems from the CEO.** You want to fix it first. Then a customer mentions it at dinner. Use the steps in [give bad news well](../topics/talking-to-the-ceo.md#give-bad-news-well).
 
 <!-- [CK STORY: a hiring, promotion or team change that went wrong, and the check you use now] -->
 
-## Questions for your next one-to-one
+## A situation to think about
 
-Pick one or two. Then listen, and write down the answer.
+*This case is made up. There is no single right answer.*
+
+You have three teams. One of them, let us call it billing, has missed three dates in a row. The lead, Tomas, is respected and works long hours. The CEO asks you if Tomas is the right person.
+
+Before you answer, find out what billing was asked to do in that time. In our case, there were eleven requests from four departments, and Tomas said yes to all of them, because nobody ever told him that he may say no. His people are tired. Two of them have started to answer recruiters.
+
+You could replace Tomas. The new lead would get the same eleven requests. You could give him two more developers, and he would spend the next months training them. The slower answer is to sit down with him, choose three of the eleven, and go to the four departments yourself to explain the other eight. After that you will find out quite quickly if Tomas is the right person, since you will have taken away the reason he could not show it.
+
+Then ask yourself why you did not see the eleven requests before the CEO asked.
+
+## Questions for your next one-to-one
 
 - "Which promise from engineering do you trust least right now?"
 - "If the budget were cut by a tenth, what would you protect first?"

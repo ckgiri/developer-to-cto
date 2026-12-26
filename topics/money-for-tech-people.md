@@ -7,11 +7,7 @@ You do not need to become an accountant. You need to follow the conversation, as
 
 All numbers on this page are made up to keep the sums easy.
 
-## The short version
-
-1. Profit and cash are different. A company can make a profit and still run out of money.
-2. Find out what one day of your team costs. Use it to explain every request.
-3. A good business case fits in half a page: problem, cost, gain, payback time, risk.
+Most developers can work for years without anyone explaining how their company makes money. Then they become a lead, sit in a budget meeting, and nod. This page is for that meeting. It gives you the words, one calculation that you will use all the time, and a way to ask for money that people can say yes to.
 
 ## The words you will hear
 
@@ -32,9 +28,21 @@ Whether software work counts as capex or opex depends on accounting rules in you
 
 ## Profit is not cash
 
-You finish a project in January and send an invoice for 50,000. The customer pays in April. On paper, January looks great. Your salaries for January, February and March still have to be paid from the bank account.
+This is the idea that surprises developers most, so take a minute for it.
 
-This is why a company with full order books may still tell you to wait with a purchase. Ask: "Is this a problem of profit or of cash?" If it is cash, paying monthly instead of yearly may solve it.
+You finish a project in January and send an invoice for 50,000. The customer has 60 days to pay, and pays late, in April. On paper January was a wonderful month. But the salaries for January, February and March had to leave the bank account while the invoice was still sitting in someone's inbox. A growing company can get into trouble exactly because it is growing: more projects, more salaries now, more money later.
+
+So when you hear "we cannot buy that at the moment" from a company that is clearly busy, ask if the problem is profit or cash. If it is cash, there may be an easy way out, such as paying monthly instead of a year in advance.
+
+Paul Graham turned this into a question for startups: if expenses stay the same and income keeps growing as it has, does the company reach profit before the money runs out? He calls the two answers [default alive and default dead](https://www.paulgraham.com/aord.html), and he says that many founders cannot tell you which one they are. If you work in a startup, find out.
+
+## The three reports
+
+You will meet three documents. The **income statement**, also called profit and loss, tells you what was earned and spent over a period. The **balance sheet** shows what the company owns and owes on one particular day. The **cash flow statement** follows the money that really moved.
+
+Read them in that order the first time, and do not try to understand every line. Look for the biggest cost. In a software company it is usually people, and you may be surprised by what comes second. Then compare this year with last year and ask about anything that moved a lot. The Corporate Finance Institute has a clear overview of [how the three connect](https://corporatefinanceinstitute.com/resources/accounting/three-financial-statements/).
+
+If your company sells subscriptions, there is a second set of numbers: how much it costs to win a customer, how much that customer brings in, and how many leave. David Skok's [SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/) is long, and it is still the article people send each other.
 
 ## What a team really costs
 
@@ -48,17 +56,15 @@ Now a feature that takes three people 20 days costs 18,000. That is before the c
 
 ## How to make a business case
 
-Use this when you want money or time. Fit it in half a page.
+Say your support team spends about ten hours a week correcting orders by hand, and you know how to stop that. Here is the whole case. The numbers are made up.
 
-1. **The problem in money, time or risk.** "Support spends 10 hours a week fixing orders by hand."
-2. **What you want to do and what it costs.** "Two people for 10 days: 6,000."
-3. **What it brings.** "10 hours at 30 an hour is 300 a week, or about 15,000 a year."
-4. **When it pays for itself.** "After about 20 weeks."
-5. **What could go wrong.** "If orders drop by half, it takes about 40 weeks."
+> Support spends about 10 hours a week correcting orders by hand. Two of us can fix the cause in 10 days, which costs about 6,000. At 30 an hour, the corrections cost 300 a week, or around 15,000 a year. So it pays for itself after about 20 weeks. If the number of orders fell by half, it would take about 40.
 
-Use careful numbers and say where they come from. One number that turns out to be false will cost you trust in the next five cases.
+That is five sentences. It has the problem, the price, the gain, the time until it pays off and what happens if you are wrong. It took one conversation with support to get the ten hours, and that conversation is the part most people skip. If you guess, somebody in the room will know the real number.
 
-Be honest about saved time. Ten saved hours are only worth money if people do something useful with them.
+Be careful with saved time. Ten hours saved is only worth money if those hours turn into something: fewer late evenings, faster answers to customers, a position that does not need to be filled. Ask the head of support what they would do with the time, and put the answer in your case.
+
+Use the low end of your estimates. If you promise 15,000 and deliver 20,000, your next request will be easy. The other way round, it will not.
 
 ## If you sell projects or hours
 

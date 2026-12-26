@@ -2,13 +2,7 @@
 
 [All stages](../README.md#find-your-stage) | [Stage 2: Senior Developer →](02-senior-developer.md)
 
-## In a hurry?
-
-| | |
-|---|---|
-| **Your focus** | Finish small things completely |
-| **Do this week** | Pick one screen you use every day. Find the code and the database table behind it. Note what you did not understand (30 minutes) |
-| **Watch out for** | Being stuck for a day and telling nobody |
+> Only have half an hour this week? Pick a screen you use every day and find the code and the database table behind it. Write down what you did not understand, and ask someone about it tomorrow.
 
 ## What the job really is
 
@@ -36,25 +30,41 @@ The hardest part is feeling slow. Everyone is slow in a codebase they do not kno
 
 ### Tech
 
-- **One language and one framework, properly.** Stay with the ones your team uses. Learn how errors, memory and requests work in them before you start another.
-- **Debugging in steps.** Repeat the bug, read the whole error message, guess one cause, test that guess. Change one thing at a time.
-- **SQL and your database.** Learn joins, indexes and how to see the plan of a slow query. This knowledge will still be useful if you change language.
-- **Git beyond commit and push.** Learn to make small commits, write a message that says why, fix a merge conflict and undo a mistake.
-- **Tests for the case that breaks.** Test the normal case, then an empty value, a wrong value and a repeated click.
-- **Basic security.** Never put passwords in code. Never build SQL by joining strings with user input. Check on the server that this user may see this record.
+Stay with one language and one framework until you know them well, and let your team's choice decide which ones. Knowing a framework well means you can say what happens between a request arriving and a response leaving, and where errors go when nobody catches them. That takes longer than the tutorial suggests. It is also the knowledge that carries over when you change jobs, because the next framework has to solve the same problems.
+
+Learn to debug on purpose. Many beginners change things until the error goes away, and then cannot say what fixed it. Try it slowly a few times: make the bug happen again, read the whole error message, write down one possible cause, then find a way to prove yourself wrong. Julia Evans has a short [debugging manifesto](https://jvns.ca/blog/2022/12/08/a-debugging-manifesto/) worth printing. Her first point is to inspect the bug before you try to squash it.
+
+SQL deserves more of your time than most courses give it. You will meet a slow page sooner or later, and quite often the cause is a missing index or a query that runs once per row. Learn to read a query plan. [Use The Index, Luke](https://use-the-index-luke.com/) is free and written for developers, and the first chapters are enough to start.
+
+With Git, get to the point where you are no longer afraid of it. Practise on a throwaway repo: make a conflict, solve it, lose a commit, find it again with `git reflog`. [Learn Git Branching](https://learngitbranching.js.org/) shows you what each command does to the tree, and [Oh Shit, Git!?!](https://ohshitgit.com/) is there for the bad days. Commit messages matter too. "Fix bug" tells the person reading it in two years nothing, and that person may be you.
+
+For tests, start with the case that would embarrass you. What happens with an empty cart, a name with an apostrophe, a second click while the first request is still running? The normal case is usually fine, because you tried it by hand while you were building.
+
+Some security habits have to start now, since they are hard to add later. Keep passwords and keys out of the code. Never build SQL by gluing user input into a string. And check on the server that this user is allowed to see this record, because hiding a button protects nothing. The [OWASP Cheat Sheets](https://cheatsheetseries.owasp.org/) cover each of these in a few pages.
 
 ### People
 
-- **Ask for help with context.** Say what you want to do, what you tried, what happened and what you think is wrong. If you have been stuck for about an hour with no new idea, ask.
-- **Take review comments well.** The comment is about the code. If you do not understand it, ask "Can you show me what you would do here?"
-- **Say where you are without being asked.** "The form works. The email part is left. I expect to finish tomorrow." Two lines are enough.
-- **Repeat the task back.** Before you start, say: "So when the user cancels, we keep the order and send no email. Correct?"
+Asking for help is a skill, and most people are never taught it. Compare these two messages:
+
+> Hi, the import is not working, can you help?
+
+> The supplier import stops at row 412 with "invalid date". The row has 31/02/2024 in it. I could skip bad rows or stop the whole file. I think purchasing would prefer to skip and get a list. Do you agree?
+
+The second one can be answered in a minute from a phone. It also shows that you did your part. Watch out for a common trap: you ask how to do the thing you have already decided on, when the real question is one step earlier. People call this the [XY problem](https://xyproblem.info/).
+
+How long should you try alone? About an hour without a new idea is a fair rule. Less, if someone is waiting for you.
+
+Review comments will sting at first, particularly on code you were proud of. Give it ten minutes before you answer. If you do not understand a comment, say so and ask for an example. If you disagree, explain why once and then let the reviewer decide, unless it would break something.
+
+Last, tell people where you are before they have to ask. A lead who has to chase you for news starts to worry about you, even when the work is going well.
 
 ### Business
 
-- **Know what your company sells and who pays.** If you cannot explain it to a friend in two sentences, ask someone in sales.
-- **Know who uses your feature.** Ask: "Who will use this, and what do they do today without it?"
-- **Notice the cost of a bug.** A wrong colour is annoying. A wrong invoice costs money and trust. Fix the second one first.
+Can you explain to a friend what your company sells, and who pays for it? If you get stuck, ask someone in sales or support to tell you about the last customer they spoke to. Twenty minutes of that will change how you read your tickets.
+
+Then look at your own feature the same way. Somebody will use it at a desk or on a phone, probably in a hurry. What do they do today without it? Sometimes the answer is a spreadsheet that works quite well, and then your feature has to be better than the spreadsheet.
+
+This helps you with priorities as well. A wrong colour is annoying. A wrong invoice can cost the company a customer. When both are on your list, you should not need a manager to tell you which one is first.
 
 ## Three projects to do at your current job
 
@@ -87,16 +97,29 @@ The hardest part is feeling slow. Everyone is slow in a codebase they do not kno
 
 ## Common mistakes
 
-- **Staying stuck in silence.** You lose two days, and your lead finds out on the last one. Set a timer and ask when it ends.
-- **Pasting code you cannot explain.** This goes for code from AI tools, from the web and from a colleague. If you cannot say what each part does, you cannot fix it at night. Read it, change it, test it, then use it.
-- **Learning a new framework every month.** You will know the first chapter of ten things. Go deeper into the one you use at work.
-- **Opening huge pull requests.** Nobody can review 2,000 lines well. Send the database change first, then the logic, then the screen.
-- **Saying "done" too early.** "Done, but not tested" is not done. Say what is left.
-- **Calling old code stupid.** You do not know the deadline or the limits it was written under. Ask why it is that way, then suggest a change.
+**You stay stuck and say nothing.** This is the most common one, and it comes from a good place: you do not want to bother anyone. But your lead planned with your two days, and finds out on the evening of the second. An early "I am stuck" is a small problem. A late one moves the release.
+
+**You ship code you cannot explain.** It may come from an AI tool, from a forum or from the file next door. It works, so you merge it. Then it breaks, and you are the person people ask. Go through it line by line before you submit it, and delete what you do not need. You will be surprised how often half of it can go.
+
+**You collect frameworks.** A new one every month feels like progress, and you end up knowing the first chapter of ten books. Your team would get more from you if you knew the one you already use in depth.
+
+**Your pull requests are too big.** Nobody reviews 2,000 lines well. They scroll, they get tired, they approve. If the feature is large, send the database change first, then the logic, then the screen. Google's guide for [change authors](https://google.github.io/eng-practices/review/developer/) has a good section on small changes.
+
+**You say "done" when you mean "it runs on my machine".** Agree with your team on what the word means. Until then, say what is left.
+
+**You laugh at the old code.** Everyone does it once. Then you find out that the person who wrote it is sitting next to you, or that the strange part handles a tax rule in one country. There is an old idea called [Chesterton's Fence](https://fs.blog/chestertons-fence/): do not take a fence down until you know why it was put up.
+
+## A situation to think about
+
+*This case is made up. There is no single right answer.*
+
+You get a ticket: "Add a field for the VAT number to the customer form. Small task." You add the field, and it takes two hours. While testing, you notice that the invoice does not show the number, and that nobody checks if the number is valid. The ticket says nothing about either.
+
+You could close the ticket as written. You could build all three parts, which would take two more days that nobody planned. Or you could spend five minutes on a message: the field is ready, the invoice does not show it yet, and there is no check. Which of these are needed for this release?
+
+The third way is usually best, and the reason is worth remembering. You found something that the person who wrote the ticket did not know. The decision is theirs, but only if you tell them.
 
 ## Questions for your next one-to-one
-
-Pick one or two. Then listen, and write down the answer.
 
 - "Which part of my last pull request would you have done differently?"
 - "Which part of the system should I learn next, and who knows it best?"

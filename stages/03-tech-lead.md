@@ -2,13 +2,7 @@
 
 [← Stage 2: Senior Developer](02-senior-developer.md) | [All stages](../README.md#find-your-stage) | [Stage 4: Architect or Engineering Manager →](04-architect-or-engineering-manager.md)
 
-## In a hurry?
-
-| | |
-|---|---|
-| **Your focus** | Get the whole team moving |
-| **Do this week** | Ask each teammate one question: "What are you waiting for?" Remove one of those waits today (30 minutes) |
-| **Watch out for** | Taking the hardest tasks yourself |
+> Only have half an hour this week? Ask each person on your team, "What are you waiting for?" Then make one of those waits go away today.
 
 ## What the job really is
 
@@ -36,24 +30,35 @@ The hardest part is that you may feel less useful. You will finish some days wit
 
 ### Tech
 
-- **Split work into small pieces.** Aim for tasks that take one to three days. "Build checkout" is too big. "Save the delivery address and show it on the order page" is a task.
-- **Review for risk first.** Look at data loss, security and wrong behaviour before names and style. Let a formatter handle style.
-- **Write decisions down.** When a choice is hard to undo, such as a database or a payment provider, write half a page: the problem, the options, the choice and the reason. Use the [decision record](../templates/decision-record.md).
-- **Know how your system fails.** You should be able to say how you would notice an outage, who gets the alert and how to roll back the last release.
+The technical skill that changes most is how you cut up work. A task like "build checkout" looks harmless on a board and then sits there for three weeks, and nobody can tell if it is going well. Try to get to pieces of one to three days that each leave something you can see. "Save the delivery address and show it on the order page" is one of those. You will not manage it for everything, and that is fine. If a piece cannot be made smaller, it often means that someone needs to find something out first, so make the finding out its own task.
+
+In reviews, move your attention to risk. Where could we lose data, let the wrong person in, or charge someone twice? Style can be left to a formatter, and names can be a friendly suggestion. If your team has no shared idea of what a review is for, borrow [Google's guide](https://google.github.io/eng-practices/review/) and cut it down to what fits you.
+
+Start to write decisions down. You will be asked in eight months why you chose this payment provider, and you will not remember. Half a page is enough: what the problem was, what else you looked at, what you chose and why. There is a [template](../templates/decision-record.md) in this repo.
+
+And find out how your system fails before it does. Could you say right now how you would notice an outage at 3 am, who would get the alert, and how you would go back to yesterday's version? If any of those answers is "I would ask Priya", you have found your next task.
 
 ### People
 
-- **Hand over the problem and the limits.** Say: "Customers get two emails per order. Please find out why and fix it by Thursday. Ask me before you change the queue." Then let them choose how.
-- **Give feedback early and in private.** Say what happened, what it caused and what you want next time. "The release went out without a test for refunds. Support got complaints. Next time, please add the test before you ask for review."
-- **Hold regular one-to-ones.** Thirty minutes every one or two weeks is a good start. Ask: "What is slowing you down?" and "What should I do differently?"
-- **Get quiet people heard.** Ask for written comments before the meeting, or ask each person in turn. Speak last yourself.
+Handing over work is the skill that decides if you will enjoy this job. The usual mistake is to hand over the solution: change this file, add this check. The person does it and learns little, and you had to think it all through anyway. Hand over the problem along with its limits. Customers are getting two emails for each order. Please find out why and fix it by Thursday, and talk to me before you touch the queue. Then stay available, and stay out of it.
+
+They will do some things in a way you would not have chosen. Ask yourself if it is wrong, or only different.
+
+Feedback works best when it is small and soon. Do not save things up for a review meeting. Describe what happened and what it led to, then say what you would like next time, and keep it private. Lara Hogan's [feedback equation](https://larahogan.me/blog/feedback-equation/) gives you a structure to lean on while it still feels strange. The good things deserve the same care. "Nice work" is pleasant and forgettable. Telling someone that their clear error message saved support an hour is something they will repeat.
+
+Meet each person alone, for half an hour every week or two. Let them bring the topics. If all you get is a status update, ask what is slowing them down, and then wait longer than feels comfortable. GitLab publishes [how it runs these meetings](https://handbook.gitlab.com/handbook/leadership/1-1/), including how to share an agenda.
+
+In group meetings, notice who has not spoken. Some people think while they talk, and others need a day. If you send the question round the evening before and speak last yourself, you will hear things you would have missed.
 
 ### Business
 
-- **Know why each project exists.** Finish this sentence before work starts: "We are doing this so that [who] can [do what], and we will know it worked when [what changes]."
-- **Give estimates as a range, with the reason.** "Two to four weeks. The unknown part is the bank's test system. I will know more on Friday."
-- **Give bad news early.** Tell people as soon as you think a date is at risk, and bring options: cut a feature, move the date or accept a known risk.
-- **Explain without tech words.** Replace "we need to refactor the auth module" with "each login change takes us a week, and after this work it should take a day". Use your own real numbers.
+Before a project starts, you should be able to say who it is for, what they will be able to do, and how you will know that it worked. If you cannot, go back and ask. It is an uncomfortable question for some stakeholders, because the true answer may be that someone important wanted it. It is still better to know.
+
+You will be asked for dates. People are bad at this, all of us, and there is even a name for it: the [planning fallacy](https://en.wikipedia.org/wiki/Planning_fallacy). We tend to be too hopeful about our own work, even when we remember that the last project was late. So give a range, and name what makes it wide. Two to four weeks, and the open question is the bank's test system. When you know more, make the range smaller and tell people.
+
+If a date is slipping, say it on the day you begin to suspect it. Waiting until you are certain takes away the time that others could have used. Come with choices: we can leave out the reports, or move the date by a week, or launch with a known gap.
+
+Finally, leave the technical words at your desk. "We need to refactor the auth module" makes people nod and forget. Tell them that each login change takes a week today, and that you want to get it down to a day. Only say it if it is true, and be ready to show where the numbers come from.
 
 ## Three projects to do at your current job
 
@@ -88,18 +93,33 @@ You can do all three before you have the title. Tell your manager first.
 
 ## Common mistakes
 
-- **Taking the hardest tasks yourself.** The team waits for you, and nobody else learns. Try this: give the hard task to someone else and pair with them on the first part.
-- **Putting yourself on the critical path.** Your day will be interrupted, so tasks with a tight deadline will slip. Pick work that can wait a day.
-- **Rewriting other people's code in review.** They stop trying. If it works and it is safe, let it pass. Mark small wishes as "optional".
-- **Saying yes to every date.** The team pays for it with late nights. Say: "I will check with the team and answer by tomorrow."
-- **Avoiding a hard talk.** A small problem with one person becomes a problem for the whole team. Talk to them this week, in private.
-- **Changing everything in the first month.** You do not yet know why things are the way they are. Listen first, then change one thing.
+**You keep the hardest tasks.** It is natural. You are good at them, and they used to be the best part of your week. But the team waits for you, and nobody else gets the chance to become good at them. Give the next hard one away and pair on the first part.
+
+**Your code is on the critical path.** You planned a full day for that feature. Then came two interruptions, an incident and a meeting that ran over. Now four people wait for your branch. Keep coding if you like it, but choose work that can wait until next week.
+
+**You rewrite people in review.** If every pull request comes back with thirty comments, your team learns to write whatever you would have written, or stops trying. When the code works and it is safe, let it through. Mark small wishes as optional and mean it.
+
+**You say yes in the room.** Someone senior asks if it can be ready by the end of the month, everyone looks at you, and you say yes. The team pays for that answer with its evenings. "I will talk to the team and tell you tomorrow" is a complete answer, and very few people will be upset by it.
+
+**You put off the hard conversation.** One person is regularly late, or rude, or has stopped caring. You hope that it will pass. The others have noticed too, and they are watching what you do about it. Have the talk this week, in private, and start by asking what is going on. There may be a reason you do not know.
+
+**You change everything in your first month.** New board, new meetings, new branch rules. Some of the old ways were there for a reason, and you do not know which ones yet. Listen for a few weeks and then fix the one thing that everybody complains about.
 
 <!-- [CK STORY: one of these mistakes that you made yourself, what it cost and what you do now] -->
 
-## Questions for your next one-to-one
+## A situation to think about
 
-Pick one or two. Then listen, and write down the answer.
+*This case is made up. There is no single right answer.*
+
+It is Wednesday. The release is planned for Friday. Dev, who is the newest on the team, is stuck on the refund part and says it will be ready "tomorrow", which is also what Dev said yesterday. You wrote the payment code and could finish it tonight.
+
+If you do, Friday is safe. Dev learns that being stuck means the lead takes over, and next time will wait a bit longer before saying anything. If you do nothing, you may miss Friday, and Dev has a miserable evening.
+
+There is something in between. Sit with Dev for an hour, right now, with Dev at the keyboard. After that hour you will both know if Friday is realistic. If it is not, go to the product manager today and offer to release without refunds, with support doing them by hand for a week. That costs you an hour and an awkward message. You keep the release and you keep Dev's trust.
+
+What makes this hard is that the bad option feels like helping.
+
+## Questions for your next one-to-one
 
 - "What do you expect from me that I am not doing yet?"
 - "Which decisions can I make alone, and which do you want to hear about first?"

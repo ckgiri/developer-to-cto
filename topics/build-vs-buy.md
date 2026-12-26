@@ -3,11 +3,7 @@
 **Read this when:** you could write it yourself or pay for it.
 **Most useful from:** [Stage 2](../stages/02-senior-developer.md), when you suggest tools, to [Stage 6](../stages/06-cto.md), when you sign the contracts.
 
-## The short version
-
-1. Build what makes customers choose you. Buy most of the rest.
-2. Compare the full cost over three years, including your own time.
-3. Test the export before you sign, so that you can leave later.
+Developers like to build, and salespeople like to sell. Between those two forces, somebody has to do the arithmetic. It is not difficult, but most teams leave out the same few costs every time, and nearly always the ones that arrive after the first year.
 
 ## Start with one question
 
@@ -71,19 +67,27 @@ To work out your own cost per day, see [money for tech people](money-for-tech-pe
 - **Who else uses it?** Ask for a customer of your size and call them without the vendor.
 - **What if the company closes or gets sold?** You need at least a rough plan B.
 
-## Reasons to be careful with
+## Arguments you will hear
 
-**For building**
+"We can build that in a weekend." You probably can. Then somebody wants a second language, somebody else needs an export, a library has a security hole, and the colleague who wrote it moves to another team. The weekend was the cheap part. Jeff Atwood's old post, [The Best Code is No Code At All](https://blog.codinghorror.com/the-best-code-is-no-code-at-all/), is a good thing to read before you start.
 
-- "We can do it in a weekend." That is the first version. You will run it for years.
-- "It will be more fun." This may be true, and it is not a reason the company should pay for.
-- "No tool does exactly what we want." Ask if you could change the way you work instead.
+"No tool does exactly what we want." Often true. Ask how much it would hurt to change the way you work instead. Sometimes a lot, and then you have a reason. Sometimes the special process exists because of a person who left in 2015.
 
-**For buying**
+"If we buy it, we have nothing to do with it any more." Someone still has to connect it, watch it, train people and argue about the invoice. Put a name next to it on the day you sign.
 
-- "Then we have nothing to do with it." Somebody still has to connect it, watch it and pay for it.
-- "Everyone uses it." Ask what problem they have, and whether you have it too.
-- "We can always leave." Try the export first.
+"Everyone uses it." Then ask one of them. What problem did they have, and do you have it too?
+
+"We can always leave later." Perhaps. Try the export during the trial, open the file, and see if you could do anything with it.
+
+There is also a good argument for building that gets too little attention. If it is the heart of what you sell, you should not depend on someone else for it. Joel Spolsky makes that case in [In Defense of Not-Invented-Here Syndrome](https://www.joelonsoftware.com/2001/10/14/in-defense-of-not-invented-here-syndrome/). His rule is simple: if it is a core business function, do it yourself, no matter what.
+
+## When the answer changes
+
+A decision that was right at ten people can be wrong at a hundred, and the other way round. 37signals is a public example. In 2022 the company explained [why it was leaving the cloud](https://world.hey.com/dhh/why-we-re-leaving-the-cloud-654b47e0) after many years. For its email product HEY it was paying more than half a million dollars a year for managed databases and search. Its load was steady, so it was paying for flexibility it did not use. The same article says that renting was the right choice at the launch, when 300,000 people signed up in three weeks and the company had expected 30,000 in six months.
+
+You will find people who use this story to prove that the cloud is a bad idea. It does not prove that. It shows a company that did the sum again when its situation had changed. Put a date in your calendar for the expensive decisions and do the same, perhaps two months before each contract is renewed.
+
+If you want to think about this more deeply, [Wardley Mapping](https://learnwardleymapping.com/) is a method for drawing which parts of your business are new and special and which have become something you can order like electricity. The UK government's [Technology Code of Practice](https://www.gov.uk/guidance/the-technology-code-of-practice) shows what a large organisation checks before it buys.
 
 <!-- [CK STORY: something you built and wish you had bought, or bought and wish you had built, and how you noticed] -->
 
