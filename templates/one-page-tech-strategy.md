@@ -1,18 +1,20 @@
 # One-page tech strategy
 
-**Use it when:** people keep asking what the tech team will do next, and why.
-**Time:** one to two weeks, mostly spent listening.
+You probably need this page when three people ask you the same question in one week: what is the tech team going to do next, and why that? If you answer each of them separately, you will give three slightly different answers. Write it down once.
 
-[See a filled-in example](#filled-in-example)
+The writing takes an afternoon. The listening before it takes a week or two, and that is where the value comes from. You can look at a [filled-in example](#filled-in-example) from a made-up online shop.
 
 ## How to use it
 
-1. Talk to the CEO or your boss, sales, support and your developers before you write.
-2. Fill in the page. If it does not fit on one page, you have not chosen yet.
-3. Ask someone outside engineering to read it. Explain nothing. Fix each part they do not understand.
-4. Use it when you say yes or no to work. Review it every three months.
+Start by talking to people. Ask the CEO or your boss what the company has to get right this year. Ask sales and support what they are tired of explaining to customers. Ask your developers what they would fix if nobody was watching. You will hear some things more than once, and those belong on the page.
 
-**A quick test:** if nobody could disagree with a sentence, delete it. "We will write high-quality code" tells no one what to do.
+Then fill it in and keep it to one page. If it does not fit, you still have a decision to make about what to leave out.
+
+Before you publish it, give it to someone outside engineering and say nothing while they read. Watch where they stop. Those are the sentences to rewrite.
+
+After that, use it. When you turn down a request, point to the line that explains why. Go through it every three months and change what is no longer true.
+
+One test helps with every sentence: could a sensible person disagree with it? Nobody will argue against "we will write high-quality code", so it tells nobody what to do. "We will not build a mobile app this year" will start a discussion, and that is a discussion you want to have now and not in October.
 
 ---
 
@@ -127,6 +129,12 @@ This example is made up. "Example Shop" is an online shop with 12 people in tech
 - Our first three business customers do not use order approval.
 
 </details>
+
+## What usually goes wrong
+
+The section on what you will not do stays empty, because it is unpleasant to write. Someone in the company wants each of those things. Tell them in person before they read it on the page.
+
+Or the document gets written, praised in a meeting, and never opened again. You can prevent this by using it out loud. The first time you say "this is a good idea and it is not one of our three, so not this quarter", people will understand what the page is for.
 
 ## Learn more
 

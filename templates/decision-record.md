@@ -1,16 +1,18 @@
 # Decision record
 
-**Use it when:** you are making a choice that will be hard to undo, or one that people keep reopening.
-**Time:** 30 to 60 minutes. One page is enough.
+Eight months from now, a new colleague will ask why on earth you chose this database. You will remember that there was a reason. A decision record is half a page that saves you from that moment, and it also makes the decision itself better, because you have to write down what you are giving up.
+
+It takes between 30 and 60 minutes. There is a [short example](#short-example) at the end.
 
 ## How to use it
 
-1. Write it **before** the decision, and use it to get comments.
-2. Keep it next to the code, for example in `docs/decisions/0001-use-postgres.md`.
-3. Never rewrite an old record when you change your mind. Write a new one, and link the two.
+Write it before you decide, while people can still change your mind. Send it round, collect the comments, then fill in the decision. If you write it afterwards, it turns into a justification and nobody learns anything from it.
 
-**Write one for:** a database, a payment provider, how services talk to each other, a login system, build or buy.
-**Skip it for:** anything you can change back in a day.
+Keep it next to the code, in a folder such as `docs/decisions/`, with a number in the name: `0001-use-postgres.md`. A wiki works too, as long as people can find it.
+
+When you change your mind later, leave the old record as it is and write a new one that links to it. The old one shows what you knew at the time, and that is useful even when it turned out to be wrong.
+
+You do not need this for everything. A good rule is to ask how long it would take to change it back. If the answer is a day, just decide. If it is a database, a payment provider, the login system, or the question of building or buying something, write the half page.
 
 ---
 
@@ -65,19 +67,25 @@ A date, or something that happens. For example: "When we pass 1,000 orders a day
 >
 > **Status:** Accepted
 >
-> **Problem:** We send emails during the web request. When the mail provider is slow, the page is slow too. We need to send them in the background.
+> **The problem:** We send emails while the customer waits for the page. When the mail provider is slow, our page is slow too, and last month it timed out twice. The emails have to go out in the background.
 >
-> **What matters most:** 1. No lost emails. 2. Little to run. 3. Speed.
+> **What matters most:** We must not lose an email. After that, we want as little new software to look after as possible. Speed comes last, because nobody minds if a receipt arrives a minute later.
 >
-> **Options:** A. A jobs table in our database. B. A separate queue service. C. Do nothing.
+> **The options:** We could keep a jobs table in the database we already have. We could run a separate queue service, which is built for this and handles far more than we need. Or we could do nothing, and live with a timeout now and then.
 >
-> **Decision:** A, because the team already runs and backs up this database, and our volume is low.
+> **The decision:** The jobs table. The team already knows this database, and it is backed up every night. With a few thousand emails a day, we are nowhere near its limits.
 >
-> **What we accept:** We will have to move if the volume grows a lot.
+> **What we accept:** If we grow a lot, we will have to move to a real queue, and that will cost us a week or two.
 >
-> **Look again:** When jobs wait longer than one minute on a normal day.
+> **When we will look at this again:** When a job waits longer than a minute on a normal day.
 
 This example is made up to show the format.
+
+## What usually goes wrong
+
+There is only one real option on the page, and two others that were added to make it look like a choice. Readers notice. If you cannot say something good about an option, take it out or go and learn more about it.
+
+The part called "What we accept" is often left blank as well. Every choice has a price. If you have not found yours, somebody else will find it for you after the release.
 
 ## Learn more
 

@@ -1,19 +1,20 @@
 # Incident review
 
-**Use it when:** something broke, customers noticed or could have noticed, and you want to stop it happening again.
-**Time:** a meeting of 45 to 60 minutes, within a few days of the incident.
+Something broke. Customers noticed, or they could have, and now it is fixed and everyone would like to forget about it. Give it one more hour. The hour is cheap compared with having the same incident again in the spring.
 
-[See a filled-in example](#filled-in-example)
+Hold the meeting within a few days, while people still remember, and keep it to 45 or 60 minutes. The [filled-in example](#filled-in-example) shows a payment outage in a made-up online shop.
 
 ## How to use it
 
-1. Fix the problem for customers first. Write the review afterwards.
-2. One person fills in the timeline from logs and chat before the meeting.
-3. Start the meeting by saying: "Everyone did what made sense with what they knew. We are here to fix the system."
-4. Leave with three actions or fewer. Each one needs an owner and a date.
-5. Share the review with everyone who was affected inside the company.
+Look after your customers first, and write later. Then ask one person to put together the timeline from the logs and the chat, before the meeting. If you do this together in the room, you will spend the whole hour on what time it was.
 
-Write roles instead of names: "the developer on call" and not a person's name. If people fear blame, they will leave out the part you need to hear.
+Open the meeting with something like this: "Everyone did what made sense with what they knew at the time. We are here to fix the system." Say it even if you think everybody knows. The person who pressed the button has slept badly, and they are the one whose story you need.
+
+For the same reason, write roles and not names. "The developer on call" is enough. When people are afraid of being blamed, they leave out the part that would have helped you, and they do it without lying.
+
+Leave with three actions at most, each with an owner and a date. You will have ten ideas. Seven of them will never be done, and a long list of open actions teaches everyone that these reviews do not matter.
+
+Share the result with the people in the company who were affected. Support, for example, had to answer the phone.
 
 ---
 
@@ -133,6 +134,12 @@ This example is made up. "Example Shop" is an online shop with 12 people in tech
 | One command to go back to the previous version | Fixes it faster | Lead, platform | 28 March | No |
 
 </details>
+
+## What usually goes wrong
+
+The review stops at "human error". Someone typed the wrong thing, and they will be more careful next time. But people type the wrong thing every day, and usually nothing breaks. So ask why it could do so much damage this time. That question leads you to the missing check or the confusing screen, which you can fix.
+
+And sometimes the review is excellent and the actions are never done. Look at your last three reviews. If most of the boxes are still open, do not write a fourth one yet. Finish the old ones first.
 
 ## Learn more
 

@@ -1,18 +1,18 @@
 # Hiring scorecard
 
-**Use it when:** you are about to interview someone. Fill in part 1 before you publish the job.
-**Time:** one hour for part 1, then 10 minutes after each interview.
+After an interview, two people who sat in the same room can come out with opposite opinions. Often they were not even looking at the same thing. One was impressed by how the candidate spoke, and the other was waiting for a word about tests. This page makes you agree on what you are looking for before the first candidate walks in.
 
-[See a filled-in example](#filled-in-example)
+The first part takes about an hour, once for each role. After that, plan ten minutes after every interview. There is a [filled-in example](#filled-in-example), and the full process is on the [hiring page](../topics/hiring.md).
 
 ## How to use it
 
-1. Fill in part 1 once per role, together with the people who will work with the new person.
-2. Give each interviewer one or two skills to check, so that nobody asks the same things.
-3. Every interviewer fills in part 2 alone, right after the interview.
-4. Compare the scores only when all of them are written. Then fill in part 3.
+Fill in part 1 with the people who will work with the new colleague, and do it before you publish the ad. You may find out that you do not agree on what the job is. It is much better to find this out now.
 
-Read [the hiring topic](../topics/hiring.md) for the full process. Laws on what you may ask and what you may store differ by country, so check yours.
+Give each interviewer one or two skills to check. Otherwise everyone asks about the last project, and the candidate tells the same story three times.
+
+After the interview, each of you fills in part 2 alone, on the same day. Do not talk about the candidate before that, not even on the way to the coffee machine. Then put the scores next to each other and talk about the differences in part 3.
+
+What you may ask and what you may keep on file is regulated in most countries. Check the rules where you are.
 
 ---
 
@@ -132,6 +132,14 @@ This example is made up. "Example Shop" is an online shop with 12 people in tech
 **The decision:** Hire. Both interviewers scored 3 on bugs and readable code. The candidate meets every "must have". Explaining scored 2, which the person can learn here: they improved during the interview, and the lead will join the first calls with purchasing.
 
 </details>
+
+## What usually goes wrong
+
+Everybody gets a 3. It feels polite, and it helps nobody to decide. If that keeps happening, your description of a weak and a good answer in part 1 is too vague, so make it more concrete before the next interview.
+
+It also happens that you like someone very much and start to move the bar. You notice it when you read your own notes and find sentences like "seems really motivated" where a fact should be. Go back to what the person said or did.
+
+Part 4 is the one that nearly everyone forgets. Put a reminder in your calendar for six months after the start date. It is the only way to find out if your interviews tell you anything.
 
 ## Learn more
 

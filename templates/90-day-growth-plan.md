@@ -1,16 +1,18 @@
 # 90-day growth plan
 
-**Use it when:** you have picked one skill and need dates and actions.
-**Time:** 30 minutes to write, then 10 minutes a week.
+You have picked something you want to get better at. Good. The usual next step is to buy a course, watch a third of it, and get pulled back into daily work. This plan ties the skill to a piece of work that has to be done anyway, so that daily work helps you instead.
 
-[See a filled-in example](#filled-in-example)
+Writing it takes half an hour. After that it needs about ten minutes a week. There is a [filled-in example](#filled-in-example) at the end, including the parts that did not go to plan.
 
 ## How to use it
 
-1. Pick one goal. Two goals usually means that both get half done.
-2. Choose real work that trains the skill. A course alone will not change how you work.
-3. Show the plan to your manager. Ask: "Can you help me get this kind of work?"
-4. Put the three check dates in your calendar today.
+Choose one goal. Two sounds more ambitious, and in practice you will get halfway with both.
+
+Next, look for real work that forces you to use the skill. If you want to learn to lead a project, you need a project. This is where your manager comes in. Show them the plan early and ask, "Can you help me get this kind of work?" Most managers are happy to be asked something they can say yes to.
+
+Then find the time. Two hours a week is about the minimum, and they have to come from somewhere, so the plan has a line for what you will drop or hand over. Do not leave that line empty.
+
+Before you close the page, put the three check dates in your calendar and invite the other person.
 
 ---
 
@@ -109,6 +111,12 @@ This example is made up. It continues the self-assessment example.
 **At the end:** The first supplier is live. The second is two weeks late, because the file came late. I took work back once, in week 9. Next step: ask for the file before I plan the dates.
 
 </details>
+
+## What usually goes wrong
+
+Around week five, something urgent arrives and the plan disappears for a while. This happens to nearly everyone. Do not try to catch up on what you missed. Open the plan, write the weekly note as it is ("nothing this week, we had the outage"), and go on from there.
+
+Some goals also turn out to be too vague to finish. "Get better at communication" can go on for ever. If you cannot say what another person would see on day 90, rewrite the goal, even if you are already in week three.
 
 ## Learn more
 

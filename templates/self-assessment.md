@@ -1,17 +1,12 @@
 # Self-assessment
 
-**Use it when:** you want to know which skills to work on first.
-**Time:** about 20 minutes. Repeat it every six months.
+Most of us are bad at judging our own work. We remember the project that went well, and we forget the colleague who had to wait for us. That is why this page asks for examples, and why it asks a second person.
 
-[See a filled-in example](#filled-in-example)
+Set aside about 20 minutes, and come back to it every six months or so. If you would like to see how honest it can get, look at the [filled-in example](#filled-in-example) first.
 
 ## How to use it
 
-1. Copy this page. Score yourself from 0 to 3 on each line.
-2. Write a real example from the last six months for every 2 or 3. No example means the score is 1 at most.
-3. Ask your manager or a colleague to score you without seeing your answers.
-4. Talk about the lines where you differ by 2 or more. These teach you the most.
-5. Choose **one** line to work on. Put it in the [90-day growth plan](90-day-growth-plan.md).
+Copy the page and give yourself a score on each line. For every 2 or 3, write down something you really did in the last six months. If nothing comes to mind, the score is 1 at most, however sure you feel.
 
 | Score | Meaning |
 |---|---|
@@ -20,7 +15,11 @@
 | 2 | I do this alone |
 | 3 | I help others do this |
 
-You do not need a 3 everywhere. Look at the column "Matters most from" and compare only the lines up to your next stage.
+Then ask your manager, or a colleague who sees you work, to fill it in about you. Do not show them your scores beforehand. When you compare, skip the lines where you agree and go straight to those where you are two points apart. One of you knows something that the other does not.
+
+At the end, choose **one** line to work on and take it to the [90-day growth plan](90-day-growth-plan.md). There will be more than one that bothers you. They can wait.
+
+Nobody needs a 3 everywhere. The column "Matters most from" shows the stage where a skill starts to count, so look only at the lines up to your next stage and leave the rest empty.
 
 ---
 
@@ -100,6 +99,14 @@ This example is made up. It shows five lines from a senior developer who wants t
 - **Do I want the next stage, or a better version of this one?** I want to try leading before I decide.
 
 </details>
+
+## What usually goes wrong
+
+People score how they feel on that day. After a bad week everything is a 1, and after a good release everything is a 3. The examples protect you from this, so do not skip them.
+
+The other thing that happens is that the second person is too kind. If your colleague gives you a 2 on every line, ask a different question: "Which of these would you not want to rely on me for?" You will get a real answer to that one.
+
+And please do not use this page to rate other people for their pay. Once money depends on it, nobody will fill it in honestly again.
 
 ## Learn more
 
